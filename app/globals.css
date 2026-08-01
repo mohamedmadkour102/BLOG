@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f4ef;
+  --surface: #fbf9f6;
+  --surface-hover: #f0ebe3;
+  --ink: #1c1917;
+  --muted: #57534e;
+  --border: #e7e0d6;
+  --accent: #3f5d4a;
+  --accent-soft: #e8efe9;
+  /* خطوط عربية محلية — بدون الاعتماد على Google Fonts */
+  --font-body: "Segoe UI", "Tahoma", "Arabic Typesetting", "Traditional Arabic", sans-serif;
+  --font-display: "Traditional Arabic", "Segoe UI", "Tahoma", serif;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 120% 80% at 100% 0%, #ebe4d8 0%, transparent 55%),
+    radial-gradient(ellipse 90% 60% at 0% 100%, #e4ebe6 0%, transparent 50%),
+    var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body), "Segoe UI", Tahoma, sans-serif;
+  min-height: 100vh;
+  line-height: 1.75;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.prose-novel {
+  font-size: 1.125rem;
+  line-height: 2;
+  color: var(--ink);
+}
+
+.prose-novel p {
+  margin-bottom: 1.25em;
+  text-align: justify;
+}
+
+.prose-novel h2,
+.prose-novel h3 {
+  font-family: var(--font-display), serif;
+  font-weight: 600;
+  margin-top: 2em;
+  margin-bottom: 0.75em;
+  line-height: 1.4;
+}
+
+.prose-novel h2 {
+  font-size: 1.35rem;
+}
+
+.prose-novel h3 {
+  font-size: 1.2rem;
+}
+
+.prose-novel ul,
+.prose-novel ol {
+  margin: 1.25em 0;
+  padding-inline-start: 1.5em;
+}
+
+.prose-novel li {
+  margin-bottom: 0.4em;
+}
+
+.prose-novel blockquote {
+  margin: 1.5em 0;
+  padding: 0.5em 1em;
+  border-inline-start: 3px solid var(--border);
+  color: var(--muted);
+  font-style: italic;
+}
+
+.prose-novel strong {
+  font-weight: 700;
+}
+
+.prose-novel em {
+  font-style: italic;
+}

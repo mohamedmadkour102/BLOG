@@ -1,0 +1,67 @@
+# إعدادات Decap CMS — لوحة إدارة فصول الرواية
+# للتطوير المحلي: شغّل `npm run cms` بجانب `npm run dev`
+# للإنتاج: عيّن repo و base_url لـ OAuth Proxy (انظر README)
+
+backend:
+  name: github
+  repo: mohamedmadkour102/BLOG
+  branch: main
+  base_url: https://your-oauth-proxy.example.com
+  auth_endpoint: /auth
+
+# يحفظ التعديلات محليًا عبر decap-server على المنفذ 8081
+local_backend: true
+
+media_folder: content/.media
+public_folder: /media
+
+# استخدم الإنجليزية لواجهة CMS لتجنب أعطال الترجمة؛ المحتوى عربي في الحقول
+locale: en
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: chapters
+    label: "فصول الرواية"
+    label_singular: "فصل"
+    folder: content/chapters
+    create: true
+    delete: true
+    extension: md
+    format: frontmatter
+    slug: "{{fields.chapterNumber}}-{{fields.slug}}"
+    identifier_field: title
+    summary: "{{chapterNumber}} — {{title}}"
+    sortable_fields: ["chapterNumber", "title", "published"]
+    fields:
+      - label: "عنوان الفصل"
+        name: title
+        widget: string
+        required: true
+
+      - label: "الرابط المختصر"
+        name: slug
+        widget: string
+        required: true
+        hint: "مثال: chapter-001"
+        pattern: ["^[a-z0-9]+(?:-[a-z0-9]+)*$", "English lowercase, numbers, and hyphens only"]
+
+      - label: "رقم الفصل"
+        name: chapterNumber
+        widget: number
+        required: true
+        value_type: int
+        min: 1
+
+      - label: "منشور"
+        name: published
+        widget: boolean
+        default: true
+
+      - label: "محتوى الفصل"
+        name: body
+        widget: markdown
+        required: true
