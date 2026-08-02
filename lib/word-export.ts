@@ -22,7 +22,6 @@ import { formatChapterLabel, formatDateISO, sanitizeFileName } from "@/lib/utils
 const FONT_FAMILY = "Arial";
 const BODY_SIZE = 28; // 14 pt
 const TITLE_SIZE = 48; // 24 pt
-const AUTHOR_SIZE = 32; // 16 pt
 const CHAPTER_NUM_SIZE = 36; // 18 pt
 const CHAPTER_TITLE_SIZE = 40; // 20 pt
 const HEADER_SIZE = 18; // 9 pt
@@ -174,6 +173,8 @@ function buildTitlePage(novel: NovelSettings): Paragraph[] {
     emptyParagraph(),
     emptyParagraph(),
     emptyParagraph(),
+    emptyParagraph(),
+    emptyParagraph(),
     new Paragraph({
       bidirectional: true,
       alignment: AlignmentType.CENTER,
@@ -184,33 +185,6 @@ function buildTitlePage(novel: NovelSettings): Paragraph[] {
           font: FONT_FAMILY,
           size: TITLE_SIZE,
           bold: true,
-          rightToLeft: true,
-        }),
-      ],
-    }),
-    emptyParagraph(200),
-    new Paragraph({
-      bidirectional: true,
-      alignment: AlignmentType.CENTER,
-      spacing: { after: 400 },
-      children: [
-        new TextRun({
-          text: novel.author,
-          font: FONT_FAMILY,
-          size: AUTHOR_SIZE,
-          rightToLeft: true,
-        }),
-      ],
-    }),
-    emptyParagraph(600),
-    new Paragraph({
-      bidirectional: true,
-      alignment: AlignmentType.CENTER,
-      children: [
-        new TextRun({
-          text: novel.copyright,
-          font: FONT_FAMILY,
-          size: BODY_SIZE,
           rightToLeft: true,
         }),
       ],

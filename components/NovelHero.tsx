@@ -12,13 +12,9 @@ interface NovelHeroProps {
 export function NovelHero({ novel, chapters, firstChapterSlug }: NovelHeroProps) {
   return (
     <section className="border-b border-[var(--border)] pb-12 pt-10 sm:pb-16 sm:pt-14">
-      <p className="mb-3 text-sm text-[var(--muted)]">{novel.author}</p>
       <h1 className="font-[family-name:var(--font-display)] text-4xl leading-tight text-[var(--ink)] sm:text-5xl">
         {novel.title}
       </h1>
-      <p className="mt-5 max-w-2xl text-base leading-8 text-[var(--muted)] sm:text-lg">
-        {novel.description}
-      </p>
       <div className="mt-8 flex flex-wrap items-center gap-3">
         {firstChapterSlug ? (
           <Link
