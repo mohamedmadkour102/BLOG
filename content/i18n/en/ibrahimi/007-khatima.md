@@ -7,86 +7,86 @@ published: true
 
 ## Conclusion
 
-We got off the plane and waited for James to come up with his plan on the road, and we went together to a place waiting for me.
+We left the plane, and I waited for James to collect his bag from the belt. Then we walked together to the place where I was to wait. It was quiet there, but smoking was not allowed.
 
-I said to James, "Come on, head to a café close to here so we can have coffee and smoke."
+I said to James: “Let's go to a café near here, so we can have a coffee and I can smoke.”
 
-James smile.
+James smiled.
 
-He said: &quot; I smoke too, but I forgot to ask you &quot; .
+He said: “I smoke too, but I forgot to ask you.”
 
-We smiled together and headed for enough near the Transite.
+We smiled together and headed for a café close to the transit area.
 
-We sat down for coffee and James Cigar gave it to me, gave it to me, looked at the game, found by a white mint marlboro.
+We sat down and ordered coffee. James took out a cigarette and gave it to me. I looked at the packet and saw it was white Marlboro, menthol. I excused myself.
 
-I said: &quot; I don't smoke it &quot; .
+I said: “I don't smoke those.”
 
-I took out my cigarettes.
+I took out my own cigarettes.
 
-James said, "Life is more like this airport, Ahmad, and it's different, but we're in a travel aunt and one face for everyone, dust, death, dear Ahmed is the end of the journey.
+James said: “Life is like this airport, Ahmed. Though the destinations differ, we are all in a state of travel, and the one destination for everyone is the dust. Death, my dear Ahmed, is the end of the journey.”
 
-I said: &quot; No brother James, but the beginning of her death itself dies, and only immortality remains that the first stage or the lowest life is only a means of a plane where stability is evident, it's like a short journey like yours. You must return, this true understanding that the messengers have understood, called and sent people to him, or whether they have rambling failures, and not a life.
+I said: “No, brother James, it is its beginning. Death itself dies, and only eternity remains. The first stage, the life of this world, is only a means, like the plane, on the way to where there is everlasting rest. It is very like a short trip such as yours: you are bound to return. This is the true understanding that the messengers grasped, to which they called people and with which they were sent. They had no towering palaces, nor the glitter of a world that is bound to vanish. They called people instead to palaces that do not crumble, and to a life that does not end, James.”
 
-&quot; I have one last question and then we exchange phones and addresses and go &quot; .
+He said: “I have one last question, and then we'll exchange telephone numbers and addresses and I'll go.”
 
-I said: &quot; Please &quot; .
+I said: “Please.”
 
-He said: &quot; Is what we talked about, what we've seen, what we've heard, heard, and we'll hear about it, or what we'll see is God's will &quot; .
+He said: “What we have talked about, what we have read, what we have heard, hear and will hear about, what we see or will see: is it the will of God?”
 
-Smile.
+I smiled.
 
-I said: &quot; You don't want to go &quot; .
+I said: “So you don't want to go, then.”
 
-Laugh.
+He laughed.
 
-He said: &quot; Lemma &quot; .
+He said: “Why?”
 
-I said: &quot; Because this question is in the hands of the judiciary and destiny, and here it is simpler to meet with the first look that I have considered so far.
+I said: “Because this question moves in the orbit of the divine decree and destiny. Let me put it simply. Our meeting, with all that happened in it from the first look you gave me until now, was destined, and yes, it was the will of God. Everything moves in the orbit of the divine will. To keep this conversation short, that does not contradict freedom at all. For example: is your being here with me now, after the plane has landed, a free choice of yours or not?”
 
-James said: &quot; Yes free choice &quot; .
+James said: “Yes, a free choice.”
 
-I said: &quot; We go together to this place to drink coffee and smoke free of us. &quot;
+I said: “And our coming together to this place to drink coffee and smoke: was that by our free choice or not?”
 
-He said: &quot; Yes, free choice I invited you to coffee and you answered that I hated you. &quot;
+He said: “Yes, a free choice. I invited you to drink coffee and you accepted. Did I force you in any way?”
 
-He said: &quot; No &quot; .
+He said: “No.”
 
-I said: &quot; The Shadows of the Hungers called their people to God on Sunday, had the free faith or pride, and freedom is vested and not opposed to fate &quot; .
+I said: “Then judge like by like. The messengers called their people to God, the One, the Only, and those people had the free power to believe or to disbelieve. Freedom is the ground of moral responsibility, and there is no conflict between it and destiny.”
 
-What if the plane explodes?
+“What if the plane had exploded?”
 
-James said: &quot; There's a reason for her explosion &quot; .
+James said: “There would be a cause for its exploding.”
 
-I said: &quot; Multiple causes and explosions are one if one of us is free to choose this explosion and you, or peacefully, if they are an active act, free to defuse its engine or defy its wings &quot; .
+I said: “The causes may be many, but the explosion is one. Would any of us have had any freedom in choosing that explosion? I mean you and me, or the peaceful passengers, if it were someone's doing. Or any freedom over a fault in its engine or in one of its wings?”
 
-He said: &quot; No &quot; .
+He said: “No.”
 
-I said: &quot; That's how much you won't ask about fate, because fate is something that the college has nothing to choose, and if we don't even choose it, you and I will ride the plane to our destination. If we knew this explosion would happen, we'd ride it &quot; .
+I said: “That is destiny. You will not be asked about destiny, because destiny is something wholly binding, in which choice has no part. Even if there were a choice in it, it would not be a hateful one. You and I boarded the plane to reach our destination. Had we known this explosion would happen, would we have boarded it?”
 
-He said: &quot; No &quot; .
+He said: “No.”
 
-I said: &quot; That's how much brother James must believe in meeting with you a free speech and participation and getting off the plane safely by spending our direction to the cafe free. &quot;
+I said: “That is the destiny one must believe in, brother James. My meeting you was destiny, and sharing in the conversation was freedom. Our leaving the plane safely was decree, and our heading to the café was freedom.”
 
-James smile.
+James smiled.
 
-He said: &quot; I understand faith is the eye of freedom &quot; .
+He said: “I understand now that faith is freedom itself.”
 
-I said: &quot; Yes &quot; .
+I said: “Yes.”
 
-He said come to me with the Holy Koran, it's a wish for the faithful and the will of Flicker.
+God Most High said in the Holy Quran: “Whoever wills, let him believe; and whoever wills, let him disbelieve.”
 
-He said: &quot; For Mahmadzali God on him and peace you hate people to be believers &quot; .
+And He said to Muhammad ﷺ: “Would you then compel people to become believers?”
 
-James smiled out his diary and wrote phone numbers and his address.
+James smiled, took out his notebook and wrote down his telephone numbers, his email and his address.
 
-He said: &quot; He likes that God is destined to meet &quot; .
+He said: “God must have destined us to meet.”
 
-I said smile: &quot; We must work on it and then leave the result to the will of God &quot; .
+I said with a smile: “We must work for it, then leave the outcome to the divine will.”
 
-James smiled and said goodbye to me.
+James smiled and stood up to say goodbye.
 
-&quot; The topics have not yet expired, particularly the final topic, the judiciary and fate &quot; .
+He said: “The subjects are not finished yet, especially the last one, decree and destiny.”
 
-I said: &quot; Yes, we are not and will not end, we are from his justice to His Majesty &quot; .
+I said: “No, they are not finished and never will be, for we move from His decree to His destiny, glorified and exalted is He.”
 
 <!-- translated -->

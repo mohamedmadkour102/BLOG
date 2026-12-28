@@ -7,86 +7,86 @@ published: true
 
 ## Conclusion
 
-Nous sommes descendus de l'avion et avons attendu que James trouve son plan sur la route, et nous sommes allés ensemble dans un endroit qui m'attendait.
+Nous sommes descendus de l'avion et j'ai attendu que James récupère sa valise sur le tapis. Puis nous nous sommes dirigés ensemble vers l'endroit où je devais attendre. Le lieu était calme, mais il était interdit d'y fumer.
 
-J'ai dit à James, "Allez, allez dans un café près d'ici pour qu'on puisse boire du café et fumer."
+J'ai dit à James : « Allons dans un café près d'ici, que nous prenions un café et que je fume. »
 
-James sourit.
+James a souri.
 
-Il a dit: &quot; je fume aussi, mais j'ai oublié de vous demander &quot; .
+Il a dit : « Je fume aussi, mais j'ai oublié de te le demander. »
 
-Nous avons souri ensemble et nous sommes allés assez près du Transite.
+Nous avons souri ensemble et nous sommes dirigés vers un café proche de la zone de transit.
 
-Nous nous sommes assis pour le café et James Cigar me l'a donné, me l'a donné, regardé le jeu, trouvé par une menthe blanche marlboro.
+Nous nous sommes assis et avons commandé du café. James a sorti une cigarette et me l'a donnée. J'ai regardé le paquet : c'étaient des Marlboro blanches mentholées. Je me suis excusé.
 
-J'ai dit: &quot; Je ne fume pas &quot; .
+J'ai dit : « Je ne fume pas celles-là. »
 
-J'ai sorti mes cigarettes.
+J'ai sorti mes propres cigarettes.
 
-James a dit, "La vie est plus comme cet aéroport, Ahmad, et c'est différent, mais nous sommes dans une tante de voyage et un visage pour tout le monde, poussière, mort, cher Ahmed est la fin du voyage.
+James a dit : « La vie ressemble à cet aéroport, Ahmed. Les destinations ont beau différer, nous sommes tous en voyage, et l'unique destination de chacun est la poussière. La mort, cher Ahmed, est la fin du voyage. »
 
-J'ai dit: &quot; Pas de frère James, mais le début de sa mort elle-même meurt, et seule l'immortalité reste que la première étape ou la vie la plus basse n'est qu'un moyen d'un plan où la stabilité est évidente, c'est comme un court voyage comme le vôtre. Vous devez revenir, cette vraie compréhension que les messagers ont compris, appelé et envoyé des gens vers lui, ou s'ils ont des échecs rampants, et non une vie.
+J'ai dit : « Non, frère James, elle en est le commencement. La mort elle-même meurt, et seule demeure l'éternité. La première étape, la vie d'ici-bas, n'est qu'un moyen, comme l'avion, vers le lieu du repos éternel. Elle ressemble fort à un court voyage comme le tien : tu reviens forcément. Voilà la compréhension véritable qu'ont eue les messagers, à laquelle ils ont appelé les hommes et avec laquelle ils ont été envoyés. Ils n'avaient ni palais altiers, ni le clinquant d'un monde qui passera forcément. Ils ont appelé à des palais qui ne s'écroulent pas et à une vie qui ne finit pas, James. »
 
-&quot; J'ai une dernière question et ensuite nous échangeons des téléphones et des adresses et allons &quot; .
+Il a dit : « J'ai une dernière question, puis nous échangerons nos numéros et nos adresses et je m'en irai. »
 
-J'ai dit: &quot; S'il vous plaît &quot; .
+J'ai dit : « Je t'en prie. »
 
-Il a dit: &quot; C'est ce dont nous avons parlé, ce que nous avons vu, ce que nous avons entendu, entendu, et nous en entendrons parler, ou ce que nous verrons est la volonté de Dieu & quot; .
+Il a dit : « Ce dont nous avons parlé, ce que nous avons lu, ce que nous avons entendu, entendons et entendrons, ce que nous voyons ou verrons, est-ce la volonté de Dieu ? »
 
-Souris.
+J'ai souri.
 
-J'ai dit: &quot; Vous ne voulez pas aller &quot; .
+J'ai dit : « Tu n'as donc pas envie de partir. »
 
-Rire.
+Il a ri.
 
-Il a dit: &quot; Lemma &quot; .
+Il a dit : « Pourquoi ? »
 
-J'ai dit: &quot; Parce que cette question est entre les mains de la justice et du destin, et ici il est plus simple de rencontrer le premier regard que j'ai examiné jusqu'ici.
+J'ai dit : « Parce que cette question gravite autour du décret divin et du destin. Je vais simplifier. Notre rencontre, avec tout ce qui s'y est passé depuis le premier regard que tu m'as adressé jusqu'à maintenant, était écrite, et oui, c'était la volonté de Dieu. Tout se meut dans l'orbite de la volonté divine. Et pour abréger, cela ne contredit en rien la liberté. Par exemple, ta présence ici avec moi, maintenant que l'avion s'est posé, est-elle un libre choix de ta part, oui ou non ? »
 
-James a dit: &quot; Oui libre choix &quot; .
+James a dit : « Oui, un libre choix. »
 
-J'ai dit: &quot; Nous allons ensemble dans cet endroit pour boire du café et fumer sans nous. &quot;
+J'ai dit : « Et notre venue ensemble en ce lieu pour boire un café et fumer, était-ce par notre libre choix, oui ou non ? »
 
-Il a dit: &quot; Oui, libre choix je vous ai invité au café et vous avez répondu que je vous haïssais. &quot;
+Il a dit : « Oui, un libre choix. Je t'ai invité à prendre un café et tu as accepté. T'ai-je contraint en quoi que ce soit ? »
 
-Il a dit: &quot; Non &quot; .
+Il a dit : « Non. »
 
-J'ai dit: &quot; Les Ombres de la Faim appelaient leur peuple à Dieu le dimanche, avaient la libre foi ou l'orgueil, et la liberté est acquise et ne s'oppose pas au destin &quot; .
+J'ai dit : « Alors juge du semblable par le semblable. Les messagers ont appelé leurs peuples à Dieu, l'Un, l'Unique, et ceux-ci avaient la libre capacité de croire ou de ne pas croire. La liberté est le fondement de la responsabilité morale, et il n'y a aucune contradiction entre elle et le destin. »
 
-Et si l'avion explose ?
+« Et si l'avion avait explosé ? »
 
-James a dit: &quot; Il y a une raison pour son explosion &quot; .
+James a dit : « Il y aurait une cause à son explosion. »
 
-J'ai dit: &quot; Plusieurs causes et explosions sont une si l'un d'entre nous est libre de choisir cette explosion et vous, ou paisiblement, s'ils sont un acte actif, libre de désamorcer son moteur ou défier ses ailes &quot; .
+J'ai dit : « Les causes peuvent être multiples, mais l'explosion est une. L'un de nous aurait-il eu la moindre liberté dans le choix de cette explosion ? Je veux dire toi et moi, ou les passagers paisibles, si elle était l'œuvre de quelqu'un. Ou une liberté quelconque dans une panne de moteur ou l'avarie d'une de ses ailes ? »
 
-Il a dit: &quot; Non &quot; .
+Il a dit : « Non. »
 
-J'ai dit: &quot; C'est comme ça que vous ne demanderez pas le destin, parce que le destin est quelque chose que l'université n'a rien à choisir, et si nous ne le choisissons même pas, vous et moi monterons l'avion à notre destination. Si nous savions que cette explosion se produirait, nous la chevaucherions.
+J'ai dit : « Voilà le destin. Tu ne seras pas interrogé sur le destin, car il est entièrement contraignant et le choix n'y a aucune part. Et même s'il y avait là un choix, il ne porterait pas sur une chose détestable. Toi et moi sommes montés dans l'avion pour rejoindre notre destination. Si nous avions su que cette explosion aurait lieu, y serions-nous montés ? »
 
-Il a dit: &quot; Non &quot; .
+Il a dit : « Non. »
 
-J'ai dit: &quot; C'est comme ça que le frère James doit croire en la liberté d'expression et de participation et en la liberté de descendre de l'avion en passant notre direction au café. &quot;
+J'ai dit : « Voilà le destin auquel il faut croire, frère James. Ma rencontre avec toi est destin, et prendre part à la conversation est liberté. Descendre de l'avion sains et saufs est décret, et nous diriger vers le café est liberté. »
 
-James sourit.
+James a souri.
 
-Il a dit: &quot; Je comprends que la foi est l'œil de la liberté &quot; .
+Il a dit : « J'ai compris que la foi est la liberté même. »
 
-J'ai dit: &quot; Oui &quot; .
+J'ai dit : « Oui. »
 
-Il m'a dit de venir avec le Coran, c'est un vœu pour les fidèles et la volonté de Flicker.
+Dieu Très-Haut a dit dans le Saint Coran : « Que celui qui veut croie, et que celui qui veut mécroie. »
 
-Il a dit: &quot; Pour Mahmadzali Dieu sur lui et la paix vous détestez les gens d'être croyants &quot; .
+Et Il a dit à Muhammad ﷺ : « Est-ce à toi de contraindre les gens à devenir croyants ? »
 
-James sourit son journal et écrivit des numéros de téléphone et son adresse.
+James a souri, a sorti son carnet et a noté ses numéros de téléphone, son courriel et son adresse.
 
-Il a dit: &quot; Il aime que Dieu soit destiné à rencontrer &quot; .
+Il a dit : « Dieu a dû décréter que nous nous rencontrions. »
 
-J'ai dit sourire: &quot; Nous devons travailler dessus et laisser le résultat à la volonté de Dieu &quot; .
+J'ai dit en souriant : « Nous devons y œuvrer, puis laisser le résultat à la volonté divine. »
 
-James sourit et me dit au revoir.
+James a souri et s'est levé pour me dire adieu.
 
-&quot; Les sujets n'ont pas encore expiré, en particulier le sujet final, la justice et le sort &quot; .
+Il a dit : « Les sujets ne sont pas encore épuisés, surtout le dernier, le décret et le destin. »
 
-J'ai dit: &quot; Oui, nous ne sommes pas et ne finirons pas, nous sommes de sa justice à Sa Majesté &quot; .
+J'ai dit : « En effet, ils ne sont pas épuisés et ne le seront jamais, car nous allons de Son décret à Son destin, gloire à Lui. »
 
 <!-- translated -->
