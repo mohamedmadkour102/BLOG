@@ -1,28 +1,35 @@
 @import "tailwindcss";
 
 :root {
-  --paper: #f7f4ef;
-  --surface: #fbf9f6;
-  --surface-hover: #f0ebe3;
-  --ink: #1c1917;
-  --muted: #57534e;
-  --border: #e7e0d6;
-  --accent: #3f5d4a;
-  --accent-soft: #e8efe9;
-  /* خطوط عربية محلية — بدون الاعتماد على Google Fonts */
-  --font-body: "Segoe UI", "Tahoma", "Arabic Typesetting", "Traditional Arabic", sans-serif;
-  --font-display: "Traditional Arabic", "Segoe UI", "Tahoma", serif;
+  --paper: #f3eee4;
+  --card: #fbf7f0;
+  --ink: #1b1612;
+  --muted: #6d6358;
+  --line: #e3d6c4;
+  --olive: #2f4a3c;
+  --gold: #b08948;
+  --gold-ink: #8a6a32;
+  --font-body: var(--font-plex), "Segoe UI", Tahoma, sans-serif;
+  --font-display: var(--font-amiri), "Traditional Arabic", Georgia, serif;
+  --font-read: var(--font-amiri), "Traditional Arabic", Georgia, serif;
+}
+
+html.dark {
+  --paper: #14110e;
+  --card: #1d1915;
+  --ink: #f4eee4;
+  --muted: #c2b6a6;
+  --line: #3a322a;
+  --olive: #b7d0c0;
+  --gold: #d4b06a;
+  --gold-ink: #e0c48a;
 }
 
 @theme inline {
   --color-paper: var(--paper);
-  --color-surface: var(--surface);
   --color-ink: var(--ink);
   --color-muted: var(--muted);
-  --color-border: var(--border);
-  --color-accent: var(--accent);
   --font-sans: var(--font-body);
-  --font-display: var(--font-display);
 }
 
 * {
@@ -35,8 +42,8 @@ html {
 
 body {
   background:
-    radial-gradient(ellipse 120% 80% at 100% 0%, #ebe4d8 0%, transparent 55%),
-    radial-gradient(ellipse 90% 60% at 0% 100%, #e4ebe6 0%, transparent 50%),
+    radial-gradient(ellipse 90% 50% at 100% -10%, rgba(176, 137, 72, 0.16) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 45% at 0% 100%, rgba(47, 74, 60, 0.1) 0%, transparent 50%),
     var(--paper);
   color: var(--ink);
   font-family: var(--font-body), "Segoe UI", Tahoma, sans-serif;
@@ -44,66 +51,142 @@ body {
   line-height: 1.75;
 }
 
-::selection {
-  background: var(--accent-soft);
-  color: var(--ink);
+html.dark body {
+  background:
+    radial-gradient(ellipse 90% 50% at 100% -10%, rgba(176, 137, 72, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 45% at 0% 100%, rgba(80, 110, 92, 0.12) 0%, transparent 50%),
+    var(--paper);
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+::selection {
+  background: #ead9b4;
+  color: #1b1612;
+}
+
+html.dark ::selection {
+  background: #6d5530;
+  color: #f4eee4;
+}
+
+@layer base {
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+/* Letter spacing breaks the joins between Arabic letters. */
+html[lang="ar"] * {
+  letter-spacing: normal !important;
+}
+
+.portrait {
+  position: relative;
+  margin-inline: auto;
+  padding: 6px;
+  border-radius: 9999px;
+  background: linear-gradient(145deg, #e6cf9a, #b08948 45%, #7c5c2a);
+  box-shadow:
+    0 0 0 8px color-mix(in srgb, var(--gold) 14%, transparent),
+    0 28px 60px -24px rgba(40, 26, 8, 0.6);
+}
+
+.portrait img {
+  border: 4px solid var(--card);
+  background: #fff;
+}
+
+.ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--gold);
+}
+
+.ornament::before,
+.ornament::after {
+  content: "";
+  width: 3.5rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  * {
+    transition: none !important;
+  }
 }
 
 .prose-novel {
-  font-size: 1.125rem;
-  line-height: 2;
+  font-family: var(--font-read);
+  font-size: 1.3rem;
+  line-height: 2.05;
   color: var(--ink);
 }
 
+html[lang="en"] .prose-novel,
+html[lang="fr"] .prose-novel {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.12rem;
+  line-height: 1.85;
+}
+
 .prose-novel p {
-  margin-bottom: 1.25em;
-  text-align: justify;
+  margin-bottom: 1.15em;
+  text-align: start;
 }
 
 .prose-novel h2,
 .prose-novel h3 {
   font-family: var(--font-display), serif;
-  font-weight: 600;
-  margin-top: 2em;
-  margin-bottom: 0.75em;
+  font-weight: 700;
+  margin-top: 1.6em;
+  margin-bottom: 0.7em;
   line-height: 1.4;
 }
 
 .prose-novel h2 {
-  font-size: 1.35rem;
+  display: none;
 }
 
 .prose-novel h3 {
-  font-size: 1.2rem;
+  font-size: 1.15rem;
 }
 
 .prose-novel ul,
 .prose-novel ol {
-  margin: 1.25em 0;
-  padding-inline-start: 1.5em;
+  margin: 1.1em 0;
+  padding-inline-start: 1.4em;
 }
 
 .prose-novel li {
-  margin-bottom: 0.4em;
+  margin-bottom: 0.35em;
 }
 
 .prose-novel blockquote {
-  margin: 1.5em 0;
-  padding: 0.5em 1em;
-  border-inline-start: 3px solid var(--border);
+  margin: 1.3em 0;
+  padding: 0.4em 0.9em;
+  border-inline-start: 3px solid var(--gold);
   color: var(--muted);
-  font-style: italic;
 }
 
 .prose-novel strong {
   font-weight: 700;
 }
 
-.prose-novel em {
-  font-style: italic;
+@media (min-width: 640px) {
+  .prose-novel {
+    font-size: 1.42rem;
+  }
+
+  html[lang="en"] .prose-novel,
+  html[lang="fr"] .prose-novel {
+    font-size: 1.18rem;
+  }
 }

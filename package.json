@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
+    "build:edited": "node scripts/build-edited-chapters.mjs",
     "cms": "decap-server",
     "dev:cms": "decap-server"
   },

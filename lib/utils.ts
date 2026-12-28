@@ -1,10 +1,10 @@
 import { clsx, type ClassValue } from "./clsx";
+import type { Locale } from "@/lib/i18n";
 
 export function cn(...inputs: ClassValue[]) {
   return clsx(...inputs);
 }
 
-/** Safe filename for Word export downloads */
 export function sanitizeFileName(name: string): string {
   return name
     .replace(/[<>:"/\\|?*\x00-\x1F]/g, "")
@@ -13,8 +13,9 @@ export function sanitizeFileName(name: string): string {
     .slice(0, 80) || "رواية";
 }
 
-/** Arabic ordinal-style chapter label */
-export function formatChapterLabel(chapterNumber: number): string {
+export function formatChapterLabel(chapterNumber: number, locale: Locale = "ar"): string {
+  if (locale === "en") return `Chapter ${chapterNumber}`;
+  if (locale === "fr") return `Chapitre ${chapterNumber}`;
   return `الفصل ${toArabicOrdinal(chapterNumber)}`;
 }
 

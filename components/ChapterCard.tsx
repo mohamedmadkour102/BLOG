@@ -1,32 +1,33 @@
 import Link from "next/link";
 import type { ChapterSummary } from "@/types/chapter";
+import { ui, type Locale } from "@/lib/i18n";
 import { formatChapterLabel } from "@/lib/utils";
 
 interface ChapterCardProps {
   chapter: ChapterSummary;
+  locale: Locale;
+  basePath?: string;
 }
 
-export function ChapterCard({ chapter }: ChapterCardProps) {
+export function ChapterCard({ chapter, locale, basePath = "/chapters" }: ChapterCardProps) {
+  const href = `${basePath}/${chapter.slug}`;
+  const t = ui[locale];
+  const label = formatChapterLabel(chapter.chapterNumber, locale);
+
   return (
-    <article className="group border-b border-[var(--border)] py-5 transition-colors last:border-b-0">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
-        <div className="min-w-0">
-          <p className="mb-1 text-xs tracking-wide text-[var(--muted)]">
-            {formatChapterLabel(chapter.chapterNumber)}
-          </p>
-          <h3 className="font-[family-name:var(--font-display)] text-lg text-[var(--ink)] transition-colors group-hover:text-[var(--accent)] sm:text-xl">
-            <Link href={`/chapters/${chapter.slug}`} className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]">
-              {chapter.title}
-            </Link>
-          </h3>
-        </div>
-        <Link
-          href={`/chapters/${chapter.slug}`}
-          className="shrink-0 text-sm text-[var(--accent)] underline-offset-4 transition-colors hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
-        >
-          قراءة الفصل
-        </Link>
+    <Link
+      href={href}
+      className="flex min-h-[4.6rem] items-center justify-between gap-4 border-b border-[var(--line)] px-5 py-4 transition-colors last:border-b-0 hover:bg-[var(--gold)]/10 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[var(--gold)]"
+    >
+      <div className="min-w-0">
+        {chapter.title !== label ? (
+          <p className="text-xs font-medium text-[var(--gold-ink)]">{label}</p>
+        ) : null}
+        <h3 className="font-[family-name:var(--font-display)] text-[1.35rem] leading-[1.6] text-[var(--ink)]">
+          {chapter.title}
+        </h3>
       </div>
-    </article>
+      <span className="shrink-0 text-sm text-[var(--olive)]">{t.read}</span>
+    </Link>
   );
 }

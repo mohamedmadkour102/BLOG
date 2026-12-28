@@ -3,7 +3,16 @@ import path from "path";
 import matter from "gray-matter";
 import type { Chapter, ChapterFrontMatter } from "@/types/chapter";
 
-const CHAPTERS_DIR = path.join(process.cwd(), "content", "chapters");
+export type ChapterEdition = "original" | "edited";
+
+const EDITION_DIRS: Record<ChapterEdition, string> = {
+  original: path.join(process.cwd(), "content", "chapters"),
+  edited: path.join(process.cwd(), "content", "chapters-edited"),
+};
+
+export function editionBasePath(edition: ChapterEdition): string {
+  return edition === "edited" ? "/edited/chapters" : "/chapters";
+}
 
 function parseFrontMatter(data: Record<string, unknown>): ChapterFrontMatter | null {
   const title = data.title;
@@ -26,9 +35,9 @@ function parseFrontMatter(data: Record<string, unknown>): ChapterFrontMatter | n
   };
 }
 
-function parseChapterFile(fileName: string): Chapter | null {
+function parseChapterFile(dir: string, fileName: string): Chapter | null {
   try {
-    const fullPath = path.join(CHAPTERS_DIR, fileName);
+    const fullPath = path.join(dir, fileName);
     const raw = fs.readFileSync(fullPath, "utf8");
     const { data, content } = matter(raw);
     const frontMatter = parseFrontMatter(data as Record<string, unknown>);
@@ -49,21 +58,20 @@ function parseChapterFile(fileName: string): Chapter | null {
   }
 }
 
-function readAllChapterFiles(): Chapter[] {
-  if (!fs.existsSync(CHAPTERS_DIR)) {
+function readAllChapterFiles(edition: ChapterEdition = "original"): Chapter[] {
+  const dir = EDITION_DIRS[edition];
+  if (!fs.existsSync(dir)) {
     return [];
   }
 
-  const files = fs
-    .readdirSync(CHAPTERS_DIR)
-    .filter((f) => f.endsWith(".md"));
+  const files = fs.readdirSync(dir).filter((f) => f.endsWith(".md"));
 
   const chapters: Chapter[] = [];
   const seenNumbers = new Set<number>();
   const seenSlugs = new Set<string>();
 
   for (const file of files) {
-    const chapter = parseChapterFile(file);
+    const chapter = parseChapterFile(dir, file);
     if (!chapter) continue;
 
     if (seenNumbers.has(chapter.chapterNumber)) {
@@ -74,9 +82,7 @@ function readAllChapterFiles(): Chapter[] {
     }
 
     if (seenSlugs.has(chapter.slug)) {
-      console.warn(
-        `[chapters] Duplicate slug "${chapter.slug}" in ${file}, skipping.`,
-      );
+      console.warn(`[chapters] Duplicate slug "${chapter.slug}" in ${file}, skipping.`);
       continue;
     }
 
@@ -89,25 +95,31 @@ function readAllChapterFiles(): Chapter[] {
 }
 
 /** All chapters including unpublished (for CMS awareness / admin tooling) */
-export function getAllChapters(): Chapter[] {
-  return readAllChapterFiles();
+export function getAllChapters(edition: ChapterEdition = "original"): Chapter[] {
+  return readAllChapterFiles(edition);
 }
 
 /** Published chapters only, sorted by chapterNumber ascending */
-export function getPublishedChapters(): Chapter[] {
-  return readAllChapterFiles().filter((c) => c.published);
+export function getPublishedChapters(edition: ChapterEdition = "original"): Chapter[] {
+  return readAllChapterFiles(edition).filter((c) => c.published);
 }
 
-export function getChapterBySlug(slug: string): Chapter | undefined {
-  return getPublishedChapters().find((c) => c.slug === slug);
+export function getChapterBySlug(
+  slug: string,
+  edition: ChapterEdition = "original",
+): Chapter | undefined {
+  return getPublishedChapters(edition).find((c) => c.slug === slug);
 }
 
-export function getAdjacentChapters(slug: string): {
+export function getAdjacentChapters(
+  slug: string,
+  edition: ChapterEdition = "original",
+): {
   previous: Chapter | null;
   next: Chapter | null;
   current: Chapter | undefined;
 } {
-  const published = getPublishedChapters();
+  const published = getPublishedChapters(edition);
   const index = published.findIndex((c) => c.slug === slug);
 
   if (index === -1) {
@@ -121,6 +133,6 @@ export function getAdjacentChapters(slug: string): {
   };
 }
 
-export function getPublishedChapterSlugs(): string[] {
-  return getPublishedChapters().map((c) => c.slug);
+export function getPublishedChapterSlugs(edition: ChapterEdition = "original"): string[] {
+  return getPublishedChapters(edition).map((c) => c.slug);
 }

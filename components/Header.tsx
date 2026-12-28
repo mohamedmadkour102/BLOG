@@ -1,35 +1,45 @@
 import Link from "next/link";
-import { getNovelSettings } from "@/lib/novel";
+import { LocaleThemeControls } from "@/components/LocaleThemeControls";
+import { getAuthorName } from "@/lib/books";
+import { ui } from "@/lib/i18n";
+import { getLocale } from "@/lib/locale";
 
-const links = [
-  { href: "/", label: "الرئيسية" },
-  { href: "/chapters", label: "الفصول" },
-  { href: "/about", label: "عن الرواية" },
-];
-
-export function Header() {
-  const novel = getNovelSettings();
+export async function Header() {
+  const locale = await getLocale();
+  const t = ui[locale];
+  const author = getAuthorName(locale);
 
   return (
-    <header className="border-b border-[var(--border)] bg-[var(--surface)]/90 backdrop-blur-sm">
-      <div className="mx-auto flex max-w-3xl items-center justify-between gap-4 px-4 py-4 sm:px-6">
+    <header className="sticky top-0 z-40 border-b border-[var(--line)]/80 bg-[var(--paper)]/90 backdrop-blur-md">
+      <div className="mx-auto flex min-h-14 max-w-5xl items-center justify-between gap-2 px-3 py-2 sm:min-h-16 sm:px-6">
         <Link
           href="/"
-          className="font-[family-name:var(--font-display)] text-lg font-semibold tracking-tight text-[var(--ink)] transition-colors hover:text-[var(--accent)] sm:text-xl"
+          className="min-w-0 truncate font-[family-name:var(--font-display)] text-[1.3rem] font-bold text-[var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--gold)] sm:text-[1.55rem]"
         >
-          {novel.title}
+          {author}
         </Link>
-        <nav aria-label="القائمة الرئيسية" className="flex items-center gap-1 sm:gap-3">
-          {links.map((link) => (
+        <div className="flex items-center gap-1 sm:gap-2">
+          <nav aria-label={t.books} className="hidden items-center gap-1 sm:flex">
             <Link
-              key={link.href}
-              href={link.href}
-              className="rounded-md px-2 py-1.5 text-sm text-[var(--muted)] transition-colors hover:bg-[var(--surface-hover)] hover:text-[var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
+              href="/"
+              className="inline-flex min-h-11 items-center rounded-full px-3 text-sm text-[var(--muted)] transition hover:bg-[var(--card)] hover:text-[var(--ink)]"
             >
-              {link.label}
+              {t.books}
             </Link>
-          ))}
-        </nav>
+            <Link
+              href="/about"
+              className="inline-flex min-h-11 items-center rounded-full px-3 text-sm text-[var(--muted)] transition hover:bg-[var(--card)] hover:text-[var(--ink)]"
+            >
+              {t.about}
+            </Link>
+          </nav>
+          <LocaleThemeControls
+            locale={locale}
+            languageLabel={t.language}
+            lightLabel={t.themeLight}
+            darkLabel={t.themeDark}
+          />
+        </div>
       </div>
     </header>
   );

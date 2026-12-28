@@ -10,6 +10,7 @@ interface ExportWordButtonProps {
   chapters: Chapter[];
   className?: string;
   variant?: "primary" | "secondary";
+  label?: string;
 }
 
 export function ExportWordButton({
@@ -17,6 +18,7 @@ export function ExportWordButton({
   chapters,
   className = "",
   variant = "secondary",
+  label = "تصدير الرواية إلى Word",
 }: ExportWordButtonProps) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -61,7 +63,7 @@ export function ExportWordButton({
         aria-busy={loading}
         className={`inline-flex items-center justify-center rounded-md px-5 py-2.5 text-sm font-medium transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)] disabled:cursor-not-allowed disabled:opacity-60 ${base}`}
       >
-        {loading ? "جاري إنشاء الملف..." : "تصدير الرواية إلى Word"}
+        {loading ? "جاري إنشاء الملف..." : label}
       </button>
       {error ? (
         <p role="alert" className="text-sm text-red-700">

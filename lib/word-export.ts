@@ -5,6 +5,7 @@ import {
   Footer,
   Header,
   HeadingLevel,
+  ImageRun,
   Packer,
   PageNumber,
   PageOrientation,
@@ -16,16 +17,19 @@ import {
 import type { Chapter } from "@/types/chapter";
 import type { NovelSettings } from "@/types/novel";
 import { parseMarkdownToBlocks, type BlockNode, type InlineNode } from "@/lib/markdown";
-import { formatChapterLabel, formatDateISO, sanitizeFileName } from "@/lib/utils";
+import { formatDateISO, sanitizeFileName } from "@/lib/utils";
 
 /** Word export typography — change FONT_FAMILY to switch the document font */
-const FONT_FAMILY = "Arial";
+const FONT_FAMILY = "Traditional Arabic";
 const BODY_SIZE = 28; // 14 pt
-const TITLE_SIZE = 48; // 24 pt
-const CHAPTER_NUM_SIZE = 36; // 18 pt
-const CHAPTER_TITLE_SIZE = 40; // 20 pt
+const TITLE_SIZE = 56; // 28 pt
+const VOLUME_SIZE = 40; // 20 pt
+const PART_SIZE = 26; // 13 pt
+const AUTHOR_SIZE = 28; // 14 pt
+const CHAPTER_TITLE_SIZE = 40; // 20 pt (markdown headings inside body)
 const HEADER_SIZE = 18; // 9 pt
 const SUBHEADING_SIZE = 32; // 16 pt
+const RULE_COLOR = "8B7355";
 
 /** Trade paperback-like page: 5.5 × 8.5 inches */
 const PAGE_WIDTH = 7920; // 5.5 * 1440
@@ -44,6 +48,13 @@ const MARGIN_TOP = 1080;
 const MARGIN_BOTTOM = 1080;
 const MARGIN_INNER = 1296; // right
 const MARGIN_OUTER = 936; // left
+
+/** Near-bleed margins so the cover fills the first page */
+const COVER_MARGIN = convertInchesToTwip(0.2);
+
+/** Cover display size (pixels @ 96dpi) — fits 5.5×8.5" with 0.2" margins */
+const COVER_DISPLAY_WIDTH = 490; // ~5.1"
+const COVER_DISPLAY_HEIGHT = 737; // ~7.68" (keeps 681×1024 aspect)
 
 const FIRST_LINE_INDENT = 360; // 0.25 inch
 const LINE_SPACING = 312; // ~1.3 * 240
@@ -165,20 +176,106 @@ function blockToParagraphs(block: BlockNode, isFirstBodyParagraph: boolean): Par
   }
 }
 
-function buildTitlePage(novel: NovelSettings): Paragraph[] {
+function decorativeRule(): Paragraph {
+  return new Paragraph({
+    bidirectional: true,
+    alignment: AlignmentType.CENTER,
+    spacing: { before: 200, after: 200 },
+    border: {
+      bottom: { style: BorderStyle.SINGLE, size: 6, color: RULE_COLOR, space: 1 },
+      top: NO_BORDER,
+      left: NO_BORDER,
+      right: NO_BORDER,
+    },
+    indent: {
+      left: convertInchesToTwip(1.1),
+      right: convertInchesToTwip(1.1),
+    },
+    children: [],
+  });
+}
+
+function ornamentParagraph(text = "❖"): Paragraph {
+  return new Paragraph({
+    bidirectional: true,
+    alignment: AlignmentType.CENTER,
+    spacing: { before: 120, after: 120 },
+    children: [
+      new TextRun({
+        text,
+        font: FONT_FAMILY,
+        size: 22,
+        color: RULE_COLOR,
+        rightToLeft: true,
+      }),
+    ],
+  });
+}
+
+async function loadCoverImageData(coverImage?: string): Promise<Uint8Array | null> {
+  if (!coverImage?.trim()) return null;
+
+  try {
+    if (typeof window !== "undefined") {
+      const res = await fetch(coverImage);
+      if (!res.ok) return null;
+      return new Uint8Array(await res.arrayBuffer());
+    }
+
+    const fs = await import("fs");
+    const path = await import("path");
+    const relative = coverImage.replace(/^\//, "");
+    const filePath = path.join(process.cwd(), "public", relative);
+    if (!fs.existsSync(filePath)) return null;
+    return new Uint8Array(fs.readFileSync(filePath));
+  } catch {
+    return null;
+  }
+}
+
+function buildCoverImagePage(novel: NovelSettings, imageData: Uint8Array): Paragraph[] {
+  const ext = novel.coverImage?.toLowerCase().endsWith(".jpg") || novel.coverImage?.toLowerCase().endsWith(".jpeg")
+    ? "jpg"
+    : "png";
+
   return [
+    new Paragraph({
+      alignment: AlignmentType.CENTER,
+      children: [
+        new ImageRun({
+          type: ext,
+          data: imageData,
+          transformation: {
+            width: COVER_DISPLAY_WIDTH,
+            height: COVER_DISPLAY_HEIGHT,
+          },
+          altText: {
+            name: "cover",
+            title: novel.title,
+            description: `غلاف رواية ${novel.title}`,
+          },
+        }),
+      ],
+    }),
+  ];
+}
+
+function buildTitlePage(novel: NovelSettings): Paragraph[] {
+  const pages: Paragraph[] = [
     emptyParagraph(),
     emptyParagraph(),
     emptyParagraph(),
+    ornamentParagraph("― ◆ ―"),
     emptyParagraph(),
-    emptyParagraph(),
-    emptyParagraph(),
-    emptyParagraph(),
-    emptyParagraph(),
+  ];
+
+  pages.push(decorativeRule());
+
+  pages.push(
     new Paragraph({
       bidirectional: true,
       alignment: AlignmentType.CENTER,
-      spacing: { after: 400 },
+      spacing: { before: 280, after: novel.part ? 160 : 280 },
       children: [
         new TextRun({
           text: novel.title,
@@ -189,9 +286,94 @@ function buildTitlePage(novel: NovelSettings): Paragraph[] {
         }),
       ],
     }),
-  ];
+  );
+
+  if (novel.part) {
+    pages.push(
+      new Paragraph({
+        bidirectional: true,
+        alignment: AlignmentType.CENTER,
+        spacing: { after: 280 },
+        children: [
+          new TextRun({
+            text: novel.part,
+            font: FONT_FAMILY,
+            size: PART_SIZE,
+            color: "5C5346",
+            rightToLeft: true,
+          }),
+        ],
+      }),
+    );
+  }
+
+  pages.push(decorativeRule());
+
+  if (novel.volumeTitle) {
+    pages.push(
+      new Paragraph({
+        bidirectional: true,
+        alignment: AlignmentType.CENTER,
+        spacing: { before: 360, after: 200 },
+        children: [
+          new TextRun({
+            text: `« ${novel.volumeTitle} »`,
+            font: FONT_FAMILY,
+            size: VOLUME_SIZE,
+            italics: true,
+            color: "3F5D4A",
+            rightToLeft: true,
+          }),
+        ],
+      }),
+    );
+  }
+
+  pages.push(emptyParagraph());
+  pages.push(ornamentParagraph("· · ·"));
+  pages.push(emptyParagraph());
+
+  pages.push(
+    new Paragraph({
+      bidirectional: true,
+      alignment: AlignmentType.CENTER,
+      spacing: { before: 200, after: 80 },
+      children: [
+        new TextRun({
+          text: "المؤلف",
+          font: FONT_FAMILY,
+          size: 20,
+          color: "7A7468",
+          rightToLeft: true,
+        }),
+      ],
+    }),
+  );
+
+  pages.push(
+    new Paragraph({
+      bidirectional: true,
+      alignment: AlignmentType.CENTER,
+      spacing: { after: 200 },
+      children: [
+        new TextRun({
+          text: novel.author,
+          font: FONT_FAMILY,
+          size: AUTHOR_SIZE,
+          bold: true,
+          rightToLeft: true,
+        }),
+      ],
+    }),
+  );
+
+  pages.push(emptyParagraph());
+  pages.push(ornamentParagraph("― ◆ ―"));
+
+  return pages;
 }
 
+/** Body only — titles live on the cover page, not above the narrative. */
 function buildChapterParagraphs(chapter: Chapter, isFirstChapter: boolean): Paragraph[] {
   const paragraphs: Paragraph[] = [];
 
@@ -200,51 +382,6 @@ function buildChapterParagraphs(chapter: Chapter, isFirstChapter: boolean): Para
       new Paragraph({
         children: [],
         pageBreakBefore: true,
-      }),
-    );
-  } else {
-    // First chapter starts on a new page after title (section break handles this)
-    paragraphs.push(emptyParagraph());
-  }
-
-  const numberLabel = formatChapterLabel(chapter.chapterNumber);
-  const titleIsRedundant =
-    chapter.title === numberLabel ||
-    chapter.title === `الفصل ${chapter.chapterNumber}` ||
-    chapter.title.trim() === "";
-
-  paragraphs.push(
-    new Paragraph({
-      bidirectional: true,
-      alignment: AlignmentType.CENTER,
-      spacing: { before: 200, after: titleIsRedundant ? 400 : 120 },
-      children: [
-        new TextRun({
-          text: numberLabel,
-          font: FONT_FAMILY,
-          size: CHAPTER_NUM_SIZE,
-          bold: true,
-          rightToLeft: true,
-        }),
-      ],
-    }),
-  );
-
-  if (!titleIsRedundant) {
-    paragraphs.push(
-      new Paragraph({
-        bidirectional: true,
-        alignment: AlignmentType.CENTER,
-        spacing: { after: 400 },
-        children: [
-          new TextRun({
-            text: chapter.title,
-            font: FONT_FAMILY,
-            size: CHAPTER_TITLE_SIZE,
-            bold: true,
-            rightToLeft: true,
-          }),
-        ],
       }),
     );
   }
@@ -309,6 +446,49 @@ export async function buildNovelDocument(input: WordExportInput): Promise<Docume
     );
   }
 
+  const coverData = await loadCoverImageData(novel.coverImage);
+  const pageSize = {
+    width: PAGE_WIDTH,
+    height: PAGE_HEIGHT,
+    orientation: PageOrientation.PORTRAIT,
+  };
+  const bodyMargins = {
+    top: MARGIN_TOP,
+    bottom: MARGIN_BOTTOM,
+    right: MARGIN_INNER,
+    left: MARGIN_OUTER,
+  };
+
+  const frontMatterSections = [
+    ...(coverData
+      ? [
+          {
+            properties: {
+              page: {
+                size: pageSize,
+                margin: {
+                  top: COVER_MARGIN,
+                  bottom: COVER_MARGIN,
+                  right: COVER_MARGIN,
+                  left: COVER_MARGIN,
+                },
+              },
+            },
+            children: buildCoverImagePage(novel, coverData),
+          },
+        ]
+      : []),
+    {
+      properties: {
+        page: {
+          size: pageSize,
+          margin: bodyMargins,
+        },
+      },
+      children: buildTitlePage(novel),
+    },
+  ];
+
   return new Document({
     creator: novel.author,
     title: novel.title,
@@ -337,25 +517,7 @@ export async function buildNovelDocument(input: WordExportInput): Promise<Docume
       },
     },
     sections: [
-      // Title page — no header/footer page numbers
-      {
-        properties: {
-          page: {
-            size: {
-              width: PAGE_WIDTH,
-              height: PAGE_HEIGHT,
-              orientation: PageOrientation.PORTRAIT,
-            },
-            margin: {
-              top: MARGIN_TOP,
-              bottom: MARGIN_BOTTOM,
-              right: MARGIN_INNER,
-              left: MARGIN_OUTER,
-            },
-          },
-        },
-        children: buildTitlePage(novel),
-      },
+      ...frontMatterSections,
       // Body chapters
       {
         properties: {
