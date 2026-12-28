@@ -1,496 +1,496 @@
 ---
-title: Mille Muhammad et ses disciples.
+title: Composé par Mahomet et par ses disciples
 slug: allafahu-muhammad
 chapterNumber: 5
 published: true
 ---
 
-## Chapitre II
+## Chapitre deux
 
-## Mille Muhammad et ses disciples.
+## Composé par Mahomet et par ses disciples
 
-Ce voyage n'était pas relié, la deuxième fois que j'étais en Amérique, mais cette fois j'étais professeur invité d'une des universités islamiques de Géorgie, et je pensais que j'étais il y a longtemps, mais malheureusement j'ai quitté cette université, et j'ai quitté l'Amérique pour de nombreuses raisons, dont la plus importante était ma mère, qui voulait être à côté d'elle, et la seconde était à cause du programme scolaire de cette université, c'était à d'autres fins, loin d'être une plateforme scientifique pour étudier, apprendre, apprendre, savoir, penser, penser, penser, penser.
+Ce voyage n'a aucun lien avec le précédent. Cette deuxième fois, j'étais en Amérique comme professeur invité dans une université islamique de l'État de Géorgie. Je pensais y rester longtemps, mais, hélas, j'ai quitté cette université, et j'ai quitté l'Amérique, pour de nombreuses raisons. La plus importante était ma mère, qui voulait m'avoir près d'elle. La deuxième était que le programme enseigné dans cette université était étrange. Elle existait à des fins bien éloignées d'une tribune savante vouée à l'étude, à la connaissance de la vérité ou à l'examen de la pensée. Elle était orientée vers une pensée précise, avec un argent précis et une activité précise : une sorte de recrutement au service d'une pensée que je n'aime pas et avec laquelle je ne suis pas d'accord, une pensée qui rejette l'autre musulman et se jette dans les bras de la mécréance, du pragmatisme et de l'hypocrisie. C'était après l'invasion de l'Irak. J'allais de New York au Caire, disant adieu au voyage et à l'exil, l'exil du corps, de la raison et de l'âme. J'étais las de ce qui se passait dans le monde oriental, de ces convives qui se ruent sur son plat, même si, hélas, ils s'y ruaient à notre propre invitation. Pendant que j'étais là-bas, j'ai appris que madame Helen était décédée. J'en ai eu beaucoup de chagrin, plus que je n'en avais eu pour l'affaire qui ne s'était pas conclue. J'aurais voulu la revoir, mais, faute de temps, je ne l'ai pas rencontrée. Nous nous étions parlé plusieurs fois, et chaque fois elle avait le cœur plus tendre et était plus proche de Dieu. Je sentais dans ses paroles l'Esprit saint sur ses lèvres. Elle avait appris par cœur quelques sourates et aimait parfois me les réciter.
 
-Elle a dit : &quot; Elle souhaite que le monde soit assemblé sur Ibrahim, Ibrahim, qui n'était ni historique ni contractuellement juif ou chrétien. Elle a lu l'histoire d'Abraham dans l'Ancien Testament et dans le Coran.
+Elle disait : « Je souhaite que le monde entier soit de la religion d'Abraham. Abraham n'était ni juif ni chrétien, ni par l'histoire ni par la croyance. » Elle avait lu l'histoire d'Abraham dans l'Ancien Testament et dans le Coran. Elle a aimé Abraham avec passion et elle est morte dans sa religion. Que Dieu la couvre de Sa miséricorde, qu'Il fasse de sa tombe un jardin parmi les jardins du Paradis et qu'Il la rassemble avec Abraham et sa nation, car Abraham, que la paix soit sur lui, était à lui seul une nation…
 
-Je n'ai jamais revu Ximend dans ma vie, et j'ai appris à la ligne de ce livre de Frederick, que j'ai eu jusqu'ici à faire avec beaucoup de choses.
+Je n'ai plus jamais revu Zemand de ma vie. En écrivant ce livre, j'ai appris de Frederick, avec qui bien des choses me lient encore aujourd'hui, que Zemand était mort lui aussi, dans l'une de ses villégiatures. Quoi qu'il en soit, j'ai voulu clore le premier chapitre sur les événements par lesquels il avait commencé. Mais beaucoup d'entre eux ne conviennent ni à ce livre ni à son but, et sont racontés dans mon livre Les Aventures d'un vendeur d'histoire. J'espère le faire paraître lui aussi, et même faire paraître tous mes ouvrages par écrit, afin d'avoir l'âme et le cœur en repos et qu'ils soient un savoir utile, si Dieu le Très-Haut le veut. J'ai beaucoup tardé, et le monde m'a emporté bien loin de moi-même et bien loin de ce que j'aime…
 
-Je suis monté dans l'avion, je me suis assis dans mon coin, et j'étais à côté de la fenêtre, et c'était une deuxième fois, et si ce gars de 40 ans s'assoit à côté de moi, il pense qu'il est un homme d'affaires ou un des universitaires tordus, il a enlevé sa veste et l'a mis dans son coffre, et il s'est assis sur un sourire sans intérêt, et il a dit avant la porte de l'avion près de lui, "J'ai oublié de prendre un livre,"
+Je suis monté à bord de l'avion et je me suis assis à la place qui m'était réservée, près du hublot. Quelques secondes ont passé, et voilà qu'un homme élégant, encore jeune, dans la quarantaine, s'est assis à côté de moi. À sa mise, on aurait dit un homme d'affaires ou un universitaire éclairé. Il a ôté sa veste, l'a mise dans le coffre à bagages et s'est assis. Il m'a salué avec un sourire indifférent et je lui ai rendu son salut. Avant que l'on ferme la porte de l'avion, dont nos sièges étaient proches, je lui ai demandé de m'excuser, car j'avais oublié de prendre un livre dans mon bagage à main, au-dessus de nous. Il s'est levé en me regardant avec une sorte d'agacement. Je lui ai présenté mes excuses.
 
-J'ai dit: &quot; Vu la longueur du voyage et je ne peux pas dormir dans Voyage &quot; .
+J'ai dit : « C'est que le voyage est long, et je n'arrive pas à dormir en voyage. »
 
-De chez lui, il a pris le livre et s'est assis, puis l'appel du capitaine pour attacher la ceinture, attacher ma ceinture et me modifier, nous sommes sur la piste pour décoller.
+Il s'est levé, j'ai pris le livre et je me suis assis. Puis le commandant a demandé d'attacher les ceintures. J'ai attaché la mienne et je me suis installé. Nous étions sur la piste, prêts à décoller. Peu de temps après, j'ai ouvert mon livre, et voilà qu'il en fixait la couverture. Je l'ai regardé et j'ai souri, mais il continuait à la fixer comme s'il essayait de lire le titre, tournant la tête à droite et à gauche. Or le livre était en arabe.
 
-Il m'a dit: &quot; Vous êtes du Maroc &quot; .
-
-Elle a souri.
-
-J'ai dit: &quot; Non de l'Egypte &quot; .
-
-Il a dit, d'une autre belle façon, loin de son premier regard sur moi et ma passion: &quot; Pouvons-nous parler de l'Egypte et de l'Est &quot; .
-
-J'ai ri.
-
-Il a dit: &quot; Si vous ne voulez pas de problème &quot; .
-
-Je lui ai dit: &quot; Je suis désolé j'ai ri, mais je ris parce que tous mes voyages sont de l'artisanat et des tissus, tout cela est venu si mal organisé &quot; .
-
-Puis j'ai dit: &quot; Pourquoi pas, nous avons quelques heures pour aller à Londres &quot; .
-
-Il m'a dit: &quot; Vous êtes musulman &quot; .
-
-J'ai dit: &quot; Musulman et mon nom est Ahmad &quot; .
-
-Il a dit: &quot; Nous sommes James et heureux de vous reconnaître &quot; .
-
-Je lui ai dit: &quot; I trop &quot; .
-
-Puis lancez le titre de ce livre.
-
-J'ai dit: &quot; Au-delà de la nature du fils de Sina &quot; .
-
-Il a dit : &quot; je connais le fils d'un médecin et ses couilles, mais malheureusement je n'ai pas lu sa philosophie, ou j'ai vu ses pensées, mais même si je me spécialise dans les programmes informatiques et que j'ai un doctorat de l'Université de Phoenix, voyage beaucoup, voyage beaucoup, je n'ai pas le temps, avec mon amour de lire. &quot;
-
-Je l'admire.
-
-Puis j'ai dit: &quot; Vous connaissez un appartement pour le fils de Sena, le fils de Sina, le docteur, mais le fils de Sina est le philosophe du monde de l'astronomie, de la nature, au-delà de la nature, des dieux et de la morale... le Sofi et le dictateur &quot; .
-
-Il sourit de rire et dit: &quot; Où le fils brillant de Sina &quot; .
-
-Je lui ai dit: &quot; Le Mashreq a été occidentalisé et le Maroc est brillant &quot; .
-
-Son sourire a augmenté &quot; .
-
-Il a dit : "Que fais-tu ?"
-
-J'ai dit: &quot; Dans l'enseignement &quot; .
-
-Il a dit: &quot; En Amérique &quot; .
-
-J'ai dit: &quot; Oui, je suis en Amérique. Je suis professeur invité, en Amérique, en Egypte et dans d'autres pays & quot; .
-
-Il a dit: &quot; Votre spécialisation en philosophie &quot; .
-
-J'ai dit: &quot; Oui et quelques sciences connexes &quot; .
-
-Il a dit: &quot; Good &quot; .
-
-Il a ensuite dit: &quot; Différente connaissance a besoin de différents moyens &quot; .
-
-J'ai dit: &quot; Toutes nos connaissances sont théoriques, et les connaissances théoriques ne nécessitent pas de multiples méthodes de connaissances &quot; .
-
-Il a dit: &quot; Quel est le moyen de connaître les faits théoriques &quot; .
-
-J'ai dit: &quot; Mind... puis il y a des choses que l'esprit ne peut pas atteindre, et cela ne prend qu'en entendant &quot; .
-
-Il a dit: &quot; Quoi &quot; .
-
-J'ai dit: &quot; Comme ce livre, il parle de la nature aquatique, qui est difficile et même impossible pour l'esprit de se rendre seul, il doit soutenir &quot; .
-
-Il a dit: &quot; de &quot; .
-
-J'ai dit: &quot; Qui savait qu'ils étaient vrai &quot; .
-
-Il a dit: &quot; Like &quot; .
-
-J'ai dit: &quot; Comme Moïse, Jésus et Mohammed &quot; .
-
-Il a dit: &quot; Les connaissances maories qu'ils ont parlé de &quot; .
-
-J'ai dit: &quot; Parler de Dieu, les anges, la création du monde et au-delà de la mort à partir du compte &quot; .
-
-Il a dit: &quot; Vous croyez en ce que &quot;
-
-Il a dit: &quot; Jésus &quot; .
-
-J'ai dit: &quot; Oui &quot; .
-
-J'ai dit: &quot; Plus que ce &quot; .
-
-Il a dit: &quot; Comme quoi &quot; .
-
-J'ai dit: &quot; Je suis Jésus. &quot;
-
-Plus impressionné &quot; .
-
-Je lui ai dit: &quot; Vous êtes un Christian &quot; .
-
-Il a dit: &quot; Oui &quot; .
-
-J'ai dit: &quot; Le Vatican ou l'Est &quot; .
-
-Souris.
-
-Il a dit: &quot; Ici et là, je suis juste Jésus. &quot;
-
-J'ai dit: &quot; Priez-vous comme Jésus prie, appelez-vous comme Jésus &quot; .
-
-Il a dit: &quot; Où prier Jésus, nous prions pour Jésus &quot; .
-
-J'ai dit: &quot; Il priait dans le jardin d'un Armymani &quot; .
-
-Il a dit: &quot; Son peuple a rompu avec moi tristement jusqu'à la mort, puis saga appelle son Seigneur, puis Lam Boutros et les étudiants qui l'ont quitté et ont dormi, "Mon âme est triste à mort,?"
-
-Sentez et dites: &quot; Vous êtes un monde de lahout &quot; .
-
-J'ai dit: « &quot; Non, c'est un amant chrétien et la vérité, et puis il m'a interrogé sur le Coran, et je ne pense pas que les Corans comme la Bible et la Torah sont un livre saint?
-
-Son sourire sourit.
-
-Et j'ai dit, "En moi, il ne veut pas parler de Jésus, et pourquoi pas, Jésus a pris sa chance dans mes conversations, lui et Brahim et Moïse ont la paix, alors scellons l'anneau...
-
-Elle sourit et soupira. Il y a un autre dicton, et il veut reprendre Muhammad Sa &apos; alam.
-
-Je lui ai dit: &quot; Loin de son auteur, dans quel livre, même si Muhammad l'a écrit, et plus facile à faire pour vous, que Muhammad n'a pas pu lire et écrire, mais le donner à ses élèves &quot;?
-
-Mais vous avez lu le livre de Muhammad Syd James.
-
-Il a dit: &quot; Je lis de lui mais pas beaucoup &quot; .
-
-J'ai dit: &quot; et vous le contrôlez avant de le lire tout &quot; .
-
-J'ai dit: &quot; Vous aimez ce que j'ai lu? &quot;
-
-J'ai dit: &quot; Qu'est-ce que j'ai lu dans son &quot; .
-
-Il a dit: &quot; J'ai lu différents sujets, y compris des histoires de livres sur les prophètes d'Israël... et quelques versets sur la création et la formation &quot; .
-
-J'ai dit : « Convenez-vous que les sujets que j'ai lus étaient spéciaux ou non, qu'il est un écrivain et un écrivain très spéciaux, qu'il est un écrivain existentiel, et au-delà de l'existence de son silence, alors dites-moi, pour l'amour de Dieu, vous êtes un bon lecteur, mais malheureusement vous n'avez pas lu toute la gendarmerie de Muhamad, mais pouvez-vous, à travers vos lectures, me faire sortir une théorie épique ou construire une philosophie entière qui ne déteste pas.
-
-Ce bâtiment absurde, qui ne contrevient pas à une loi scientifique ancienne ou nouvelle, ni à une règle de parfum et de logique archipélagique, ou à une vision scientifique pratique des architectes, est une théorie scientifique qui a été démontrée par ses preuves, son contrôle et son expérimentation, comme indiqué dans Muhammad &apos; s livre.
-
-Tu as fermé James comme il dit finir avec ta passion.
-
-J'ai dit, &quot; Le monde de l'histoire et de la religion, le monde de l'astronomie et de la médecine, le monde de la loi et de la législation, mais le monde de soi, ses parties et ses formes, il n'y a personne dans le livre de Muhammad Je marcherai avec vous plus tard.
-
-Regardez Jésus, ce miracle vivant et le grand esprit qui appelait ce ciel spirituel, et cette honnêteté du règne et de l'hypocrisie, qui ne trouve rien à sa tête, n'ont pas laissé de roi ni de gloire, et son avidité est dans le royaume de Dieu, et son royaume n'est pas de ce monde changeant, à la main de tous, une simple main criant à Dieu pour désamorcer ce trophée.
-
-Vous adorez Jésus Mohammed, l'auteur de ce livre, comme vous le prétendez, suivi de centaines de millions de personnes dans le monde qui n'adorent pas Muhammad, n'a pas été adoré depuis que vous prétendez avoir écrit ce livre à notre époque et même au-delà.
-
-Il a dit: &quot; Dans le livre, il écrivait, comme vous le prétendez, qu'il est humain, qu'il meurt, qu'il calcule, qu'il est, qu'il est, et qu'il, sans dessiner une vue proche ou lointaine de sa Jérusalem, ou de son Kamal, mais &quot; .
-
-Il a dit: &quot; Pour lui-même dans son livre, et Muhammad Al Rassoul a été évacué par les messagers &quot; .
-
-Il a dit: &quot; Pour lui-même, vous n'êtes que de mauvais &quot; .
-
-Il a dit: &quot; Pour la même raison, vous devez faire la communication, il s'est dit qu'il a même fini de trouver des choses ou de faire des choses qui sont punissables.
-
-Monsieur Muhammad.
-
-Il a dit: &quot; Le club appelé comme Moïse et Jésus, adorer Dieu et Dieu. &quot;
-
-Il a dit: &quot; A-t-il dit: &quot; Jésus adore Dieu et Dieu. &quot;
-
-J'ai dit: &quot; Oui &quot; .
-
-Tu n'as même pas lu ta Bible comme je devrais la lire.
-
-Oui, monsieur, il a dit: &quot; Quand un des fils d'Israël &apos; l'a vu parler, eh bien, je lui demande quel est le premier commandement. &quot;
-
-Il a dit: &quot; Écoutez, Israël, que Dieu est un seul Dieu et Dieu aime tout votre cœur, et que le message éternel est de connaître Dieu. &quot;
-
-Qui est Dieu, M. Jacques, est un bon dimanche, comme Jésus l'a dit, non pas pour m'appeler bon, mais le bon est Dieu, et comme indiqué dans l'ignorance. &quot;
-
-Il a dit: &quot; Je suis l'un et je suis l'autre et aucun autre dieu. &quot;
-
-Comme d'habitude, avec son beau sourire.
-
-Il a dit: &quot; Nous retournons au livre de Muhammad &quot; .
-
-J'ai dit, &quot; Prenons le débat autrement. Que veut Muhammad derrière son livre comme tu dis ? &quot;
-
-Tessa l'a nié lui-même dans son livre.
-
-Il a dit: «Je suis humain, je poste à Mala, qui l'a rejeté comme pauvre, veut aussi un roi, qu'il a rejeté comme un homme simple, qui veut savoir quoi et pourquoi, il appelle Dieu à s'unir, que Dieu est celui qui n'a ni partenaire ni personne, et qu'il n'est pas comme des êtres humains, pas comme quoi que ce soit, et peu importe la puissance que vous êtes, vous ne serez pas en mesure d'atteindre mais de l'entourer, ce qu'il est Ibrahim, Moïse, Moïse, est ce qu'il est ce qu'il est Ibrahim, Moïse, Moïse, et Heaah et Heaah.
-
-Il a dit: &quot; Pour lui-même, je n'ai aucune idée de ce que les messagers font à moi ou à vous. Tout ce qu'il a dit était d'adorer Dieu, Dieu, Dieu, Dieu, Dieu, et le disciple du stade Brahim.
-
-Ce que je t'ai dit avant, nous l'emmenons pour l'entendre dire par l'honnête, honnête, Muhammad l'appelle.
-
-Puis ce que Muhammad appelait, appelait la morale, pas les mots, représentés par eux, auxquels le tireur et le Danny ont témoigné que c'était le modèle unique de la morale et de la morale, c'était le même que tous les messagers avant elle, mais c'était le même que les Socrates, les rasoirs et les écoles de la morale, mais à tout être humain qui tenait une mutinerie, et puis la philosophie et la propagande fraternelle de la race humaine était la fraternité de son maître.
-
-Il a dit: &quot; Dans son livre, il a écrit &quot; ?
-
-« Les gens, je vous ai créés du mâle et de la femelle, et nous vous avons fait des gens et des tribus pour savoir que Dieu vous bénisse, non pas les Arabes, pas les Juifs, pas les Romains, mais le plus sacré de la dignité humaine, est l'unification de Dieu et de son vocabulaire dans le secret et le public.
-
-Les gens ont aussi été forcés de tuer, de voler, de fraises et de les attacher au visage et au ventre, et tout ce qui corrompt le ver entre les frères humains Muhammad n'a pas imposé sa religion, qu'il a prétendu être, mais a fait de la liberté un mandat,
-
-Il a dit: &quot; De Sah, Filli croire et de la scie de Flicker, mais son visage &quot; .
-
-Il a dit: &quot; Pour eux-mêmes, ils ne sont pas en contrôle, faisant la responsabilité d'agir, Son Altesse, l'appel ne parvient pas à imposer, ou de forcer Dieu, c'est le livre de Muhammad &apos;. &quot;
-
-Alors que, après avoir examiné la législation de Muhammad fondée sur l'égalité entre les êtres humains, personne ne préférerait à l'autre dans l'échelle minimale,
-
-Il a dit: &quot; Si Fatima bint Muhammad a été volé pour couper Muhammad &apos; s main &quot; .
-
-La loi de Muhammad &apos;, comme elle l'affirme, est un miracle dans l'héritage, le mariage, le divorce, les orphelins, les femmes et les enfants &apos; s droits, l'interaction entre l'homme et lui-même, et entre ses parents et ses enfants, ses voisins, sa tribu et son pays, même avec l'infraction de croyance, c'est le livre de Muhammad &apos;.
-
-C'est un miracle dans les droits voisins et connexes, mais un miracle dans le commerce, les contrats et les lois monétaires avec des contrôles moraux fratricides humains qui ne sont pas monopolisés, trompés et frauduleux.
-
-Mehmeta parle d'âges, d'âges, de lois anti-corruption, de corruption, d'informatisation, de corruption sur terre, de colle et de fierté.
-
-Alors qu'est-ce qu'après que Muhammad a développé et créé les lois d'origine du monde, comment créer et qui, avant tout le monde &apos; s scientifiques dans ses siècles, est prétendument l'imposition de LaBlas, qui parle de la plus grande explosion Muhammad a parlé il ya mille quatre cents ans?
-
-Même les étapes de la formation de l'embryon, qui a été rapidement connu, ont été dits par Muhammad dans un arrangement scientifique complet, à laquelle elle a plus tard atteint seulement la radiologie, sans une erreur? Il y a plus de mille et cent ans.
-
-Les étapes de la vie humaine sont également décrites par Muhammad dans son village et seraient détaillées en détail.
-
-Il a parlé des mers, de leurs tours, de leurs rivières et de leurs voisins, bien que dans un environnement désertique il n'ait pas chevauché ou inhalé une rivière, en parlant de elle, de son origine et de son écoulement, ainsi que de la théorie de l'eau, de l'évaporation, des nuages, de la pluie et du vent.
-
-Mehmet a parlé de l'équilibre délicat dans le mouvement des terres et des planètes, en parlant du mouvement des planètes, du mouvement des terres et même des montagnes ?
-
-Les montagnes se déplacent, oui, M. James, dit par Muhammad, dans un livre fait par Muhammad, qui n'est pas encore découvert, mais sur des choses qui n'ont pas encore été découvertes...
-
-Alors vous prétendez que Muhammad a écrit ce livre...
-
-Fais attention à James et ferme la main sur sa tête.
-
-Il a ensuite dit: &quot; Je ne peux pas dire après ce que j'ai dit que Muhammad sait tout cela. Comment un homme de ma mère ne lit pas ou n'écrit pas dans un environnement sec d'esprit déraisonnable et un désert aride viennent avec toute cette science et connaissance &quot; .
-
-J'ai dit: &quot; Oui, en effet, ce miracle de Muhammad, chaque messager avec un miracle matériel, mais Muhammad &apos; miracle, ce livre, qui a été porté à l'attention de Dieu &apos; et promis d'être préservé, n'a pas été modifié, changé et n'a pas été déformé &quot; .
-
-J'ai alors dit: &quot; Certainement, Monsieur, ne sait pas quel spécialiste ou marin sur terre, les sciences humaines et les dieux nous ont fait sortir. C'est ce que nous avons trouvé dans toute l'histoire comme cela, même si nous trouvons une production intellectuelle pratique que nous trouvons avec de grandes erreurs et manque, et personne n'est d'accord avec elle. &quot;
-
-Si vous ajoutez à cela toute la délinquance linguistique de la déclaration et l'ingéniosité de la phrase, la profondeur du concept et la beauté de l'ingrédient, l'impact psychologique de mon cœur, le déchirement des larmes, la fraternité dont, entendue, est frustrée d'un sentiment qui sort de l'environnement humain gris, est brisé avec elle dans le monde qu'il est une maison où Muhammad n'est jamais à dire, et Muhammad est à dire, et à dire, et à dire qu'il est à dire qu'il est un scindé avec un scindé.
-
-Dis que je ne te dis pas que j'ai les vœux de Dieu que je n'apprends pas à chanter, et je ne peux pas te le dire, James, si je ne peux pas te dire que je te le dis, si je n'écris que ce que je veux penser est vrai.
-
-Il a dit: &quot; Cela fait deux heures que vous n'avez pas parlé de plaisir et votre point de vue n'est pas ambigu, mais vous vous faufilez facilement dans l'esprit, avec tout le plaisir et la passion, mais laissez-moi poser une question de l'étonnante merveille que lorsque vous parlez de Muhammad, vous mettez ce génie saint autour de lui. &quot;
-
-Je l'ai regardé comme un fan !
-
-J'ai dit, &quot; M. James, j'ai oublié quelque chose d'important, vous avez dit: &quot; Muhammada Alf, ce livre, et je parle du livre, pas de Muhammad, qui a prétendu être mille, un livre qui est déjà saint, avec une science sacrée et avec un esprit plus fort, sain et fidèle, que j'ai confondu Muhammad avec le livre, et c'est le mélange de Mahmoud La Mohameda et le seul livre &quot; .
-
-Avec un large sourire de moi, il porte une main pour comprendre ma prétention que Mehmeta et le Livre Un, et non pas comme Jésus-Christ et je l'ai dit, celui qui a vu le Coran a vu Muhammada, par rapport à Jésus qui m'a vu vu le père & quot; .
-
-Il regarda devant lui et regarda son visage de façon profonde et réfléchie, qu'il comprit ce qu'il voulait dire, puis il se retourna.
-
-Il a dit: &quot; Ne pensez-vous pas que la réalité actuelle et ce que les musulmans traversent à travers le monde a besoin d'un arrêt, comme ils disent, une comparaison entre origine et dispersion &quot; , puis arrogance &quot; .
-
-&quot; L'esprit d'al-Qa &apos; idah &apos; est pris du livre de Muhammad, que les bombardements par les gens qui proscrivent l'Islam utilisent Muhammad &apos; s mots, est-ce Muhammad &apos; mot?
-
-Contrairement à ceux-ci, les observations que nous avons et nous tenons avant en Amérique sont ces musulmans qui viennent avec l'odeur de l'huile aux stations balnéaires de Floride et de jeu à Vegas, et les vignobles, boissons, bars, etc. suivants, en contravention de ce que vous avez dit, M. Ahmed, sur le livre de Muhammad et les deux équipes sont affiliés à?
-
-Pouvez-vous m'expliquer ?
-
-J'ai dit: &quot; Cher Jacques maintenant, nous sommes hors du livre de Muhammad et Muhammad &apos; à ceux qui prétendent être affiliés à Mohammed, et qu'il est attaché aux paroles de Muhammad, qui veulent parler de Muhammad ou ceux qui prétendent être à sa suite comme ils sont sur l'approche de Muhammad.
-
-Il a regardé et dit: &quot; Quelle différence &quot; .
-
-J'ai dit: &quot; La différence entre Jésus et ses disciples, Moïse et ses associés de droit, est-elle marquée par l'erreur des coraux dans son invitation, ou le concierge était-il dans la peau de Moïse? &quot;
-
-Je vous donne un exemple, il y a d'innombrables églises, ainsi que d'innombrables et innombrables sectes, qui suivent Jésus, sans doute à votre avis au moins il y a une différence qui appartient à Jésus. C'est un blagueur, que pensez-vous dans l'Église Untreal, croyez-vous en ce qu'ils disent &quot; .
-
-James a dit non.
-
-J'ai dit: &quot; Vous appartenez à Jesus &quot; .
-
-Il a dit: &quot; Non &quot; .
-
-J'ai dit: &quot; C'est de votre point de vue, votre communauté, votre doctrine et votre chroniqueur, c'est ça. &quot;
-
-Il a dit: &quot; Oui &quot; .
-
-J'ai dit: &quot; De leur visage, ce sont les gens du Christ qui connaissent la vérité du Christ qui croient vraiment en Jésus et ce que Jésus a déclaré &quot; .
-
-Avez - vous déjà demandé quelle vérité Jésus suit?
-
-Je pense qu'il est évident que tout le monde prétend suivre Jésus, et il vous a expliqué que nous sommes devant deux choses que j'ai appelées le consentement et une violation.
-
-La première est d'être d'accord avec ce que font les spoilers musulmans pour ce que Muhammad a dit ou l'a appelé, et permettez-moi de dire le terme spoilers, pas terroristes. Il s'agit de corriger les concepts du public. Parlons.
-
-D'abord vous prétendez appliquer ce que Muhammad a dit.
-
-Et la seconde est contre mon cher Jacques à la fac ce que Muhammad l'appelait.
-
-À travers les deux groupes auxquels j'ai fait référence, je dis que l'islam est innocent des deux, mais qu'il est de couler le titulaire dans le sujet en disant chacun, ce qui est contraire aux deux groupes &apos; mandat, et est contraire aux règles simples de la logique, mais à votre croyance que des centaines d'églises y sont attachées en tant que sorcière.
-
-Celui-là...
-
-Alors que le terme de corruption est général impliquant les musulmans et d'autres, il couvre chaque spoiler dans le pays, qui, comme je l'ai dit, a été expressément mis fin, comme je l'ai dit, est que Muhammad n'aime pas les spoilers, mais ne soyons pas inclusifs et allons à la clarification.
-
-Si Ahmed vous dit: &quot; Donc, ainsi que &quot; .
-
-Il a dit: &quot; C'est la parole de Jésus dans la Bible, que je suis d'accord de revenir à la Bible pour prouver la véracité d'Ahmad &apos; dans sa déclaration &quot; .
-
-Il a dit: &quot; Oui &quot; .
-
-J'ai dit: &quot; La chose la plus simple est d'extraire ce qu'Ahmed a dit d'Ayatt dans la Bible, puis de penser si c'est le consentement de Mahad Ahmad et si oui ou non, si Ahmed utilise une mesure de commodité et l'introduise à l'interprétation de Fender &apos;. &quot;
-
-Il vous a dit: &quot; Un Ahmad a été mal interprété, et en tant que chrétien, il faut l'interprétation de Ahmad Um Fender &quot; .
-
-Il a dit: &quot; Avec l'interprétation de Fender, ou l'interprétation de scientifiques amateurs adoptés, oui bien et puis, si je l'offre à Ahmed, et il vous dit: &quot; L'interprétation (Mcarios) dit autrement et est d'accord avec mon point, et l'interprétation (Theodore Stileanopolis) ne dit pas théoriquement, ni le point de vue de Fender &apos;, ce qu'il fait &quot; .
-
-Il a dit: &quot; Expliquez que je travaille l'esprit dans le texte, et je ne tourne mon esprit à personne. &quot;
-
-J'ai dit: &quot; Prenons-le dans le premier modèle de spoilers sur Terre, si les Corans écrits par Muhammad viennent! &quot;
-
-Un tribunal d'une grande importance est une connotation nécessaire au sens général de l'abstention et ne peut se permettre de se limiter à l'inviolabilité de la corruption dans le pays, à l'inviolabilité de l'agression contre autrui et à l'inviolabilité absolue du meurtre.
-
-Il a dit: &quot; Cela n'a pas besoin d'interprétation ou d'interprétation qui est nécessairement le concept de mental &quot; .
-
-J'ai dit: &quot; Pour les choses que vous attachez à Muhammad &quot; .
-
-Elle a dit: &quot; Ceci est clairement sans ambiguïté et non interprété &quot; .
-
-Il a dit: &quot; Pourquoi prétendent-ils appliquer ce que Muhammad a dit, et c'est son acte, la méthodologie et même sa façon &quot; .
-
-J'ai dit: &quot; Il y a une illusion donc je vous ai dit qu'il faut l'interpréter et l'arrêter pour ce qu'il est, par exemple, Dieu dit venir. &quot;
-
-Regardez-le, souriez de moi avec le tiroir dit Muhammad !
-
-Les surveillants, où vous les avez trouvés, sont associés au passé et à l'espace ultérieur et ne peuvent jamais adopter une règle générale, en raison de l'absence d'un contexte contraignant, de l'absence d'interaction de l'esprit naturel avec lui, des célébrités régnantes des attaques les plus récentes et même de toutes les guerres, et de l'incompatibilité des règles du droit humanitaire naturel, qui sont basées sur elles et qui sont contraires à la liberté de la communément revendiquée par Muhammad.
-
-Alors.
-
-Il a dit :
-
-Ils ont combattu pour Dieu qui vous a combattus et ne comptait pas sur Dieu pour ne pas aimer les agresseurs.
-
-Et vous donner un exemple de l'ancienne alliance, dans le voyage de Jashwa disant ce que signifie ne pas laisser sur Terre la même vie qu'un être humain ou un don? &quot;
-
-Ce qui interprète ce texte, M. James, Scott suivit ensuite.
-
-Il a dit: &quot; Je pleure tellement pour meurtre, destruction et destruction &quot; .
-
-J'ai dit: &quot; Et je le partage avec vous à l'université, et pas seulement moi, tous les musulmans sauf l'homosexualité de la base, et la règle ici est la mesure, pas le nom &quot; et je ris.
-
-James a jeté le collier de son scanner de cerveau et ensuite l'a commencé avec un sourire avec une voix d'illumination, frère James, qui a créé la base? Qui a convoqué les textes homosexuels de la corruption sur le terrain, des transports, des armes, de l'itinéraire et du financement, et pourquoi?
-
-Ferme ta gueule et attends avec impatience de chercher qui ne le comprend pas.
-
-Il a dit: &quot; Que voulez-vous dire &quot; .
-
-J'ai dit: &quot; Allons un peu en politique &quot; .
-
-Il a dit, "Non, avant le monde de la politique, c'est la première équipe, mais vos paroles à ce sujet, bien qu'il soit logique de vous rencontrer et d'être proche des exemples et de la déclaration que Muhammad a dit, mais j'ai des questions à ce sujet, mais cela prend beaucoup de temps et je dois être plus familier avec elle, et je ne suis pas un spécialiste et je ne peux pas dire que je serai."
-
-Avec la deuxième équipe de musulmans, ne connaissent-ils pas les enseignements de Muhammad ?
-
-J'ai souri et dit : &quot; L'humanité n'est pas d'accord, et en plus du goût de la triade humaine, elle bat tant, sourires et triades ! &quot;
-
-J'ai dit: &quot; Oui, l'homme est un objet, un esprit et une âme, ce qui est le but de ma triade &quot; .
-
-Dans un monde rempli de matériel et de matérialité, surtout quand il est facile pour vous de conduire, c'est humain dans toutes ses complications et liberté, et pourquoi partir, Ben Laden de la plus riche Arabie Saoudite, et il était un garçon de type deux ans dont nous parlons.
-
-C'est lui qui leur dit de boire, de s'évanouir et de jouer, à la première catégorie de meurtre, de chiffrement et de djihad au nom de l'Amérique.
-
-Cette fois, le sourire de James a un son comme une tonne de moteurs à réaction sur lui. James, qu'en dites-vous, M. Ahmed, je pense que de la gravité de votre esprit, vous allez de la réalité au-delà, sans un bon regard sur elle et moi-même, qui pouvons convaincre un Américain en ce moment que ben Laden et Al-Qaïda font l'urgence?
-
-J'ai dit: &quot; M. James, quel est le point de la règle, qui a nommé, surtout quand vous savez que le nom n'a pas de soutien juridique, mental, politique ou oriental &quot; .
-
-Il m'a regardé et a dit : "D'où vient-il ?
-
-Ici, j'ai ri et dit: &quot; La réponse est, d; oui, monsieur, est sans fondement du livre de Muhammad, et son lien est documenté dans la guerre froide &quot; .
-
-Il a dit, "Est-ce un autre nom de livre?"
-
-J'ai ri de moi et mon esprit a beaucoup à voir avec ce que je veux parler et expliquer, de la base. &quot;
-
-J'ai dit, "Pourquoi ne traduisons-nous pas le mot en anglais, pourquoi le dites-vous en arabe?"
-
-Jusqu'à ce que vous le disiez, c'est étonnant comme sa proportion et sa composition.
-
-Il a dit: &quot; Je ne sais pas si sa traduction est un nom arabe, nous le proclamons comme Islam ou Muhammad. &quot;
-
-J'ai dit: &quot; Il est évident la définition de mystère &quot; .
-
-J'ai dit : "Vous savez ce qu'est un programme Socrate ?"
-
-Il a dit: &quot; Obstétricisation &quot; .
-
-J'ai dit: &quot; Un mot sans concept ou définition est un mot qui est taché, et ses ratifications sont douteuses, si vous parlez dans un mot qui ne passe pas. Elle doit être définie.
-
-Puis j'ai dit, &quot; Mon ami, il est déjà déplacé dans la compréhension islamique et sans expression, parce que c'est une traduction de vos qualités, dans notre langue, qui signifie ce sur quoi il est basé, comme les règles de construction, une règle générale de la science, ou un chercheur, voyez-vous qu'elles ont été conçues dans un certain sens &quot; .
-
-Il a dit: &quot; Il peut être construit et fondé pour une nouvelle idée &quot; .
-
-J'ai dit: &quot; Muhammad &apos; pensée n'est ni nouvelle ni nouvelle. &quot;
-
-Puis j'ai dit: &quot; Cela ne suit pas l'idée de Ben Laden &apos; qui ne sort pas du texte, et le nouveau a la décence et la misère, et s'il choisit le nom, il choisit seulement un terme vraiment légitime dérivé du livre de Muhammad &apos;?
-
-Ou son année, comme le terme jihad et autre, d'où ce nom vient, pas seulement le nom, mais l'origine et la preuve.
-
-Il a dit: &quot; Je ne sais pas et je ne comprends pas &quot; .
-
-J'ai dit: &quot; Le mot est traduit en arabe de l'anglais. C'est la base de données (Database) et il a un regard sur son visage quand il la répète deux fois dans une ligne &quot; .
-
-Il a dit: &quot; Ceci est la traduction de &quot; .
-
-J'ai dit: &quot; Oui &quot; .
-
-Il a dit: &quot; Je travaille dans ce domaine &quot; .
-
-Elle riait de la voix de sa voisine.
-
-Puis j'ai dit, "Bahmez, puis tu es de la base."
-
-Il riait trop fort pour payer son dos à l'avant et au dos.
-
-Il a dit: &quot; Pour moi, M. Ahmed est un jour d'âge, une nouvelle idée et une nouvelle terminologie si je voulais l'avoir pour me coûter toute une vie, et même un fait qui n'aurait jamais venu à mon esprit &quot; .
-
-Elle sourit et le remercie.
-
-Il a ensuite dit: &quot; Plus &quot; .
-
-J'ai dit: &quot; Oui, la base de la base de données faite par le service de renseignement américain de ce groupe, qui comprend l'idée, les exécutants et les assistants, est soit de combattre la Russie dans tous les pays européens et assiégés de partout et de l'intérieur, jusqu'à ce que ses pensées soient terminées et que son leadership soit supprimé, et il n'y a qu'un seul pôle qui gouverne le monde, qui est vous, depuis les années 1980, vous avez adopté l'idée de jihad &quot;
-
-J'ai ri et j'ai dit: &quot; Vous êtes des moudjahidines, M. James, mais vos zèbres ont dû avoir des opinions religieuses et ont dû avoir des justifications et des preuves religieuses, les anciens et un groupe exerçant cette religion. Les assistants étaient des intellectuels, de l'argent, des hommes à travers le royaume ou certains groupes qui ont toujours été promus par des ancêtres ou des frères, surtout en faisant sortir les Saints Pères des Saints Pères.
-
-Voici Al-Qaïda, un djihad américain aux mains islamiques !
-
-Il m'a regardé avec des yeux de surprise.
-
-Il m'a dit: &quot; Je crois ce que vous dites &quot; .
-
-J'ai dit: &quot; Cherchez ce mot en arabe, vous saurez ce que cela signifie et puis cherchez-le dans n'importe quelle traduction du livre de Muhammad, suivi d'un enthousiasme pour ce qu'il prétend, vous ne trouverez plus jamais, &quot;.
-
-Je lui ai dit: &quot; Il y a un livre de dépôts américains de l'écrivain John Espezito, l'indicible guerre, la terreur de l'Islam, a essayé de le lire avec beaucoup de choses profondément dans l'esprit des spoilers en termes d'humour, de lettre, d'exposition et de prise, James a sorti un cahier de la veste et sans le nom du livre souriant et son sourire est toujours suspendu...
-
-Il a dit: &quot; Je dois laisser mon journal ici &quot; .
-
-Il a pris le cahier, puis il a écrit à moins que je ne le voie, puis il l'a écrit.
-
-"Pour la première fois sans M. ou cher, je dois vous avouer."
-
-J'ai souri et dit: &quot; Donc vous êtes catholique &quot; .
-
-Il riait fort.
-
-Il a dit: &quot; Vous attachez toujours une blague même à travers le sujet &quot; .
-
-Puis, pour la première fois, j'admets sincèrement avoir rencontré quelqu'un qui est simpliste et intact, mais ce que je ressens, c'est le confort complet qui remplit ma poitrine à travers votre conversation. J'ai vu les débats, lu beaucoup de livres, suivi beaucoup de programmes, et j'ai récupéré de l'information avec des sources de questionnement, ou n'ai pas été à l'aise de recevoir, soit de l'orateur ou autre, mais avec vous.
-
-J'ai eu un sourire souriant qui a peint mon visage avec stress.
-
-Regarde, James.
-
-Il a dit, &quot; Honnêtement, parce que vous ne pensez pas trop, et malgré votre approche mentale, vous le déchirez avec votre battement de coeur pour qu'il puisse sortir de mon thorax &quot;, et bien que j'essaie toujours d'être intercepté, je n'ai aucun argument pour soutenir mon objection, mais la question de mon esprit et me pardonner pour plus lourd, pourquoi avez-vous le baiser de l'Islam, et pourquoi les Saouds et les groupes musulmans d'Amérique veulent-ils?
+Il m'a dit : « Vous êtes du Maroc. »
 
 J'ai souri.
 
-Et puis j'ai dit, "Cher Jacques, ici nous quittons le printemps net de l'amour à travers ce que Muhammad a dit et se dirige vers un crime humain (politique et politique), et ici vous ne trouverez pas de passion dans mes paroles, pas de pouls autour de mon cœur, pas de passion de ma poitrine, nous tomberons de sagesse irresponsable, amour fraternel, la lumière des cieux, les origines du parfum, les humains.
+Je lui ai dit : « Non, d'Égypte. »
+
+Il a dit, sur un tout autre ton, agréable, loin de son premier regard agacé : « Pourrions-nous bavarder un peu de l'Égypte et de l'Orient ? »
+
+J'ai ri.
+
+Il a dit : « Seulement si vous le voulez. Il n'y a pas de problème. »
+
+Je lui ai dit : « Pardonnez-moi d'avoir ri. Je ris parce que tous mes voyages sont faits de dialogues et de discussions, et tous sont venus ainsi, sans être préparés. »
+
+Puis j'ai dit : « Pourquoi pas ? Nous avons quelques heures devant nous avant d'arriver à Londres. »
+
+Il m'a dit : « Vous êtes musulman. »
+
+J'ai dit : « Musulman, et je m'appelle Ahmed. »
+
+Il a dit : « Moi, c'est James, et je suis heureux de faire votre connaissance. »
+
+Je lui ai dit : « Moi aussi. »
+
+Puis il a ajouté : « Quel est le titre de ce livre ? »
+
+J'ai dit : « La Métaphysique, d'Avicenne. »
+
+Il a dit : « Je connais Avicenne le médecin et j'ai lu des choses sur lui, mais, hélas, je n'ai pas lu sa philosophie ni pris connaissance de ses idées. Ma spécialité, ce sont les logiciels informatiques, et j'ai obtenu mon doctorat à l'université de Phoenix. Je me déplace beaucoup, je voyage beaucoup, et je n'ai pas le temps, malgré mon amour de la lecture. »
+
+Je lui ai adressé un regard d'admiration.
+
+Puis j'ai dit : « Vous connaissez un seul côté d'Avicenne, Avicenne le médecin. Mais Avicenne, c'est le philosophe, le savant de l'astronomie, de la nature et de ce qui est au-delà de la nature, de la théologie et de l'éthique… le soufi et l'homme de lettres. »
+
+Il a souri en riant et a dit : « Où en est l'Orient par rapport à Avicenne ? »
+
+Je lui ai dit : « L'Orient s'est occidentalisé, et l'Occident s'est orientalisé. »
+
+Son sourire s'est élargi.
+
+Il a dit : « Que faites-vous dans la vie ? »
+
+J'ai dit : « J'enseigne. »
+
+Il a dit : « En Amérique ? »
+
+J'ai dit : « Oui, en Amérique. Je suis professeur invité, en Amérique, en Égypte et dans d'autres pays. »
+
+Il a dit : « Votre spécialité est la philosophie ? »
+
+J'ai dit : « Oui, et certaines sciences qui s'y rattachent. »
+
+Il a dit : « Bien. »
+
+Puis il a dit : « Les connaissances diverses demandent des moyens divers. »
+
+J'ai dit : « Nos connaissances sont toutes théoriques, et les connaissances théoriques n'ont pas besoin de multiples moyens de connaître. »
+
+Il a dit : « Quel est le moyen de connaître les vérités théoriques ? »
+
+J'ai dit : « La raison… Et puis il y a des choses que la raison ne peut atteindre et qui ne se reçoivent que par l'écoute. »
+
+Il a dit : « Quoi donc ? »
+
+J'ai dit : « Comme ce livre. Il parle de ce qui est au-delà de la nature, et il est difficile, impossible même, que la raison y parvienne seule. Il lui faut un appui. »
+
+Il a dit : « De la part de qui ? »
+
+J'ai dit : « De la part de ceux dont on connaît la véracité. »
+
+Il a dit : « Qui, par exemple ? »
+
+J'ai dit : « Moïse, le Christ et Mahomet, par exemple. »
+
+Il a dit : « Et de quelles connaissances de l'au-delà ont-ils parlé ? »
+
+J'ai dit : « Ils ont parlé de Dieu, des anges, de la création du monde et de ce qui vient après la mort, le jugement. »
+
+Il a dit : « Vous croyez au… »
+
+Il a dit : « Christ ? »
+
+J'ai dit : « Oui. » Il m'a regardé avec étonnement.
+
+J'ai dit : « Et même plus que cela. »
+
+Il a dit : « Quoi, par exemple ? »
+
+J'ai dit : « Je suis le Christ dans sa voie. »
+
+Il s'est étonné davantage.
+
+Je lui ai dit : « Vous êtes chrétien. »
+
+Il a dit : « Oui. »
+
+J'ai dit : « Le Vatican ou l'Orient ? »
+
+Il a souri.
+
+Il a dit : « Ici et là. Je suis simplement disciple du Christ. »
+
+J'ai dit : « Priez-vous comme prie le Christ ? Invoquez-vous Dieu comme le Christ L'a invoqué ? »
+
+Il a dit : « Où le Christ a-t-il prié ? C'est nous qui prions le Christ. »
+
+J'ai dit : « Il priait dans le jardin de Gethsémani. »
+
+« Il a dit à ses compagnons : Veillez avec moi, mon âme est triste jusqu'à la mort. Puis il est tombé prosterné, invoquant son Seigneur. Puis il a fait des reproches à Pierre et aux disciples qui l'avaient laissé et s'étaient endormis. (Mon âme est triste jusqu'à la mort !?) Ô mon Père, s'il est possible, que cette coupe s'éloigne de moi ; toutefois, non pas comme je veux, mais comme Tu veux. »
+
+Il a souri et a dit : « Vous êtes théologien. »
+
+J'ai dit : « Non, mais j'aime le Christ et la vérité. » Puis il m'a devancé par une question sur le Coran et a dit : « Je ne crois pas que le Coran soit un livre sacré comme l'Évangile et la Torah. Je pense que c'est Mahomet qui a composé ce livre. »
+
+Je lui ai rendu le sourire qu'il m'adressait.
+
+Je me suis dit : « Il ne veut pas parler du Christ. Et pourquoi pas ? Le Christ a eu sa part dans mes discussions, lui, Abraham et Moïse, que la paix soit sur eux. Concluons donc par le Sceau des prophètes… »
+
+J'ai souri et soupiré : en voici encore un qui parle sans savoir et veut prêter à Mahomet ﷺ ce qui n'est pas de lui.
+
+Je lui ai dit : « Laissons de côté son auteur : quel livre ! Même si c'est Mahomet qui l'a écrit. Et je vous facilite les choses : Mahomet ne savait ni lire ni écrire, il l'a dicté à ses disciples !? »
+
+« Mais avez-vous lu le livre de Mahomet, monsieur James ? »
+
+Il a dit : « J'en ai lu une partie, mais pas beaucoup. »
+
+J'ai dit : « Et vous le jugez avant de l'avoir lu en entier ? »
+
+J'ai dit : « Ce que vous avez lu vous a-t-il plu ? » Il n'a pas répondu.
+
+J'ai dit : « Et qu'y avez-vous lu ? »
+
+Il a dit : « J'y ai lu des sujets divers, en particulier les récits du livre sur les prophètes des fils d'Israël… et quelques versets sur la création et la genèse. »
+
+J'ai dit : « M'accordez-vous que les sujets que vous avez lus étaient remarquables, ou non ? que c'est un ouvrage et un livre très particulier, un ouvrage qui traite de l'existence et de ce qui est au-delà de l'existence ? » Il s'est tu, et j'ai continué : « Dites-moi, au nom de Dieu : vous êtes un bon lecteur, comme vous l'avez dit, même si, hélas, vous n'avez pas lu tout l'ouvrage de Mahomet. Pouvez-vous, à partir de vos lectures, m'apporter une théorie complète et rigoureuse, ou un édifice philosophique entier que la science ne renie pas, et dont les conclusions et les notions s'accordent avec la raison au sujet de Dieu, de l'homme et du monde, semblable à ce qu'a apporté le livre de Mahomet ? Vous êtes un homme cultivé, diplômé des plus prestigieuses universités américaines, et l'on voit à vos propos que vous êtes instruit. Apportez-moi un seul livre des anciennes écoles orientales, puis des écoles grecques de la nature à partir de Thalès, et de la métaphysique avec Platon et Aristote, jusqu'à l'école d'Alexandrie, puis aux écoles de la Renaissance européenne et aux écoles du matérialisme et de l'imitation de l'époque présente : un seul édifice de pensée, un seul modèle qui ait apporté l'équivalent de ce qu'a apporté Mahomet. Et ma condition, pour ne pas vous fatiguer ni vous imposer la peine de réfléchir : mettez-les tous ensemble, et tirez d'eux tous un ouvrage, un livre comme le livre de Mahomet. »
+
+« Considérez cet édifice étonnant qui ne contredit pas une seule loi scientifique, ancienne ou moderne, ni une seule règle de la nature première de l'homme et de la logique d'Aristote, ni une vue scientifique et pratique parmi les théories des tenants de la logique inductive, une théorie scientifique établie par la preuve et confirmée par l'observation et l'expérience, tel que cela figure dans le livre de Mahomet. Qui est-ce ? C'est Mahomet. »
+
+James s'est tu, comme pour me dire : continuez avec votre passion.
+
+J'ai dit : « Mahomet, le savant de l'histoire et des religions, le savant de l'astronomie et de la médecine, le savant du droit et de la législation, et même le savant de l'âme, de ses parties et de ses états. Vous ne trouverez pas une seule science qui ne soit dans le livre de Mahomet. J'irai avec vous plus loin encore. Ce Mahomet a écrit un livre, ou l'a dicté à ses compagnons : ses compagnons ont-ils sacralisé le livre sans sacraliser Mahomet ? N'est-il pas étonnant que la théorie soit sacralisée et que son auteur ne soit pas divinisé ? Regardez Bouddha, cet homme bon, ascète et pieux, et lisez ses enseignements dans ses Védas : il appelle à la pureté et à la chasteté, il appelle l'homme à ses dimensions spirituelles, qui rejoignent le nirvana dans sa limpidité et sa beauté. Qu'ont fait ses disciples ? Ils ont sacralisé Bouddha, et l'ont même adoré. Regardez Zarathoustra, qui a combattu les ténèbres et combattu le mal : on a ensuite sacralisé Zarathoustra, on a pris ses écrits et l'on en a fait des dieux !? »
+
+« Regardez le Christ, ce miracle vivant et cette âme pure, qui a appelé à cette élévation spirituelle et à cette sincérité lavée de la souillure de l'ostentation et de l'hypocrisie, lui qui n'avait pas où reposer la tête, qui n'a prétendu ni à la royauté ni à la gloire, dont l'ambition était le royaume de son Seigneur et dont le royaume n'est pas de ce monde changeant. Il tendait la main à tous, simple, pleurant vers son Seigneur pour qu'Il éloigne de lui cette coupe et, s'il le fallait, que Sa volonté soit faite. Qu'ont fait ses disciples après lui ? Ils ont adoré le Christ. »
+
+« Et vous, vous adorez le Christ. Mahomet est l'auteur de ce livre, à ce que vous prétendez, et ses fidèles sont des centaines de millions dans le monde ; ils n'adorent pas Mahomet. Personne ne l'a adoré depuis qu'il a, selon vous, composé ce livre jusqu'à notre temps, et bien au-delà encore. »
+
+« Il dit, dans le livre qu'il a composé, selon vous, qu'il est un être humain, qu'il mourra, qu'il sera jugé, et ceci, et cela, et cela encore, sans jamais attirer l'attention, de près ou de loin, sur sa sainteté ou sa perfection. »
+
+« Il dit de lui-même dans son livre : Mahomet n'est qu'un messager ; des messagers sont passés avant lui. »
+
+« Il se dit à lui-même : Tu n'es qu'un avertisseur. »
+
+« Il se dit à lui-même : Il ne t'incombe que de transmettre. Il s'est adressé à lui-même des consignes dont le livre est rempli, au point de s'interdire certaines choses ou certains actes qui lui vaudraient un châtiment. Étonnant, ce Mahomet ! Il se guide lui-même, se commande lui-même, se châtie lui-même, et même s'avertit lui-même, et il n'a jamais revendiqué pour lui ni la perfection, ni l'immortalité, ni même un miracle !? Il était au contraire comme Jésus, que vous divinisez : il n'avait aucun pouvoir sur son propre sort… »
+
+« Oui, monsieur, Mahomet. »
+
+« Il a proclamé la même chose que Moïse et le Christ, et appelé à la même chose : Adorez Dieu, mon Seigneur et votre Seigneur. »
+
+Il a dit : « Et le Christ a-t-il dit : Adorez Dieu, mon Seigneur et votre Seigneur ? »
+
+J'ai dit : « Oui. »
+
+« Vous n'avez même pas lu votre Évangile comme il convient de le lire. »
+
+« Oui, monsieur. Il l'a dit lorsque l'un des fils d'Israël, voyant qu'il parlait bien, lui a demandé quel était le premier des commandements. »
+
+« Il a dit : Écoute, Israël, le Seigneur notre Dieu est l'unique Seigneur, et tu aimeras le Seigneur de tout ton cœur. Et le message éternel est qu'ils connaissent Dieu. »
+
+« Qui est Dieu, monsieur James ? Il est l'Unique, le Bon, comme l'a dit le Christ : Ne m'appelez pas bon, seul Dieu est bon. Et comme il est écrit dans Isaïe : »
+
+« Je suis le premier et Je suis le dernier, et il n'y a pas d'autre dieu que Moi. »
+
+Comme à son habitude, avec son sourire distingué,
+
+il a dit : « Revenons au livre de Mahomet. »
+
+J'ai dit : « Prenons la discussion par un autre bout. Que voulait Mahomet derrière son livre, à ce que vous prétendez ? »
+
+« Être sacralisé ? Il l'a lui-même écarté de sa personne dans son livre. »
+
+« Il a dit : Je suis un être humain. Voulait-il de l'argent ? Il l'a refusé alors qu'il était pauvre. Voulait-il la royauté ? Il l'a refusée aussi, lui, un homme simple. Voulait-il la célébrité ? Par quoi, et pourquoi ? Il appelle à Dieu, il appelle à l'unicité : Dieu est un, sans associé ni auxiliaire, Il n'est pas comme les humains, rien ne Lui ressemble, et quelle que soit votre puissance de perception et de connaissance, vous ne pourrez ni atteindre Son essence ni L'embrasser. C'est exactement ce qu'ont dit Abraham, Moïse, Isaïe et le Christ. »
+
+« Il a dit de lui-même : Je ne suis pas une nouveauté parmi les messagers, et je ne sais ce qu'il sera fait de moi ni de vous. Tout ce qu'il a dit, c'est : Adorez Dieu, mon Seigneur et votre Seigneur, suivez la religion d'Abraham, le droit chemin ; il y a un jour du jugement, un paradis et un enfer ; pesez vos actes avant qu'on ne les pèse. »
+
+« Ce sont les choses dont je vous disais tout à l'heure que nous les recevons par l'écoute, du véridique, du digne de confiance. Mahomet appelle à cela. Oui, il appelle à un Dieu à qui rien ne ressemble, qui ne se fait pas rançon pour l'humanité, Lui qui peut lui pardonner, comme Il a pardonné la faute de celui qui l'avait commise. Le fils porterait-il donc le fardeau de son père !? »
+
+« Et puis, à quoi Mahomet a-t-il appelé ? Il a appelé aux nobles vertus, en actes et non en paroles, en les incarnant. Le proche et le lointain ont témoigné qu'il était un modèle unique de moralité. Et l'essence de la morale est la même chez tous les messagers avant lui ; elle est la même chez Socrate, chez Zénon le stoïcien et dans les écoles de morale, et même chez tout homme à la nature saine ; les grands penseurs et les philosophes en ont porté les flambeaux tout au long de l'histoire. Oui, monsieur, il a appelé à la morale, et non par un simple appel, mais en étant l'image achevée de l'homme de la nature première, réalisée en lui, dans sa conduite et dans ses paroles. Et quoi encore ? Il a appelé à réformer la terre et à ne pas y semer la corruption. Il est même le premier à avoir appelé à la mondialisation, dans son sens civilisé et humain. »
+
+« Il a dit, dans le livre qu'il a composé !? : »
+
+« (Ô hommes, Nous vous avons créés d'un mâle et d'une femelle, et Nous avons fait de vous des peuples et des tribus, afin que vous vous connaissiez. Le plus noble d'entre vous auprès de Dieu est le plus pieux.) Il n'a pas dit : je suis le plus noble d'entre vous, ni que les Arabes, les juifs, les Perses ou les Romains sont les plus nobles auprès de Dieu. La mesure de la noblesse est la piété, et la piété, dans son sens le plus simple, est de proclamer l'unicité de Dieu et de n'adorer que Lui, en secret et en public. C'est aussi ce que nous faisons, vous et moi, en ce moment, parler et faire connaissance : cela fait partie des recommandations du livre de Mahomet, fondé sur la connaissance mutuelle, sans orgueil, sans brimade et sans atteinte à la fibre d'aucun homme ni d'aucune race. Oui, Mahomet y a appelé, et sa morale universelle passe avant votre morale mondialisée, colorée, polluée, trempée dans le pragmatisme des orgueilleux de la terre. Oui, Mahomet est le premier à avoir fondé des nations unies et appelé à la paix, il y a rendu égaux les enfants des hommes et a entouré sa théorie de la première création de l'homme, loin des saveurs de Darwin et des savants des races, comme dans la Genèse, loin des prétentions sans preuve, et même falsifiées. Il a appelé à la sincérité, à l'honnêteté, à l'humilité, au don, à la bienfaisance et à l'entraide, le tout enveloppé d'amour et de vérité. Tel est le livre de Mahomet… »
+
+« De même, il a fait détester aux gens le meurtre, le vol et les turpitudes, dans ce qui paraît comme dans ce qui est caché, et tout ce qui gâte l'affection entre frères en humanité. Mahomet n'a imposé à personne la religion qu'il a, selon vous, composée. Il a fait de la liberté la condition de la responsabilité. »
+
+« Il a dit : Que celui qui le veut croie, et que celui qui le veut ne croie pas. Et il s'est même adressé à lui-même. »
+
+« Il s'est dit : Tu n'as pas sur eux d'autorité contraignante. Il a donc fait de la responsabilité ce qui authentifie l'acte. La hauteur de l'appel refuse qu'on l'impose, ou que Dieu soit adoré sous la contrainte. Tel est le livre de Mahomet. »
+
+« Et quoi encore ? Regardez la législation chez Mahomet, fondée sur l'égalité entre les hommes : nul n'a de supériorité sur un autre dans la mesure de ce monde. »
+
+« Il a dit : Si Fatima, fille de Mahomet, volait, Mahomet lui couperait la main. »
+
+« La loi que Mahomet a établie, selon vous, dans son Coran est un miracle en matière d'héritage, de mariage, de divorce, de droits des orphelins, de la femme et de l'enfant, dans les rapports de l'homme avec lui-même, avec sa famille, ses enfants, ses voisins, sa tribu et son pays, et même avec celui dont la croyance est différente. Tel est le livre de Mahomet. »
+
+« C'est encore un miracle dans les droits du voisin et du compagnon, un miracle dans le commerce, les contrats et les lois de l'argent, réglés par la morale naturelle de l'homme, que n'entachent ni monopole, ni tromperie, ni fraude. »
+
+« Mahomet, dans son Coran, parle de la construction et de la mise en valeur de la terre, des lois contre la corruption, les pots-de-vin, le favoritisme, le désordre semé sur la terre, l'excès et l'orgueil… »
+
+« Et quoi encore ? Mahomet a posé les lois de l'origine du monde et de sa création, comment il a été créé et par qui, avant tous les savants du monde, dans son Coran, à ce que vous prétendez. L'hypothèse de Laplace, qui parle du Big Bang, Mahomet en a parlé il y a mille quatre cents ans !? »
+
+« Et même les étapes de la formation de l'embryon, connues depuis peu, Mahomet les a dites dans un ordre scientifique complet que seule l'imagerie a atteint par la suite, sans une seule erreur !? il y a plus de mille quatre cents ans. »
+
+« Il a aussi établi les étapes de l'âge de l'homme : Mahomet en a parlé dans son Coran, à ce que vous prétendez, dans leurs détails les plus fins. »
+
+« Il a même parlé des mers et de leurs abîmes, des fleuves et de leur cours, alors qu'il vivait dans un milieu désertique, qu'il n'avait pas navigué sur une mer ni affronté les eaux d'un fleuve. Il en a parlé, ainsi que de leur origine et de leur flux, comme il a parlé de la théorie de l'eau, de l'évaporation, des nuages, de la pluie et des vents de toutes sortes. »
+
+« Mahomet a parlé de l'équilibre précis dans le mouvement de la Terre et des planètes. Il a parlé du mouvement des planètes et de celui de la Terre, et même du mouvement des montagnes !? »
+
+« Les montagnes bougent, oui, monsieur James. Mahomet l'a dit, dans un livre fabriqué par Mahomet !? et on ne l'a découvert que récemment. Il a même parlé de choses qui n'ont pas encore été découvertes… »
+
+« Et vous prétendez ensuite que c'est Mahomet qui a écrit ce livre… »
+
+James est devenu attentif, s'est tu un moment et a appuyé la main sur son front.
+
+Puis il a dit : « Après ce que vous avez dit, je ne peux pas affirmer que Mahomet savait tout cela. Comment un homme illettré, qui ne lit ni n'écrit, dans un milieu privé de raison, ignorant, dans un désert aride, pourrait-il apporter toutes ces sciences et toutes ces connaissances ? »
+
+J'ai dit : « Oui, en vérité, c'est là le miracle de Mahomet. Chaque messager a un miracle matériel, mais le miracle de Mahomet est ce livre que Dieu a fait descendre sur lui et que Dieu a promis de préserver : il n'a été ni changé, ni modifié, ni altéré… »
+
+Puis j'ai dit : « Bien sûr qu'il ne le savait pas, monsieur. Quel spécialiste, quel érudit dans les sciences de la terre, de l'homme et de la théologie nous a produit cela ? Nous n'en avons pas trouvé l'équivalent dans toute l'histoire. Et même si nous trouvions une production intellectuelle gigantesque, nous la trouverions chargée d'énormes erreurs et de manques, et personne ne s'accorderait à son sujet… »
+
+« Et si vous ajoutez à tout cela le miracle de la langue, l'éloquence et la beauté du style, la force de l'expression, la profondeur du sens et la beauté de la composition, avec l'effet qu'il a sur l'âme et sur le cœur, qui fait couler les larmes et fend les cœurs, humbles et bouleversés quand ils l'entendent, pleins d'un sentiment qui vous fait sortir de l'état humain et inerte, avec lequel vous planez dans des mondes d'entre-deux, des sources de lumière et des soleils éclatants de vérités que la raison s'épuise à atteindre, vous ne pourrez jamais dire que c'est une œuvre de Mahomet. Vous direz : c'est ce qui est descendu sur Mahomet, c'est la parole du Seigneur des mondes, qui a dit à Mahomet : Dis, ô Mahomet. »
+
+« (Dis : je ne vous dis pas que je possède les trésors de Dieu, ni que je connais l'invisible, et je ne vous dis pas que je suis un ange. Je ne fais que suivre ce qui m'est révélé. Dis : l'aveugle et celui qui voit sont-ils égaux ? Ne réfléchissez-vous donc pas ?) Réfléchissez, mon frère James. Je n'ai passé en revue que bien peu de chose, et comment quelqu'un comme moi pourrait-il rassembler, ou même énumérer, ce qu'a composé Mahomet ? (Dis : apportez donc une sourate semblable à ceci et appelez qui vous pourrez en dehors de Dieu, si vous êtes véridiques.) Mahomet a défié le monde entier d'apporter une seule sourate, et jusqu'à présent personne ne l'a pu, monsieur James. »
+
+Il a dit : « Deux heures ont passé. Votre conversation est passionnante, et votre point de vue n'a rien d'obscur : il se glisse dans l'esprit avec facilité, par ce qu'il porte de naturel et de passion. Mais laissez-moi poser une question. Il est étonnant, stupéfiant même, que, lorsque vous parlez de Mahomet, vous mettiez autour de lui cette aura de génie et de sainteté !? »
+
+Je lui ai lancé un regard plein d'étonnement !
+
+Et je lui ai dit : « Mister James, vous avez oublié une chose importante. C'est vous qui avez dit que Mahomet avait composé ce livre. Moi, je parle du livre, et non de Mahomet, dont vous avez prétendu qu'il l'avait composé. Et c'est en effet un livre sacré, plus sacré encore par la science, et par la raison plus fort, plus éloquent et plus pur. Vous avez confondu Mahomet et le livre, et c'est une confusion louable, car Mahomet et le livre ne font qu'un. »
+
+J'avais un large sourire, qui portait en lui l'espoir qu'il comprenne ce que j'entendais en disant que Mahomet et le livre ne font qu'un, et non comme le Christ a dit : Moi et le Père nous sommes un. Car qui a vu le Coran a vu Mahomet, à comparer avec la parole du Christ : Qui m'a vu a vu le Père.
+
+Il a regardé devant lui et s'est plongé dans une réflexion profonde. On voyait à ses traits qu'il avait compris où je voulais en venir. Puis il s'est tourné vers moi.
+
+Il a dit : « Ne pensez-vous pas que la réalité présente, et ce que vivent les musulmans partout dans le monde, demande que l'on s'arrête, comme vous dites, pour comparer la source et ses ramifications ? » Puis il a ajouté :
+
+« La pensée d'al-Qaïda est tirée du livre de Mahomet. Les attentats que commettent des gens qui se placent au premier rang de l'islam s'appuient sur les paroles de Mahomet. Ne sont-ce pas là les paroles de Mahomet !? »
+
+« Et à l'opposé de ceux-là, il y a ce que nous observons en Amérique et qui nous arrête : ces musulmans qui arrivent, avec l'odeur du pétrole, dans les villégiatures de Floride et les salles de jeu de Vegas, avec tout ce qui s'ensuit de faste, d'alcool, de prostitution, etc. Cela contredit ce que vous avez dit, monsieur Ahmed, du livre de Mahomet. Et les deux groupes se réclament de lui ? »
+
+« Pouvez-vous m'éclairer ? »
+
+J'ai dit : « Cher James, nous voici sortis du livre de Mahomet et de Mahomet, pour aller vers ceux qui prétendent se rattacher à lui et être fidèles à ses paroles. Vous voulez parler des disciples de Mahomet, ou de ceux qui prétendent l'être, comme s'ils étaient eux-mêmes la voie de Mahomet. La logique vous donne-t-elle raison ? L'évidence vous accompagne-t-elle ? »
+
+Il m'a regardé et a dit : « Quelle est la différence ? »
+
+J'ai dit : « La même qu'entre le Christ et ses disciples, qu'entre Moïse et ceux qui se réclament de sa loi. Marqueriez-vous Jésus de la faute de ceux qui ont semé le trouble dans son appel, ou Moïse du mensonge de ceux qui se drapent faussement dans sa loi ? »
+
+« Je vous donne un exemple. Il y a des Églises innombrables, et des confessions innombrables. Laquelle suit le Christ ? Nul doute que, de votre point de vue au moins, certains groupes qui se réclament du Christ sont hérétiques. Que pensez-vous de l'Église unitarienne ? Croyez-vous à ce qu'elle dit ? »
+
+James a dit : « Non. »
+
+J'ai dit : « Se rattache-t-elle au Christ ? »
+
+Il a dit : « Non. »
+
+J'ai dit : « Cela, c'est de votre point de vue, selon votre confession, votre doctrine et votre baptême, n'est-ce pas ? »
+
+Il a dit : « Oui, c'est juste. »
+
+J'ai dit : « De leur point de vue à eux, ils sont le peuple du Christ, ceux qui connaissent la vérité du Christ, ceux qui croient vraiment au Christ et à ce que le Christ a apporté. »
+
+« Vous êtes-vous demandé un jour qui suit réellement le Christ !? »
+
+« Je crois que la chose est claire : tous prétendent suivre le Christ. Et je vous l'explique. Nous sommes devant deux choses que vous avez évoquées, un accord et une contradiction. »
+
+« La première, l'accord entre ce que font les corrupteurs parmi les musulmans et ce qu'a dit Mahomet ou ce à quoi il a appelé. Et permettez-moi d'employer le terme de corrupteurs et non celui de terroristes : cela fait partie de la correction des notions répandues dans le public. Élevons un peu la conversation. Le terme de terroristes est collé de force aux musulmans, ou à tout groupe qui a un droit quelconque, religieux ou politique, contraire à la ligne de l'Amérique et d'Israël. On l'a même répandu spécialement pour nous. Ce n'est pas pour innocenter certains musulmans de ces actes. Mais ne convenez-vous pas, mister James, que cette notion globale contredit la logique, et même les règles les plus simples de la logique, quand vous dites : les musulmans ? Car vous avez vous-même compté un autre groupe, opposé au premier. »
+
+« Le premier, prétendez-vous, applique ce qu'a dit Mahomet. »
+
+« Et le second, cher James, contredit entièrement ce à quoi Mahomet a appelé. »
+
+« À partir des deux groupes que vous avez évoqués, je dis que l'islam est innocent de l'un comme de l'autre. Mais étendre l'attribut à tout le sujet, dire : tous, voilà qui contredit ce que vous avez exposé vous-même des deux groupes, contredit les règles les plus simples de la logique, et contredit même votre propre croyance, à laquelle se collent des centaines d'Églises que vous tenez, vous, pour hérétiques… »
+
+« Voilà pour le premier point… »
+
+« Le mot corruption, lui, est général : il englobe le musulman et les autres, il englobe tout corrupteur sur la terre. C'est ce que Mahomet a expressément interdit ; comme je l'ai dit plus haut, Mahomet n'aime pas les corrupteurs. Mais ne restons pas dans les généralités et passons à l'explication. »
+
+« Si Ahmed vous dit : ceci, et cela, et cela encore, »
+
+« et qu'il ajoute : C'est la parole du Christ dans l'Évangile, ne convenez-vous pas avec moi que vous devez revenir à l'Évangile pour vérifier qu'Ahmed dit vrai ? »
+
+Il a dit : « Oui. »
+
+J'ai dit : « Et le plus simple est de rechercher les versets de l'Évangile qu'Ahmed a cités, puis de vous demander s'ils s'accordent ou non avec ce qu'Ahmed veut dire et propose. Et si Ahmed s'est servi d'un verset qui a un sens figuré, et que vous le soumettiez au commentaire de Pfander, par exemple, »
+
+« et que celui-ci vous dise : Ahmed s'est trompé dans son interprétation. En tant que chrétien, prendrez-vous l'interprétation d'Ahmed ou celle de Pfander ? »
+
+Il a dit : « Celle de Pfander, ou celle des théologiens reconnus. » « Oui, bien. Et si vous soumettez ensuite la chose à Ahmed et qu'il vous dise : Le commentaire de Macaire dit autre chose et s'accorde avec mon point de vue, et celui de Theodore Stylianopoulos ne soutient ni mon point de vue ni celui de Pfander, que faites-vous ? »
+
+Il a dit : « J'interprète moi-même, j'applique ma raison au texte, et je ne livre ma raison à personne. »
+
+J'ai dit : « Prenons donc la chose dans le premier cas, celui des corrupteurs sur la terre. Si les versets du Coran, que Mahomet a écrit ! »
+
+« viennent, univoques, d'une signification très forte, une signification nécessaire, au sens clair dans son acception la plus générale, sans figure et n'admettant aucune interprétation, dire qu'il est interdit de semer la corruption sur la terre, interdit d'agresser autrui, et que le meurtre est absolument interdit, que dites-vous ? »
+
+Il a dit : « Cela n'a besoin ni d'interprétation ni de commentaire. La raison le comprend nécessairement. »
+
+J'ai dit : « La plupart des versets que vous attribuez à Mahomet »
+
+« disent cela clairement, sans figure ni interprétation. »
+
+Il a dit : « Et pourquoi ces gens prétendent-ils appliquer ce qu'a dit Mahomet, et que c'est là sa loi, sa méthode et même sa voie ? »
+
+J'ai dit : « Il y a ce qui prête à confusion, ce dont je vous ai dit qu'il demande un commentaire et que l'on s'arrête sur sa vérité. Dieu le Très-Haut dit, par exemple… »
+
+Un regard de sa part, un sourire de la mienne, pour l'amener où je voulais : Mahomet dit !
+
+« (Tuez les associateurs où que vous les trouviez.) C'est un verset lié à ce qui le précède et à ce qui le suit, lié au temps et au lieu. Il n'est jamais permis d'en tirer une règle générale : le contexte des versets ne l'impose pas, la raison naturelle n'y adhère pas, il va contre le sens connu et univoque de nombreux versets qui interdisent l'agression, et même toute guerre, et il va contre les règles des lois naturelles de l'humanité. Voilà sur quoi s'appuient ces corrupteurs, et cela contredit la liberté de croyance à laquelle Mahomet a appelé. Et si vous voulez approfondir, vous devez me dire pour quelle raison le verset est descendu, qui sont les associateurs auxquels le texte s'applique, s'il est particulier ou absolu, général ou restreint, abrogé ou établi. »
+
+« Et s'il »
+
+a dit :
+
+« (Combattez dans le chemin de Dieu ceux qui vous combattent, et n'agressez pas. Dieu n'aime pas les agresseurs.) Quelle est sa place par rapport au verset précédent ? Si vous soumettiez ces versets aux commentaires et aux commentateurs, anciens et modernes, vous trouveriez que l'immense majorité d'entre eux n'a pas rattaché le premier verset à une règle générale et bien établie. Mais toute règle a ses exceptions. Et si vous faisiez travailler votre propre raison, loin des avis des commentateurs, elle arriverait là où ces commentateurs sont arrivés, et vous rejetteriez catégoriquement les propos de ceux d'entre eux qui font exception. »
+
+« Et je vous donne un exemple de l'Ancien Testament. Dans le livre de Josué, il est dit à peu près : Ne laissez sur la terre âme qui vive, ni homme ni bête. »
+
+« Quelle est l'explication de ce texte, monsieur James ? » Un silence, puis il a repris.
+
+Il a dit : « Je suis très attristé par le meurtre, la destruction et la ruine. »
+
+J'ai dit : « Et je partage entièrement ce sentiment. Et pas moi seulement : tous les musulmans, sauf les exceptions à la règle, à la qaïda. Et la qaïda, ici, c'est la mesure, pas le nom. » Et j'ai ri.
+
+J'ai jeté à James le regard de celui qui sonde son esprit, puis je l'ai devancé d'un sourire où l'on entendait la désapprobation : « Frère James, qui a créé al-Qaïda ? Qui est allé chercher les textes d'exception pour semer la corruption sur la terre ? Qui l'a transportée, armée, entraînée et financée, et pourquoi ? »
+
+Il s'est tu un instant, puis m'a regardé comme quelqu'un qui ne comprend pas.
+
+Il a dit : « Que voulez-vous dire ? »
+
+J'ai dit : « Mettons pied à terre un moment dans le monde de la politique. »
+
+Il a dit : « Non, avant le monde de la politique. Voilà pour le premier groupe. Ce que vous en dites est logique, par votre manière de l'exposer, par vos exemples qui le rendent proche et par ce que Mahomet a dit expressément. Il me reste pourtant des questions à ce sujet, mais cela prend beaucoup de temps et il faut que je m'informe davantage. Je ne suis pas spécialiste, et je ne peux pas dire que je le serai. »
+
+« Mais qu'en est-il du second groupe de musulmans ? Ne connaissent-ils pas les enseignements de Mahomet !? »
+
+J'ai souri et j'ai dit : « L'humanité ne s'accorde pas, et le côté du plaisir, dans la trinité dont l'homme est fait, l'emporte souvent. » Il souriait et répétait en murmurant : « La trinité ! »
+
+J'ai dit : « Oui. L'homme est matière, raison et esprit : voilà ce que j'entends par trinité. »
+
+« Dans un monde absorbé par la matière et les plaisirs matériels, surtout quand on a sous la main ce qui les met en mouvement, c'est l'homme, avec toute sa complexité et toute sa liberté. Et pourquoi aller loin ? Ben Laden était parmi les plus riches du royaume d'Arabie saoudite. C'était un jeune homme du second genre dont nous parlons : des soirées en Espagne, attestées par des photos, puis en Suisse et en Amérique. Cher James, qui a fait passer Ben Laden d'un extrême à l'autre !? »
+
+« Il était de ceux que vous rangez dans la seconde catégorie, l'alcool, les nuits blanches et le jeu, et il est passé à la première, le meurtre, l'excommunication et le jihad au nom de l'Amérique. »
+
+Cette fois, le sourire de James s'est fait entendre, pareil au bourdonnement du moteur de l'avion où nous étions assis. James a dit : « Que dites-vous, mister Ahmed ? Je crois que la raison a tant pesé sur vous que vous êtes parti loin de la réalité, vers ce qui est au-delà, sans appui ni preuve. » Je l'ai bien regardé, en me disant à moi-même : qui donc pourrait convaincre un Américain, à ce moment, que Ben Laden et al-Qaïda sont une fabrication de la CIA !? J'ai dit : « Je vais vous donner des évidences de la raison. Je ne commencerai pas par une proposition étrange, mais par ce qui est évident pour l'esprit et que seul un fanatique nierait. » Je le disais avec l'ardeur d'une idée qui venait de me traverser l'esprit.
+
+J'ai dit : « Mister James, que veut dire al-Qaïda ? Qui a donné ce nom, surtout quand on sait qu'il n'a aucun fondement religieux, rationnel, politique ou oriental ? »
+
+Il m'a regardé et a dit : « D'où vient-il ? N'a-t-il pas un fondement dans le livre de Mahomet ? »
+
+Là, j'ai ri et j'ai dit : « La réponse est la lettre d. Oui, monsieur, il n'a aucun fondement dans le livre de Mahomet. Son fondement est attesté dans la guerre froide. »
+
+Il a dit : « Est-ce le nom d'un autre livre !? »
+
+Mon rire est monté, et mon esprit s'est rempli de tout ce que je voulais dire et éclaircir, en partant de la base, la qaïda d'al-Qaïda.
+
+J'ai dit : « Pourquoi ne pas traduire le mot en anglais ? Pourquoi le dites-vous en arabe !? »
+
+« Même la façon dont vous le prononcez étonne, tout comme son origine et sa formation. »
+
+Il a dit : « Je ne lui connais pas de traduction. C'est un nom arabe, nous le prononçons tel quel, comme le mot islam ou le nom de Mahomet. »
+
+J'ai dit : « Il va de soi qu'il faut définir ce qui est obscur. »
+
+J'ai dit : « Savez-vous quelle est la méthode de Socrate !? »
+
+Il a dit : « La maïeutique. »
+
+J'ai dit : « Oui. Un mot sans concept ni définition est un mot élastique, et ce qu'il désigne est douteux. Si vous prononcez un terme, ne passez pas dessus à la légère : il faut le définir, il lui faut un concept. Vous devez me dire le sens du mot, ce qu'il vise, sa définition, ses limites et ce que l'on entend par lui, que vous vous appuyiez sur le dictionnaire et la langue, ou même sur l'usage. Comment vous comprendrais-je sans comprendre ce que vous prononcez ? »
+
+Puis j'ai dit : « Mon ami, à l'origine ce mot n'a pas de place dans la pensée islamique, il n'y a aucune fonction, car c'est la traduction du nom que vous lui avez donné, vous. Dans notre langue, il signifie la base d'une chose, ce sur quoi l'on bâtit, comme les fondations d'un édifice, ou une règle générale d'une science ou d'un domaine d'étude. Voyez-vous qu'il ait un rapport quelconque avec cette notion ? »
+
+Il a dit : « Peut-être est-ce parce qu'elle bâtit et fonde une pensée nouvelle. »
+
+J'ai dit : « La pensée de Mahomet n'est pas nouvelle, et ses paroles ne sont pas nouvelles. »
+
+Puis j'ai dit : « Et cela ne suit pas la pensée de Ben Laden, qui ne s'écarte pas du texte, et pour qui le nouveau est innovation et égarement. S'il avait choisi lui-même le nom, il n'aurait choisi qu'un terme religieux, fondamental, tiré du livre de Mahomet !? »
+
+« ou de sa sunna, comme le terme de jihad et d'autres. D'où vient donc cette appellation ? Et pas seulement l'appellation : l'origine et la preuve. »
+
+Il a dit : « Je ne sais pas, et je ne comprends pas. »
+
+J'ai dit : « Le mot est traduit de l'anglais en arabe : c'est la base de données (database). » Et quel regard s'est dessiné sur son visage quand il l'a répété deux fois de suite !
+
+Il a dit : « C'est donc cela, la traduction ? »
+
+J'ai dit : « Oui. »
+
+Il a dit : « Mais je travaille dans ce domaine. »
+
+J'ai ri si fort que nos voisins l'ont entendu.
+
+Puis j'ai dit, en chuchotant : « Alors vous êtes d'al-Qaïda. »
+
+Il a ri à son tour, si fort que son dos s'est plié en avant puis en arrière.
+
+Il a dit : « Pour moi, mister Ahmed, c'est un jour qui compte dans une vie. Une pensée nouvelle et des termes nouveaux : si j'avais voulu les acquérir, cela m'aurait coûté une vie entière. Et à vrai dire, ils ne me seraient jamais venus à l'esprit. »
+
+J'ai souri et je l'ai remercié.
+
+Puis il a dit : « Y en a-t-il encore ? »
+
+J'ai dit : « Oui. Al-Qaïda vient de la base de données que les services de renseignement américains ont créée pour ce groupe. Elle comprend l'idée, les exécutants et les auxiliaires. L'idée, c'est de combattre la Russie dans tous les pays d'Europe et de l'encercler par son voisinage et de l'intérieur, jusqu'à ce que sa pensée s'éteigne et que sa primauté lui soit arrachée, et qu'il n'y ait plus qu'un seul pôle pour gouverner le monde, à savoir vous. Depuis les années quatre-vingt, c'est vous qui adoptez la pensée du jihad. »
+
+J'ai ri et j'ai dit : « Vous êtes des moudjahidines, monsieur James. Mais à votre jihad pragmatique, il fallait des fatwas, il fallait une justification religieuse et des preuves, des cheikhs et un groupe de gens de religion pour l'exécuter. Les auxiliaires, en pensée, en argent et en hommes, sont donc venus par le royaume et par certains groupes dont on fait toujours la promotion, salafistes ou fréristes. Le plus important était de produire les fatwas pour la campagne sacrée contre les athées, les disciples de Marx qui nient la divinité, qui méprisent la religion, qui occupent la terre et tuent les musulmans. Parmi les auxiliaires, il y a un groupe appelé les Frères, qui ont eu le rôle politique et mobilisateur, après l'idéologie salafiste saoudienne. Et dans une part de vérité, il y a parfois une source de discorde. »
+
+« C'est là qu'est née al-Qaïda : un jihad américain par une main islamique ! »
+
+Il m'a regardé avec des yeux saisis d'étonnement.
+
+Il m'a dit : « Est-ce vrai, ce que vous dites ? »
+
+J'ai dit : « Cherchez ce mot dans la langue arabe, vous en connaîtrez le sens. Puis cherchez-le dans n'importe quelle traduction du livre de Mahomet. » J'ai fait suivre cela d'un rire qui désapprouvait ce qu'il avançait. « Vous ne lui trouverez aucune origine, je vous le répète. »
+
+Je lui ai dit : « Il y a un livre, l'un des chefs-d'œuvre américains, de John Esposito : Unholy War, La Guerre non sainte, le terrorisme au nom de l'islam. Essayez de le lire. Il contient beaucoup de choses et entre profondément dans la pensée des corrupteurs, dans la signification, le texte, le contexte et la source. » James a sorti un carnet de sa veste et a noté le titre du livre en souriant, et son sourire est resté suspendu…
+
+Il a dit : « Il faut que je laisse mon carnet ici. »
+
+Il a pris le carnet et y a écrit quelque chose que je n'ai pas vu. Et après avoir écrit,
+
+il m'a dit : « Ahmed », pour la première fois sans mister ni cher, « il faut que je me confesse à vous. »
+
+J'ai souri et j'ai dit : « Alors vous êtes catholique. »
+
+Il a ri de bon cœur.
+
+Il a dit : « Vous glissez toujours une plaisanterie, même au milieu du sujet. »
+
+Puis il a repris : « Ma confession, Ahmed, c'est que, pour la première fois, je rencontre quelqu'un qui simplifie les choses et les relie d'un lien dont je ne peux me défaire. Mais ce que je ressens, c'est l'apaisement complet qui m'emplit la poitrine en vous écoutant. J'ai regardé les débats, j'ai lu beaucoup, beaucoup de livres, et j'ai suivi beaucoup d'émissions. J'y puisais des informations en doutant des sources, ou sans être à l'aise en les recevant, que ce soit à cause de l'orateur ou d'autre chose. Mais avec vous, c'est différent… »
+
+J'ai eu un sourire timide, et sur mes traits s'est dessinée une pudeur mêlée de tension.
+
+James l'a remarquée.
+
+Il a dit : « Et c'est sincère. Car vous ne réfléchissez pas longuement, et malgré votre méthode rationnelle, vous la marquez des battements de votre cœur, si bien qu'elle m'arrive limpide et se glisse dans ma poitrine. J'essaie toujours d'être celui qui objecte, mais je n'ai pas d'argument pour soutenir mon objection. Pourtant, une question me tourne dans la tête, et pardonnez-moi si je vous fatigue : pourquoi le pays vers lequel vous priez fait-il tout cela, et pourquoi les Al Saoud et des groupes islamiques courent-ils au-devant de ce que veulent les politiciens d'Amérique !? »
+
+J'ai souri.
+
+Puis j'ai dit : « Cher James, voici que nous quittons la source limpide de l'amour, à travers ce qu'a dit Mahomet, pour passer à l'un des crimes contre l'humanité : les politiciens et la politique. Ici, vous ne trouverez ni émotion dans mes paroles, ni battement autour de mes mots, ni passion jaillissant de ma poitrine. Nous allons descendre de la haute sagesse, de l'amour débordant, de la lumière des cieux, de l'origine de la nature première et de l'homme, apportés par les messagers, répandus par les livres et exprimés par les sages et les cités idéales, jusqu'à l'abîme. »
 
 James a ri.
 
-Il a dit: &quot; Nous l'avons fait, Ahmad, depuis un certain temps &quot; .
+Il a dit : « Nous en avons fini avec cela, Ahmed, depuis longtemps. »
 
-J'ai dit, "Juste une blague plus, je retourne dire que les Arabes ont rejeté la lettre pour leur propre suivi ainsi que l'approche du diable, portant son linge, et prenant une voie d'objection et de rejet, je suis bon à elle"?
+J'ai dit : « Une simple plaisanterie, rien de plus. J'y reviens et je dis que les Arabes ont refusé le message parce qu'ils suivaient, eux aussi, la voie de Satan. Ils ont revêtu son manteau et ont pris sa méthode comme chemin de l'objection et du refus : Je suis meilleur que lui !?… »
 
-Soit ces gens sans terre qui ont goûté la couleur de la souffrance dans ces mondes de manque d'argent et les apparences de luxe, soit même le manque d'esclaves et d'autres les trouvent suivre le messager et pourquoi ils suivent le messager.
+« Quant à ceux qui peinent sur la terre, qui ont goûté toutes sortes de tourments en ce monde, qui n'ont ni argent ni signes de richesse, ni même de lignée, parmi les esclaves et les autres, vous les trouvez à la suite des messagers. Et pourquoi ont-ils suivi les messagers ? »
 
-Je vous ai dit: &quot; Auparavant, l'invitation du messager est adaptée à leur naturalité et à leur croyance en la vie, mais la croyance la plus importante n'est pas l'immortalité. &quot;
+« Je vous l'ai dit tout à l'heure : l'appel des messagers convient à leur nature première et à leur croyance sur la vie. Mais la croyance la plus importante est qu'il n'y a pas d'éternité en elle. »
 
-La mort est un moyen de persuader la créativité et le chemin vers Dieu et Dieu a appelé l'agent de bord à attacher les ceintures parce que nous sommes sur le point d'atterrir...
+« La mort est un moyen de convaincre et un argument admirable, et le chemin vers Dieu vient de Dieu et se fait par Dieu… » L'hôtesse a demandé d'attacher les ceintures, car nous allions atterrir…
 
 James m'a regardé.
 
-Il a dit: &quot; Malheureusement, il a atteint sa destination et m'a demandé de m'asseoir un peu avec moi à l'aéroport de Khan pour décoller mon autre avion &quot; .
+Il a dit avec tristesse qu'il était arrivé à destination, et il m'a demandé de s'asseoir un peu avec moi à l'aéroport jusqu'au départ de mon autre avion.
 
-J'ai dit: &quot; Le temps d'attente est d'environ trois heures pour moi n'est pas un problème du tout &quot; .
+J'ai dit : « L'attente est d'environ trois heures. Pour moi, il n'y a aucun problème. »
 
-Il a dit, "Je peux attendre avec vous une autre heure, parce que mes dates ne commenceront que quelques heures plus tard, je vais attendre avec vous un peu."
+Il a dit : « Je peux attendre avec vous une heure encore, car mes rendez-vous ne commencent que dans plusieurs heures. J'attendrai un peu avec vous. » J'ai souri.
 
-Et j'ai dit, "De rien."
+Et j'ai dit : « Soyez le bienvenu… »
 
 <!-- translated -->
