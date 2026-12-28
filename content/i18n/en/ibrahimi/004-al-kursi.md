@@ -1,1446 +1,1424 @@
 ---
-title: Holy Brahimi chair.
+title: The Sacred Abrahamic Chair
 slug: al-kursi
 chapterNumber: 4
 published: true
 ---
 
-## Chapter II
+## Chapter Two
 
-## Holy Brahimi chair.
+## The Sacred Abrahamic Chair
 
-I woke up at 7:30, I had an hour on breakfast, I took a shower, prayed, dressed lightly from the hood, made myself a cup of coffee, took my cigarette and went to the bubble, the air was pure, totally contrary to what happened yesterday, but the humidity was high, the ocean was quiet, I saw people walking past me, and Roger was standing and watching the group walk.
+I woke at half past seven, with an hour to go before breakfast. I took a shower, prayed, put on light linen clothes, made myself a cup of coffee, picked up my cigarettes and went out to the balcony. The weather was clear, the complete opposite of what had happened the day before, though the humidity was high. The ocean was calm. I saw people passing in front of me, and found Roger standing and watching the group as it walked by. I left him to watch as he pleased and sat down.
 
-I asked: &quot; Do I speak today about what I came for or what, and suddenly I found Mr. Zimund, Frederick and three other individuals passing through the near-balcony walk with their sports clothes, stop &quot; .
+I asked: “Myself, will we talk today about what I came for, or what? And suddenly there were Mr. Zemand, Frederick and three other people passing along the walkway near the balcony in their sports clothes. They stopped.”
 
-Zimond did the morning on me as well as Fred, but the guards and sports with him are looking at wonders.
+Zemand wished me good morning, and so did Fred, but the guards and those exercising with him looked on in surprise.
 
-Say goodbye: &quot; See you soon &quot; .
+He said in parting: “See you soon.”
 
-I smiled and said: &quot; Sure &quot; .
+I smiled and said: “Certainly.”
 
-I sat again and Roger had seen the dialogue and referred to a smiling neighborhood as usual, the movement of Mr. and his fast-tracked people had gone missing, but I saw Fred, coming back to my ears, going in and entering a smiling machia.
+I sat down again. Roger had watched the exchange, and he waved to me in greeting, smiling as usual. Mr. Zemand and those with him moved quickly, and he was soon out of sight, but I saw Fred coming back to me. He asked leave to enter and came in smiling and elated.
 
-He said: &quot; Hla Mr. El philosopher &quot; .
+He said: “Welcome, Mr. Philosopher.”
 
 I laughed,
 
-Mr. Zimund then said: &quot; It will stay another night and here I remember Mr. Helen &apos; s call and say it another night &quot; .
+then he said: “Mr. Zemand will stay another night.” And here I remembered Mr. Zemand's call to Helen and his words “another night.”
 
-Then Frederick followed my mission. It's over now, I like it.
+Then Frederick added: “My mission is now over.” I was surprised.
 
-I said: &quot; How &quot; .
+I said: “How so?”
 
-He said: &quot; Who prepared and arranged this interview was me, and I was carrying a lot of delusion and anxiety to the Ximond reaction with me about you, Breathe. &quot;
+He said: “The one who prepared and arranged this meeting was me, and I was carrying a great deal of worry and anxiety about how Zemand would react to me because of you.” I took a breath.
 
-I said: &quot; It &quot; .
+And I said: “Ah.”
 
-I said: &quot; What Mr. Zimund reacted, I have not yet learned &quot; .
+I said: “What was Mr. Zemand's reaction? I still do not know it.”
 
-He said: &quot; Everything's perfect, he's happy, since he got off the desk with me, I learned from the reaction, he hasn't spoken much, and it's never happened since my job with him to drive, and he refuses to come with him, all of it, reassuring signs, but he's been so scared with you to do what he's angry about, my job was on the line, and the people's outrage. &quot;
+He said: “Everything is excellent. He is happy. From the moment he came down with me from the office I knew it from his reaction. He did not talk much, and never once since I began working with him has he taken the wheel himself and refused to let anyone come with him. All of these are reassuring signs. But I was very afraid, while he was with you, that something would happen to anger him. My job was on the line, and the anger of these people is no ordinary thing.”
 
-I said, &quot; You're afraid of your work and you're not afraid of me &quot; .
+I smiled and said: “You were afraid for your job and not for me.”
 
-Laugh and shut up.
+He laughed and fell silent.
 
-He said: &quot; Yesterday when he refused to speak, but he told me thank you Fred, he says to me Fred briefly. &quot;
+Then he said: “Last night when he came back he refused to talk, but he said to me: thank you, Fred. He calls me Fred for short.”
 
-And laugh, I'd love to say thank you, thank you, without getting into any details I don't know, so Fred didn't ask me about the dialogue and nature of it, or even to mention the thing I came for, he didn't mention anything that was just happy.
+He laughed. “So I would like to say to you: thank you, Ahmed,” without going into any details I did not know of. Fred did not even ask me about the conversation and its nature, or so much as allude to the matter I had come for. He mentioned nothing; he was simply happy.
 
-I said: &quot; It was a wonderful night you were very happy, and Mr. Azra was happy &quot; .
+I said: “It was a wonderful night. I was very happy, and Mr. Ezra was happy.”
 
-A uniquely surprised stop, Azra Azra Azra repeats it so much, Rabbi.
+Fred stood up, utterly astonished. Ezra, Ezra, Ezra, he repeated it many times, the rabbi.
 
-I said: &quot; Yes &quot; .
+I said: “Yes.”
 
-He said: &quot; You went to the fish restaurant &quot; .
+He said: “You went to the fish restaurant.”
 
-I said: &quot; Yes, signs of great astonishing men &quot; .
+I said: “Yes.” Signs of great astonishment settled on the man's face.
 
-He said, "I love you man, I love you man."
+He said: “The man has taken to you, the man has taken to you.”
 
-I laughed and he echoed with an enthusiastic voice.
+I laughed as he repeated it in an excited voice.
 
-I said: &quot; You didn't know &quot; .
+I said: “Did you not know?”
 
-He said: &quot; No; Mr. Zimund does not speak of what he does &quot; .
+He said: “No. Mr. Zemand does not talk about what he does.”
 
 I laughed and joked with him.
 
-I said: &quot; You're not so close to him &quot; .
+I said: “You are not very close to him.”
 
-Laugh, follow, look, I'm closer to you than you are, I tell you what happened and where we went Fred's laughter and put his back in the chair, a feeling that his work was done with unexpected success, lifted his unique phone and said: &quot; Now &quot; .
+He laughed, and I went on: “Look, I am closer to you than you are to me: I am telling you what happened and where we went.” Fred laughed and leaned back in his chair, with the feeling that his work had met with unexpected success. Fred picked up his phone and said: “Now.”
 
-Golf's car came, took my cigarettes, and we went out to breakfast at 8:15. We got to look at Mr.'s cell, but he hasn't arrived yet. I stood up with Fred. We didn't just sit around the kids and smiling.
+A golf cart came. I took my cigarettes and my mobile phone and we went out together to breakfast. At a quarter past eight we reached the hill where Mr. Zemand has his retreat, but he had not yet arrived. I stood with Fred; we did not sit, but only chatted about children and their needs. The weather was beautiful and the view over the gulf from our high place was magnificent, as if you were aboard a luxury yacht. Fred talked a great deal about his children and his wife, how they appreciate that he is busy, and how hard he tries to be with them despite the circumstances of his work. Then Zemand arrived, and with him Helen; the relationship is more than that of his director of relations. They came together, smiling. He sat in his chair and asked me to sit, and I sat. Then he looked at Fred, who left, and Helen stood beside him.
 
-Mr. Medcore told her: &quot; Mimis Hen, he did not say Helen &quot; .
+Mr. Zemand said to her: “Mr. Madkour is distinguished, Hen.” He did not say Helen.
 
-He said: &quot; Hen, I embarrassed &quot; .
+He said: “Hen.” I was embarrassed.
 
-Helen said: &quot; Very yes, Mr. Zimend &quot; .
+Helen said: “Yes, very much so, Mr. Zemand.”
 
 He looked at her and found her eager to sit with us.
 
-He told me: &quot; How about you sit down with us, Mr. Medcour? &quot;
+He said to me: “What would you say to Hen sitting with us, Mr. Madkour?”
 
-I said: &quot; No problem at all. It is my pleasure that Helen &apos; s face is faded and his face is very happy, ordering her to sit and sit &quot; .
+I said: “I have no objection at all; on the contrary, it would be my pleasure.” Helen's face lit up and immense happiness was drawn upon it. He told her to sit, and she sat.
 
-He said: &quot; So this is the Ibrahim table &quot; ?
+He said: “So this is the Abrahamic Table!?”
 
-I looked at him wondering, for the first time I heard this sentence, fast mental connection, between the three celestial religions.
+I looked at him in surprise; it was the first time I had heard this phrase. My mind quickly made the connection between the three heavenly religions.
 
-I smiled and said: &quot; And Ibrahim from Adam, be the human table &quot; .
+I smiled and said: “And Abraham is from Adam, so let it be the Adamic Table.”
 
-Helen smiled, and I looked at Zimbabwe wanting to ask.
+Helen smiled and looked at Zemand, wanting to ask.
 
-Laugh.
+He laughed.
 
-He said: &quot; Here, where there is no permission to speak as you wish &quot; .
+He said to her: “Here, where no permission is needed, speak as you wish.”
 
-She said: &quot; The Brahimi is reflected in the three celestial religions, that's your point. &quot;
+She said: “The Abrahamic reflects the three heavenly religions; is that what you mean?”
 
-He said: &quot; Yes, what about humanism &quot; .
+He said: “Yes. And what of the Adamic?”
 
-Mr. Zimund looked at me.
+Mr. Zemand looked at me.
 
-I said: &quot; It is an unnecessarily umbrella term, and here it is the Ximend filter &quot; .
+I said: “It is a term that includes everyone and excludes no one.” Here Zemand turned.
 
-He said: &quot; Despite your eastern English language, it is clear that it has humanitarian logic &quot; .
+He said: “Frankly, although your English is an Eastern one, it possesses human logic.”
 
 I laughed.
 
-He then said: &quot; Lehline Nattar I, and then we complete the discussion, two electric cars came from, four of them down on their head, Khalid, whom I identified, is East Shif, and his story in my book (small adventures of a history) which looked at me like he told me to work that you didn't know me &quot; .
+Then he said to Helen: “Let us have breakfast first, and then we will continue the discussion.” Two electric carts came and four people got out of them, headed by Khaled, whom I had got to know. He is an Eastern chef, and his story is in my book (Adventures of a Seller of History). He looked at me as if to say: act as though you do not know me.
 
-He said: &quot; Good morning, and another man in a blue suit started eating dishes from the cart and described them before us.
+He said: “Good morning.” Another man in a blue suit began taking the dishes from the cart and laying them out before us. Zemand said to Khaled: “Chef, what have you made for Mr. Madkour?”
 
-He said: &quot; The same English breakfast and increasing species of eggs are for six Mrs. Helen &quot; .
+He said: “The same English breakfast, with several kinds of eggs added. It is Mrs. Helen's list.”
 
-He said: &quot; Thank you, I knew that Ximeand did not know his name, but did not look at it.
+He said to him: “Thank you.” I realized that Zemand did not know Khaled or know his name; indeed he did not exchange a glance with him. The waiter set the table and they asked leave to go.
 
-He said: &quot; Thank you, the table contains butter, cheese and jams, a bowl of salted eggs, powder and tomatoes, and French baking is shown in the bread basket, including in slices, and another basket carrying breads similar to solar bread &quot; .
+Mr. Zemand said to them: “Thank you.” The table held butter, kinds of cheese and jam, and a dish of eggs: omelette, boiled, and cooked with tomatoes. French baguette showed in the bread basket, some of it whole and some cut into slices, and another basket held bread that resembled the sun bread of Upper Egypt.
 
-Zemind took a piece of bread and a knife he put in butter and gave him a piece of bread and started eating.
+Zemand took a piece of bread and a knife, dipped it in the butter, spread it on the piece of bread and began to eat.
 
-Helen said: &quot; Go ahead, Mr. Ahmad, I started eating with salutation &quot; .
+Helen said: “Please, Mr. Ahmed.” I began to eat, shyly.
 
-Then I said: &quot; Lahillen broke &quot; .
+Then I said to Helen: “Have you had breakfast?”
 
-She smiled and said, "No, I wasn't expecting to sit with you, here."
+She smiled and said: “No, I was not expecting to sit with you here.”
 
-Zemend said: &quot; Come on, Hen, have fun with us &quot; .
+Zemand said: “Come, Hen, have breakfast with us.”
 
-He looked at me and said: &quot; In Egyptian, live and salt &quot; .
+Zemand looked at me and said: “In the Egyptian language: bread and salt.”
 
-Then Ximend laughed loud, didn't laugh last night, and I didn't expect him to speak Arabic, even Egyptian public, Helen looked at me with her nose.
+Then Zemand laughed a loud laugh, such as he had not laughed the day before. I had not expected him to speak Arabic, and Egyptian colloquial at that. Helen looked at me with her nose held high.
 
-She said: &quot; Mr. Yedd al-Arabah, I admired that I was a little bit of pain myself &quot; .
+She said: “Mr. Zemand is fluent in Arabic.” In my surprise I was pulling myself together little by little.
 
-And look.
+I looked.
 
-I said: &quot; Why didn't you talk to me about it you saved myself the thought of the mind and then translated it &quot; .
+And I said to him: “Why did you not speak it with me? I would have saved myself the effort of holding the idea in my mind and then translating it.”
 
-Zimund laughed again.
+Zemand laughed once more.
 
-He said: &quot; I will not look forward to everything, Mr. Madakor &quot; .
-
-I smiled.
-
-Helen said: &quot; Mr. speaking next to English, Arabic, German and of course Hebrew. &quot;
-
-I told her: &quot; The beauty of the word and of course the Hebrew, the mother tongue, returns man to its origin &quot; .
-
-Zemind said: &quot; You know that Hen carries German assets, and I was also born in Germany &quot; .
+He said: “You will not be shown everything, Mr. Madkour.”
 
 I smiled.
 
-He then said: &quot; Yes, I was born before the Second World War, and here is Mr. Shroda &apos; s enchantment, as well as Helen, who risked together, unspokenly connected to the ropes of history, space and time, I wanted to cut out the apes &quot; .
+Helen said: “Besides English, Mr. Zemand speaks Spanish, German, Arabic and, of course, Hebrew.”
 
-I said: &quot; A reader of the ideas of Zimbabwe I have had a hard time &quot; .
+I said to her: “It is beautiful, that phrase, and of course Hebrew. The mother tongue returns a person to his origin.”
 
-Smile.
+Zemand said: “Do you know that Hen is of German origin, and that I too was born in Germany?”
 
-He said: &quot; Not as you expect &quot; .
+I smiled.
 
-Back to food.
+Then he said: “Yes, I was born before the Second World War.” Here Mr. Zemand's thoughts drifted far away, and so did Helen's. The two were communing by thought, connected without speech by the rope of history, place and time. I wanted to break into their reverie.
 
-I said: &quot; The Holocaust is famous, what is bloggered and controversial about Hitler and what he has done to you so much &quot; .
+I said, reading Zemand's thoughts: “You have lived through terrible times.”
 
-Zimund laughed,
+He smiled sadly.
 
-He said: &quot; Liquia, do you believe in that, Mr. Medcore &quot; .
+He said: “Not as you would expect.”
 
-I said, &quot; Exaggeration doesn't convince me as exaggerated and foul in everything &quot; ?
+We went back to the food.
 
-He said: &quot; The swelling of the event behind it is important, Mr. Medcour, a little steer &quot; .
+I said: “The Holocaust is well known, and what has been recorded and passed on about Hitler and what he did to you is plentiful.”
 
-With the word "speaking"?
+Zemand laughed,
 
-He looked at me: &quot; Everything is exaggerated, overcrowded, over-prepared, overkilled, is the umbrella in which we have acquired a new presence &quot; .
+and said, asking: “Do you believe in that, Mr. Madkour?”
 
-I looked in his eyes.
-
-I said: &quot; What is this amazing honesty &quot; .
-
-He laughed again: &quot; You don't like honesty, Mr. Ahmed &quot; .
-
-I said: &quot; Talking from the heart is the shortest way of right...
-
-He said, and I know why I'm so honest with you.
-
-&quot; I believe that you believe in what I say, but that you are certain that Holocaust is what I have described to you, there is no need for this paradox right now. We've got what we should be, our accepted novel, the story of others is worthless, and for which it is imprisoned, that the anti-Semitism law applied by all the nations of the world will soon come to treat the world with truth, not with a paranoidity.
+*[Passage not translated; it appears in the Arabic text.]*
 
 He looked at Helen.
 
-He said: &quot; He was seen by Abu Helen, who was a Gestapo and was an inspector at the detention sites, and was a very good man in all his dealings &quot; .
+And he said, looking at her: “Helen's father was in the Gestapo and was one of the inspectors of the detention sites, and he was a very good man in all his dealings.”
 
-I looked at Helen who smiled at her strange face and his great surprise, and then Zimund laughed victoriously.
+I looked at Helen, on whose face great wonder and astonishment were drawn. Then Zemand laughed a victor's laugh.
 
-He told her: &quot; You were shocked by the response?
+He said to her: “Were you shocked by the answer!?” Helen did not move or speak; she kept silent and only nodded her head.
 
-He said: &quot; What I've spent with Ahmad, knowing him and his mind is not the one who accepts your words that he is a Muslim, has shortened the path &quot; .
+He said: “After the time I have spent with Ahmed, and knowing him and his way of thinking, he is not one to accept your words as a given, so I shortened the road.”
 
-I told him: &quot; The truth is, through our umbrellas, our nations, through which we own the world economy, through which we own the media, weapons factories, and even your oil, Mr. Ahmed Blaina, is useless, but your kings and your arsenals are going on in our treasure, the planet and you are guests only, we have been running the planet for decades, and the time is soon to be seen as a land of the world.
+*[Passage not translated; it appears in the Arabic text.]*
 
-You smiled and took Mr. Zimund to ask Mazra, you will not give up the kingdom of God!
+I smiled and drew Mr. Zemand toward a question, jokingly: “You will not give up the kingdom of the Lord…!?”
 
-Zemind smiled and said: &quot; I like your connection to events, we're spinning in the sharia, the knife he moves with his hand and then stabs her in butter would make me realize how excited he is, but also how much he believes it &quot; .
+Zemand smiled and said: “I like the way you connect events. We revolve in the orbit of the Law.” The knife he was moving in his hand and then plunging into the butter was enough for me to grasp how fervent he was, and also how sincere.
 
-Putting the knife and then taking an egg from the burner in his hand and eating it, was naturally inexpensive, and Hyun was limited in motion among the dishes, slowly eating away the master's food, and I didn't raise my hand by swapping it, I wanted Helen to finish breakfast without embarrassment, put a bite in my hand and talk to Mr. Zimund, after telling the truth I asked him, what about the term of the parish table.
+He put down the knife, then took a boiled egg in his hand and ate it. He was natural and unaffected. Hen moved little among the dishes and ate slowly. Mr. Zemand finished his food, and so did I, but I did not wipe my hands. I wanted Helen to finish her breakfast without embarrassment, so I kept a morsel in my hand and spoke to Mr. Zemand. After his telling of the truth I asked him: “What of the term the Abrahamic Table?”
 
-He said: &quot; Go ahead and talk later &quot; .
+He said: “Finish your food and we will talk later.”
 
-I said: &quot; I eat slowly and look at Helen &quot; .
+I said: “I am eating slowly,” and he looked at Helen.
 
-And laugh.
+He laughed.
 
-He said: &quot; The point is not you &quot; .
+He said: “She is the one meant by that, not you.”
 
-He then said: &quot; It is the three religions which, however different, claim to be the right holders and the royal path to God &quot; .
+Then he said: “It is the three religions that claim to be heavenly. However great the difference between them, each community claims to possess the truth and the royal road to God…”
 
-Say my mouth without thinking.
+My mouth spoke without thinking: “Philo.”
 
-Zemend's smile is amazing.
+Zemand smiled in surprise.
 
-He said: &quot; Yes &quot; .
+He said: “Yes.”
 
-Then yes, you're good at philosophy, although I didn't expect you to read something to Phelone, here she raised Helen's hand, like she said to herself not the time for food, she lifted the phone.
+Then he added: “Yes, you are good at philosophy, though I did not expect you to have read anything of Philo.” Here Helen raised her hand, as if telling herself that this was no time for food, and picked up the phone.
 
-She said: &quot; We end &quot; .
+She said: “We have finished.”
 
-I took the napkin, I wiped her hand, and when I did, cars came carrying dishes and stuff, they cleaned the old table with something like an oil smell of promise, and another Sarvis motel from different sticks, tea and coffee, and they took off.
+She took the napkin and wiped her hands, and I in turn did the same. The carts came, the young men carried off the dishes and other things and cleaned the ancient table with something like an oil that smelled of oud. Another service was set down, of various juices, tea and coffee, and they drove off.
 
-I said: &quot; Your Brahimi table is also a kind of paranoid &quot; .
+I said: “Your Abrahamic Table is itself a kind of victimhood.”
 
-And she smiled.
+And I smiled.
 
-He said no: &quot; It's kind of like adaptation rather than paranoid &quot; .
+He said: “No, it is a kind of adaptation, not victimhood.”
 
-I said: &quot; Collection of discrepancies is impossible &quot; .
+I said: “Bringing two contradictories together is impossible.”
 
-He said: &quot; No way, Ahmed, we in the whole world do not exceed 15 million, see what we do in the world, Ibrahima, bait for the Freez who goes on in and out of our planet. &quot;
+*[Passage not translated; it appears in the Arabic text.]*
 
-Then laugh.
+Then he laughed.
 
-I said: &quot; We do not need to complete the debate &quot; .
+I said: “Then there is no need for us to continue the discussion.”
 
 And I laughed.
 
-He said: &quot; Inside you reject the term, you doubt that this is coming &quot; .
+He said: “Inside you, you reject the term, and you doubted that this is coming.”
 
-I said, &quot; I reject the term archaeological yes, because it combines the inconsistencies that do not meet, question you?
+I said: “I reject the term Abrahamic, yes, because it joins contradictions that cannot meet. Do I doubt!? No, I did not doubt. I believe in what you are doing and striving for; I have no doubt about your striving or your goal.”
 
-He said: &quot; All we say now is that we need tomorrow, and your point of view is a very important master, although your country &apos; s people are not so smart, let us continue the debate &quot; .
+He said: “Everything we say now we will need tomorrow, and your point of view, Mr. Madkour, is very important, although those in charge of your countries are not this intelligent. So let us continue the discussion.”
 
-He said: &quot; Yes Fillon, to revisit us. &quot;
+He said: “Yes, Philo,” to bring us back to the discussion.
 
-You looked at Helen Filton?
+I looked at Helen. “Philo!?”
 
-I said: &quot; A Jewish philosopher was contemporary for Jesus &quot; .
+And I said: “A Jewish philosopher who was a contemporary of the Lord Christ.”
 
-Yeah.
+Zemand replied: “Yes.”
 
-Helen said: &quot; What's Vilon's references to Jesus? &quot;
+Helen said: “What references does Philo make to the Lord Christ?”
 
-I said: &quot; For one of my readings he never spoke of, unless there are manuscripts that we have not yet arrived at, here is the Ximand manuscript, I love manuscripts, refrigerators and old copper sheets &quot; .
+I said: “As far as I have read, he never spoke of him at all, unless there are manuscripts that have not reached us yet.” Here Zemand looked up: “A manuscript. I love manuscripts and papyri and ancient copper scrolls.”
 
-Then he said: &quot; No Filón spoke of Jesus. I promise you so, Ahmed. &quot;
+Then he said: “No, Philo did not speak of Christ, I promise you that, Ahmed.”
 
-I said: &quot; We too &quot; .
+I said: “And so do I.”
 
-You smile and smile.
+He smiled and I smiled.
 
-Helen was upset and said: &quot; How did Jesus squeeze and never mention anything about it, calm Zimund out of her mind and say: &quot; On this table, neither neurological nor irritating. &quot;
+Helen was troubled and said: “How could he be a contemporary of the Lord Christ and mention nothing about him?” Zemand calmed her and said: “At this table there is no fanaticism and no agitation, Hen.”
 
 Helen laughed.
 
-She said smiling: &quot; Yes, no emotion &quot; .
+She said, smiling: “Yes, no agitation.”
 
-I said: &quot; In history, Egyptian civilization has no references to Jacob, his sons, Youssef or even Moses, knowing that the Egyptian Ancients were recording everything here. &quot;
+I said: “This is common in history. Egyptian civilization contains no references to Jacob or his sons, or Joseph, or even Moses, though you know that the ancient Egyptians used to record everything.” Here
 
-Zimund said: &quot; There's a famine board &quot; .
+Zemand said: “There is the Famine Stela.”
 
-I said: &quot; Yes, without any reference to any of the things I have mentioned, you know, Mr. Zemind, that the anomalies have taken place in Egypt as a result of drought or flooding.
+I said: “Yes, with no reference to any of those I mentioned. You know, Mr. Zemand, that famines happened often in Egypt because of drought or flood. Yes, I know, and you know the papyrus of the Admonitions, which was written in the reign of King Pepi.”
 
-Zemend smiled: &quot; This I don't know, we're here so to enrich the debate &quot; .
+Zemand smiled and said: “Of that one I do not know. This is why we are here, to enrich the discussion.”
 
-I said: &quot; Mrs. Helen, history has often forgotten, forgotten or overlooked important events. Do you want Fillon to write about Jesus, and it contradicts a lot of what Jews believe, but all Fillon thinks, Jesus, only to modify the paradise in Jews. &quot;
+I said: “Mrs. Helen, history has often forgotten, or pretended to forget, or overlooked important events. Do you expect Philo to write about Christ, when he contradicts much of what the Jews believe, indeed everything Philo thinks? Christ came only to straighten what was crooked in Judaism.”
 
-Zimend smiles and says: &quot; What is the crook &quot; .
+Zemand smiled and said: “And what is it that was crooked?”
 
-I said: &quot; The spirit and morality, at the centre of the call of Jesus, morality is mobile in the work of the heart, the spirit and dedication in which Israel has gone too far and transformed into the school into the material, so that its material has been extinguished on the day of religion, they thought that it is the kingdom of God. &quot;
+I said: “The spirit and morals; these are the axis of Christ's call. Morals pass into the work of the heart and the spirit and sincerity in it, from which the children of Israel had strayed far, turning entirely toward matter, until their materialism overwhelmed the Day of Judgment and they supposed that the kingdom of the Lord was a worldly one.”
 
-Helen said: &quot; The Jews believe in God's Day on the Day of Religion. They kept quiet and looked at Zemend &quot; .
+Helen said: “The Jews believe in the Day of the Lord, in the Day of Judgment.” I kept silent and looked at Zemand.
 
-He laughed and said: &quot; exempt me from answering &quot; .
+He laughed and said: “Excuse me from answering.”
 
-Helen said: &quot; We make her aware of the table if we don't believe in Diona Day, why are we on this earth &quot; .
+Helen said, her eyes on the table: “If we do not believe in the Day of Judgment, then why are we on this earth?”
 
-I said: &quot; Question me, or Mr. Zimund &quot; .
+I said: “Is the question for me, or for Mr. Zemand?”
 
-And she smiled.
+And I smiled.
 
-Zemend told you but you: &quot; Nobody here asks me &quot; .
+Zemand said, laughing: “For you, rather. No one here asks me.”
 
-And laugh.
+And he laughed.
 
-I said: &quot; The question is important, yes, if we eat, drink, die for our good and fortunate both to the hobby &quot; ?
+I said: “The question is important. Yes, suppose we eat and drink and die, the righteous and the wicked among us alike, into the Abyss!?”
 
-What is the value of creation, Mrs. Helène, or the issues for which Christ has come, is that Jews have been waiting for the Prophet King Xuman to bow with him the kingdom of their Lord and the rule of the world and to make others slave to them, and so far they are waiting for the Prophet, the meaning of what Christ has said to them, not from this world, was shocked by the Jews, since the first kingdom was established by Talut and now they have been given the King.
+Then what is the value of creation? Mrs. Helen, this is the mother of all the issues for which Christ came. The Jews were waiting for the prophet-king (like Solomon), to realize with him the kingdom of their Lord and the rule of the world and to make others their servants, and they are still waiting. That is the meaning of what Christ said to them: my kingdom is not of this world. With this creed he struck at what the Jews dreamed of. From the founding of the first kingdom at the hands of Saul until now they have been waiting for the prophet-king. And when Christ said: “Give to God what is God's, and to Caesar what is Caesar's.”
 
-He said: &quot; The son of a human being finds nothing to his head. The dreams of the Jews have been destroyed, but the embassy of their false prima facie beliefs, their massage to the people, all in the name of God, fought by the Jews and wanted to kill him, not the first, by many of the prophets who killed them. &quot;
+And he said: “The Son of Man has nowhere to lay his head. He made light of the dreams of the Jews, and indeed of their false outward beliefs and their deception of the people, all of it in the name of the Lord. The Jews fought him and wanted to kill him, and he was not the first; before him came many of the prophets whom they killed.”
 
-I smiled and looked at Mr. Zimund who slipped his glasses down his nose.
+I smiled and looked at Mr. Zemand, who had lowered his glasses to the end of his nose.
 
-I said: &quot; Sir, I speak through the Torah &quot; .
+I said: “Sir, I am speaking from the Torah.”
 
-He said: &quot; You don't have to finish saying it smiling. &quot;
+He said: “Never mind, go on with what you were saying.” He said it with a smile.
 
-Here Helen looked.
+Here Helen looked up.
 
-She said: &quot; We read the covenants well, and I know it very well, but Jesus is a motel for vengeance and embassy, a disease for all mankind from Adam's sin?
+She said: “I have read the two Testaments well and I know that perfectly. But did Christ not come down for redemption and atonement? He is the ransom of all mankind for the sin of Adam!?”
 
-I looked at Mr. Zimund who laughed and told me: &quot; You want me to answer &quot; .
+I fell silent and looked at Mr. Zemand, who laughed and said to me: “Do you want me to answer?”
 
-I said, "Why not, I don't want to talk alone."
+I said: “Why not? I do not want to do the talking alone.”
 
-He said to Helene: &quot; God Al-Hana, God of Adel &quot; does not carry the son &apos; s son, his father &apos; s son &apos; s son &apos; s son &apos; s button and his son &apos; s son &apos; s son &quot; , and then he looks at Jakakka, you are Jewish, Ahmad &quot; .
+He said, addressing Helen: “The Lord our God is a just Lord (the son does not bear the guilt of his father, nor the father the guilt of his son).” Then he looked at me, laughing: “You are a Jew, Ahmed.”
 
-And laugh again.
+And he laughed again.
 
-I laughed and said: &quot; I'm Jewish, Christian and Muslim, I'm the table from heaven and you're just guests on it &quot; .
+I laughed and said: “I am a Jew and a Christian and a Muslim. I am the table sent down from heaven, and you are merely guests at it.”
 
-Everyone laughed and said: &quot; Mr. Ahmed, you agree with Mr. Zemend that the son does not carry his father's button &quot; .
+Everyone laughed, and Helen said: “Mr. Ahmed, do you agree with Mr. Zemand that the son does not bear the guilt of his father?”
 
-I said: &quot; This is a text from the Torah that Mr. Zimund does not claim. It is stated in the travel of Hazekial, who is wrong to die, the son does not carry the sins of the father, the father does not bear the sinner of the son, the bar to which he is, and his evil is evil is a sacrosanct text that is fully compatible with the mind but a Muslim, Mr.
+I said: “This is a text from the Torah, not a claim of Mr. Zemand's. It appears in the Book of Ezekiel (The soul that sins shall die. The son shall not bear the iniquity of the father, nor the father bear the iniquity of the son. The righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him). This is a sacred text that agrees completely with the mind; indeed it is one of its axioms. Mrs. Helen, Hitler did wrong; do the Germans bear the guilt of their leader!?”
 
-Jesus was the point in the history of Israel, Helen looked eager.
+“The Lord Christ was the dividing point in the history of the children of Israel.” Helen looked on eagerly.
 
-He said: &quot; How and why &quot; .
+And she said: “How, and why?”
 
-I said: &quot; Jesus is Jewish and his mother is Jewish away from the Jewish view of him &quot; .
+I said: “Because Christ is a Jew and his mother is a Jew, whatever the Jews' view of him.”
 
-Zemend said: &quot; Jewish janitors &quot; .
+Zemand said: “And his father is a Jew.”
 
-I said, "Le Helen, is Jesus a father?"
+I said to Helen: “Does Christ have a father!?”
 
-She said: &quot; Yes is the son of God &quot; .
+She said: “Yes, he is the Son of God.”
 
-I said: &quot; You're saying he's the son of God, and Mr. Zimond means he's the son of Zana, the two teams are right to the truth &quot; .
+I said: “You say that he is the Son of God, and Mr. Zemand means that he was born of adultery. Which of the two parties has the better claim to the truth?”
 
-Here Ximand Helene looked and said: &quot; God is one neither his partner nor his sons that the first ten wills are (I am the god of God who has no jealousy) &quot; .
+Here Zemand looked at Helen and said: “God is one; He has no partner and no sons. The first of the Ten Commandments is (I am the Lord your God; you shall have no other god but Me).”
 
-I said: &quot; As stated in the Bible, Jesus himself has confirmed and stressed this will in more than one place &quot; .
+I said: “Indeed Christ himself, as the Gospels report, affirmed this commandment and stressed it in more than one place.”
 
-He said: &quot; When he asked about the first commandments (he said: &quot; Israel, God is God, one God) answered to Jesus, as stated in the ethnic travel, the sixth I, the four, the text of which is in an enthusiastic Bible, which is silent about the first commands in the 21st of the 29th and subsequent (the first of all, Israel, I hear, God is God, God, God, God, God, God, God, God, God, God is God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God, God,
+He said, when he was asked about the first of the commandments: “(Hear, O Israel: the Lord our God is one Lord). It came from the tongue of Christ just as it came in the Book of Deuteronomy, chapter six, verse four. Its wording in the Gospel of Mark, when he was asked about the first of the commandments, in chapter 12, verse 29 and what follows, is his saying (The first of all the commandments is: Hear, O Israel, the Lord our God is one Lord; and you shall love the Lord your God with all your heart, and with all your mind, and with all your strength. This is the first commandment).”
 
-### Commandments
+### The Commandments
 
-These wills are not adorable or placed on Moses only, those wills, God &apos; s pledge with all his prophets, from Ibrahim who has the peace that has been sent after him, but before him, they will not come freshly, but if they were received from Ibrahim for his son, it was even an argument for his operatives, so that they can stay, and don't forget, have been replaced by a book, which is the concept that Mr.
+These commandments are not particular to Moses, nor were they sent down to him alone. They are God's covenant with all His prophets, beginning with Abraham, peace be upon him; the messengers after him, and indeed before him, would bring nothing new. But Abraham's teaching them by word of mouth to his sons was a proof until even their wording was lost, so they were sent down on the Tablets in order that they might remain and not be forgotten. Then they were altered, and so they were sent down in a preserved Book. This is the meaning of the saying of Moses that my law is eternal, Mr. Zemand.
 
-### Hebron
+### The Friend
 
-Helen said: &quot; I go to church and the priests don't talk much about Ibrahim, so why all this anomaly around Ibrahim. &quot;
+Helen said: “I go to church, and the priests do not speak of Abraham much. So why all this aura around Abraham?”
 
-Mr. Zimend said: &quot; The Ibrahim Abuna we are affiliated with &quot; .
+Mr. Zemand said: “Abraham is our father, to whom we trace our descent.”
 
 I smiled.
 
-I said: &quot; Your father only &quot; .
+And I said: “Your father only?” Zemand laughed.
 
-He said: &quot; I told you that we are on the Ibrahim table and that we are all gathered by Ibrahim &quot; .
+He said: “I told you, Ahmed, that we are at the Abrahamic Table and that Abraham unites us all.”
 
-I said: &quot; Why don't we recognize Ibrahim more &quot; .
+I said: “Then why do we not get to know Abraham better?”
 
-He said: &quot; We have a mother you have &quot; .
+He said: “As he is with us, or as he is with you?”
 
-I said: &quot; No difference &quot; .
+I said: “There is no difference.”
 
-Helen said: &quot; What about us &quot; .
+Helen said: “And what about us?”
 
-I said: &quot; The name of Ibrahim in the Bible is more than 70 times in the tongue of Jesus, all of which are no different from what is said in the Torah and what is said in the Qurans, if the words differ and I know some of the most important of them are to say &quot; .
+I said: “The name of Abraham occurs in the Gospel, on the tongue of Christ, more than seventy times, and none of them differs from what came in the Torah and what came in the Quran, even if the expressions differ. I know some of these occasions, and the most important of all is his saying:”
 
-(If you or I have to show them, but you're doing it.)
+(If you were Abraham's children, you would do the works of Abraham).
 
-- He then spoke of a meeting of many Moroccans and fraternities with Ibrahim, Isaac and Jacob in the King of Heaven.
+- Then his words about many gathering from the east and the west with Abraham, Isaac and Jacob in the kingdom of heaven.
 
-- He claimed that &quot; God of Ibrahim, Elah Isaac and Elah Yaqub &quot; , and that he is a god of living, not dead.
+- His citing that God is “the God of Abraham, the God of Isaac and the God of Jacob,” and that He is the God of the living, not of the dead.
 
-- It is described as &quot; Ibrahim &apos; s daughter &quot; by a given woman.
+- Among them is his describing the bent, submissive woman as “a daughter of Abraham.”
 
-- Abraham roses in like a rich and a laser (in dialogue in the same way).
+- The appearance of Abraham in the parable of the rich man and Lazarus (in a dialogue within the parable).
 
-- Controversy with his contemporaries about Ibrahim's intentions and actions, and he said that Ibrahim was delusional to see his day, then &quot; before Ibrahim was a creature...
+- His argument with his contemporaries about being sons of Abraham and doing his works, and his saying that Abraham rejoiced to see his day, then “before Abraham was, I am…”
 
-And the bean here is adorable because Ibrahim only comes with the wills that are made before Ibrahim.
+The being here is wondrous, because Abraham came only with the commandments, which exist before Abraham. Look at Christ's description of the woman who had gone astray, that she is a daughter of Abraham: is the daughterhood here real or figurative!?
 
-But that's not the talking gallery, answering you in short, not to mention your Abraham, because what Paul Khalaf said, the Abraham approach, and, of course, he broke the approach of Christ, came with a new era that went far from the promise and commands of Ibrahim...
+But this is not the place for that subject. I will answer you briefly: Abraham is not mentioned among you because what Paul said departed from the way of Abraham, and naturally departed from the way of Christ, for he brought a new covenant that is far removed from the covenant and commandments of Abraham…
 
-Helen.
+Helen
 
-She said: &quot; What she is the guardians of Ibrahim, she looked at Mr. Zimund for answering because he was a son of Ibrahim, so he looked at me smiling, saying altogether. &quot;
+said: “And what are the commandments of Abraham?” I looked at Mr. Zemand, that he might answer, being one of the sons of Abraham, but he looked at me smiling and said: “I am all ears.”
 
-I said: &quot; The guardians of Ibrahim are the ten commandments &quot; .
+I said: “The commandments of Abraham are the Ten Commandments.”
 
-Zemind smiled a lot and looked at Helen and looked at me with his smile and sale.
+Zemand smiled broadly, looked at Helen, looked at me with his smile and asked: “Is there any evidence for that!?”
 
-I said: &quot; Yes, if it is not a sanctuary, either the word of the same commandments, which is the path of speaking, the name agreement, as stated in the Torah, the Bible and the Koran, is no different from the wills of Abraham.
+I said: “Yes, certainly; if not by text, then by the mind. As for the text, it is the very word commandments, which is the course of our talk: the name agrees as it came in the Torah, the Gospel and the Quran, and there is no difference about the commandments of Abraham, such as God's saying to him: walk before Me and be perfect, and His command to him to establish righteousness and justice, for that is the way of the Lord. And where the Torah avoids mentioning the commandments on the tongue of Abraham, you find them shining from the Mount in the form of the Ten Commandments. But we have it in the Quran that these commandments are a charge from God to Abraham, then a charge from Abraham to Isaac, then a charge from Isaac to his sons. This charge was handed down until it was about to die out in Egypt, over the decades the children of Israel spent in Egypt, until Moses came and they were written down and not taught by mouth. These commandments are the commandments of Abraham, and they are what must be followed. They begin with the absolute oneness of God, without partner or son, then uprightness, the morals of innate nature, the character of Abraham that led him to guidance: do not steal, do not commit adultery, do not drink wine, do not, do not. These are the commandments that preserve offspring and society, and which we call the purpose of the Law, embodied in the preservation of life, mind, religion, honor and property.”
 
-You find it meeting with typoons and legit batteries in thousands of rules, deductions and innovations to Bomna, all of which rotate in the commandments of Ibrahim, the commune of Ibrahim, which God greeted all of his prophets by following it to a glory and then inspired you to follow Ibrahim Hanifa &apos; s Memorial and what was a morgue.
+You find them gathered in Talmudic collections and legal batteries, with thousands upon thousands of rules, inferences and innovations up to this day of ours, all of them revolving around the commandments of Abraham, which are the creed of Abraham, and which God revealed to all His prophets to follow, until He said to Muhammad: Then We revealed to you: Follow the creed of Abraham, a man of pure faith, who was not of the polytheists.
 
-Helen looked confused.
+Helen looked bewildered.
 
-She said: &quot; Not only does Jesus like you love Ibrahim more than Jesus. &quot;
+She said: “You do not love only Christ; you love Abraham more than Christ.” I smiled.
 
-I said: &quot; No measure of love, neither as nor how, and does the substance divide? &quot;
+And I said: “There is no measure in love, neither of quantity nor of quality. Can essence be divided?”
 
-She said: &quot; Why Ibrahim has spoken about Ibrahim so much &quot; .
+She said: “Why Abraham? You have spoken of Abraham a great deal.”
 
-I said: &quot; Mr. Zemind called our meeting this Ibrahim table and the Labrahim table ratios, and we all associate ourselves with Ibrahim as we claim that the Khor is only here on Ibrahim &quot; .
+I said: “Mr. Zemand called this sitting of ours the Abrahamic Table and attributed the table to Abraham, and we all trace ourselves to Abraham, as we claim. So the dialogue here rests on Abraham alone.”
 
-Mr. Zimund smiled.
+Mr. Zemand smiled.
 
-&quot; Yes, we are the children of Ibrahim &quot; .
+He said: “Yes, we are the children of Abraham.”
 
-I said: &quot; If we were the sons of Ibrahim for her work, what Ibrahim did &quot; .
+I said: “If we were the children of Abraham, we would do what Abraham did.”
 
-Helen said: &quot; What did Ibrahim do &quot; .
+Helen said: “And what did Abraham do?”
 
-I said: &quot; Because of his actions, no one who was sent by a non-Abrahim boyfriend who has peace and let me explain to you the concept of Hebron will make his speech in my mouth and I can express it in English &quot; .
+I said: “Because of his works God took none of those He sent as a friend except Abraham, peace be upon him. Let me explain to you the meaning of the Friend; may God put His word in my mouth and enable me to express it in English.”
 
-Zimund laughed.
+Zemand laughed.
 
-He said: &quot; The word of God in your mouth is you, then the prophet and the sign of Helen, that he is kidding &quot; .
+He said: “The word of God in your mouth? Then you are a prophet.” And he made a sign to Helen that he was joking.
 
-I said, "It's okay, but it's true that I love Ibrahim, because the word "fat" in the Arabic language, the friendship and the deepest love that I've ever had, until it's in the middle of the ankle, whose philosophy is more special and deeper than the love of man; the search may be shared by other people, the root of his love and the divine.
+I said: “No matter. But I truly do love Abraham. As for why Abraham: the word khullah in Arabic (with a u after the kh) is friendship and a deep, overflowing love that has permeated the heart until it runs all through it. The khalil, the Friend, is the one whose love has reached its furthest point. Khullah is more particular and deeper than love: others may share in the beloved, so that love for him is divided and its degrees vary, while the khalil is the one whose love permeates the spirit, and who accepts no sharing in the root of khullah. So it is greater than friendship, brotherhood and sonship. As for why He took him as a friend: Abraham moved through human and civilizational knowledge of every kind. He plunged into the depths of his philosophical construction alone, uninfluenced by any school of thought and not absorbed in the psychology of the people. Their gnosticism did not seduce him, nor did the theology he saw his people holding, which had deviated from innate nature. When you have a universe of this size, you must reflect, and so ask and ponder, because He commanded us to look into the dominion of the heavens and the earth. Abraham did not have this command; rather he put his thought to work, sharpened his mind and took from the tools of innate nature an answer and an explanation, and went with them to search for the truth of truths.”
 
-This abstract Brahimi vision was to know the right, until these logical questions and visual scenes fluctuated, which no one had ever had before. It was a paradox that free and thoughtful consideration of the gift was made by many philosophers after Abraham.
+This pure Abrahamic looking was for the sake of knowing the truth, until he turned over these logical questions and visible scenes in a way no one before him had reached, and so he was an example to those after him. Free inquiry and reflection in order to reach guidance were undertaken by many philosophers after Abraham. We find the first materialist school, which inquired into the origin of existence, from Thales, who said that the origin of existence is water, followed by Heraclitus, Anaximenes and Anaximander, down to the situation in the philosophy of Socrates, who saw that the mind strives after what is of no avail and cannot be reached, and so he brought knowledge and the turnings of the mind down from heaven to man himself.
 
-He said: &quot; The human being knows yourself, and then the question came back when he was brought back to his philosophy, and then he has a lot of questions from them and from others.
+He said: “O man, know yourself. Then it was not long before the question returned anew with his pupil Plato, then the rationalism of Aristotle, and on to a great many questions from them and from others, until now! They have filled volumes and constructions by the thousand, and still they differ! As for Abraham, he set down a theory that does not exhaust the mind. He first rejected these stones that are worshipped, and these idols that neither harm nor benefit nor have any power!? Then with his gaze he set about following what the mind supposes to be of benefit and use, or to be the greatest. When he looked with his mind into this dominion he found that everything one would take as a god carries a deficiency: the star burns out, the moon sets, the sun disappears, and whatever deficiency touches cannot be a god, because it carries need within it, and the needy cannot be a god; it carries within it something in which it has no say and over which it has no control. Here Abraham laid down a constitution for the unruly mind and first principles in the philosophy of innate nature; indeed it is innate nature itself and the pure core. For after putting the mind to work he found that, as a means to knowledge, it does not achieve the knowledge asked of it. It has done its duty within its limits and powers, but it cannot claim perfection, nor can perfection be reached through it, for it too is deficient, and how can deficiency grasp perfection? Here”
 
-He said: &quot; While my Lord has not given me to be a guerrilla, yes, the cognitive machine, whatever its degree, is the means to carry the glitch in it, shall rule after experience, shall cease after work, and shall rule after his sights, because my Lord has not given me to be the straying people, and when she understands the means and abilities, humble knowledge and its potential, and shall not be inspired by your knowledge.
+he said: “If my Lord does not guide me, I shall surely be among the people who go astray. Yes, the instrument of knowledge, whatever its degree, is a means that carries deficiency or defect within it. He judged after trial, stopped after work, and judged after observation: if my Lord does not guide me, I shall surely be among the people who go astray. When you understand the means and its powers, you are humble before knowledge and its possibilities. When you exalt yourself by an understanding without being made to understand, or by a knowledge without predicate or subject or absorption, you destroy yourself, and indeed you destroy others. What bars the way to all of it is arrogance, whim, selfishness and narrow interests…”
 
-Thus, Ibrahim was a nation, because he surrendered to this deficit, from the incapacity of power and uterus, with the means of guidance, he gave himself to God.
+That is why Abraham was a nation: because he surrendered to this helplessness that was in him. From helplessness strength is born and mercy descends, bearing the paths of right guidance. He submitted himself to God,
 
-He said: &quot; While my Lord has not threatened me to be a stray people &quot; .
+saying: “If my Lord does not guide me, I shall surely be among the people who go astray.”
 
-What is the greatest mistress of the mind that desires human beings, whether it's stripped, or into the abhorrents of mind if it is provocative, which is not demonstrated by a mental or a logical Muslim need, no free look, no ulterior reading, but by the scamblings!
+How great is the straying of the mind that leads a person either to doubt, if he is detached, or to the heresies of the mind, if he is arrogant, heresies established by no rational necessity or logical axiom, no free inquiry, no hard-won induction, but only by the obstinacy of the obstinate! So he took the royal road to the truth, which is surrender to this Creator whom he did not know, though he saw His creation, calling on Him: if He willed guidance, it would be; and it was. How great is weakness beside strength, and how great is freedom in the shade of servitude to the One who deserves worship…
 
-Abraham, his mother, emanated from her, alleging that they were right to the boyfriend, and that they were the first people to be brought in by Ibrahim.
+Abraham is a nation from which nations sprang, each of them claiming that it has more right to the Friend than the others, and that they are the nearest of people to Abraham.
 
-This is where you keep your mouth shut. Who are the nations?
+Here they both kept silent, and I asked: “Then which of the nations has the most right to him!?”
 
-As no one speaks, I have followed with passion in the defence of Ibrahim, that a nation that does not know why and whose purpose does not belong to Ibrahim, that the inspiration of the illiterate Abraham, to which I do not give up, is not to the detriment of the unreliable mother of God, is not to the devotion of the illiterate of His Majesty.
+They looked at me and neither spoke, so I went on with passion in defense of Abraham: “The nation that does not know the reason for its existence and its purpose is a nation that does not belong to Abraham. The nation not possessed by the pure innate nature of Abraham does not belong to Abraham. The nation that does not surrender, so that it hears and obeys even if it is exposed to burning, does not belong to Abraham. The nation that does not carry the message of Abraham, the goal of Abraham and the purpose of Abraham does not belong to Abraham: He who created me, and it is He who guides me; and He who feeds me and gives me drink; and when I am ill, it is He who heals me; and He who, I hope, will forgive me my sin on the Day of Judgment. My Lord, grant me wisdom and join me with the righteous. Abraham the Friend prays God to join him with the righteous! The nation that does not carry the humility of Abraham does not belong to Abraham. The nation that sets up this world at the expense of the hereafter does not belong to Abraham the shepherd, the sincere, the surrendered, the obedient, the owner of the tent whose description is famous in the Torah, and not the Abraham by whom they devour the world in order to set up their false kingdoms, as though they were to live in them forever, and whoever dies goes to the Abyss!”
 
-Fabrahim was neither the owner of the Kingdom of God nor was he happy to form it, nor did he have any unreliable purpose, that Ibrahim made surrender and leadership to the gods the greatest goal, and achieved this goal in two ways of unifying the evil of Hanifia to the partners.
+Abraham was not the owner of the kingdom of the Lord, nor did he strive to form it. He had no worldly goal at all other than surrender to God. Abraham made surrender and obedience to God the supreme goal, and he achieved this goal by two paths. The first was a pure monotheism, for he was a hanif, turning away from polytheism. The second was his forsaking the polytheists; he did not take them as keepers or allies, despite the worldly hell they made for him, claiming that it would burn Abraham, and it was coolness and peace for Abraham. The hell of this world and the paradise of this world, or its kingdom, are a false claim in which the keepers of the Antichrist wrap themselves, under the pretense that it is the kingdom of the Lord, and the Lord is innocent of it. Sincerity and devotion to God are the mantle of Abraham, who received the words and fulfilled them. He is Abraham who kept faith. And Abraham, peace be upon him, with this pure innate nature, this pure core and this noble, willing surrender, must leave a mark on a nation that follows him, until God commanded that the creed of Abraham be followed. For he is a nation and he is a creed.
 
-It's the first people in Brahim!
+So who are the nearest of people to Abraham!?
 
-If we look at the so-called Labrahim, found by the owner of the world's dreams and the Earth Kingdom, and those who died of the amateur are not accustomed to the Khalil, if we look at those who have been declared by God to be taken by a boyfriend, then another nation claims that God is a son of the Ancestors of Ibrahim.
+If we look at the one who claims descent from Abraham, we find him the holder of worldly dreams and the earthly kingdom, for whom whoever dies goes to the Abyss; these do not belong to the Friend. And if we look at the one of whom God stated that He took him as a friend, and then another nation claims that God has a son from the offspring of Abraham!, who shares with the Lord in everything, begotten and not created!? Does this nation follow the way of Abraham, peace be upon him, who shunned polytheism and the polytheists? The story of Nimrod is a proof and a guidance for whoever wants the path!
 
-He took the question of why Muhammad Sa &apos; ullah and the peace of Ibrahim, a shepherd and Muhammad Ra &apos; aghnam, Ibrahim, was sent for the slave of Asnam, Ibrahim Najah al-Lah, from burning, leaving them and leaving him for murder, leaving them and leaving them.
+And here is the question: why Muhammad ﷺ? Abraham was a herder of flocks and Muhammad was a shepherd. Abraham was sent to worshippers of idols, just as Muhammad was sent to worshippers of idols. God saved Abraham from burning, and he left them and emigrated; and God saved Muhammad from being killed, and he left them and emigrated. Abraham did not call for a worldly kingdom, nor did Muhammad; indeed he refused to be a king and refused to be made immortal. As for Abraham, although God took him as a friend, no one ever said otherwise of him, despite his being described as the Friend, which in language is nearer and clearer than sonship. And as for Muhammad, although the Quran described him as the illuminating lamp, and as being of a great character, and as the straight path, no one ever claimed, neither of his companions nor of his followers, that he is a son of God or anything of the kind.
 
-Take it easy. I'm a woman's son.
+Be at ease, for I am the son of a woman who used to eat dried meat!?
 
-Why is Ibrahim and why Mohamed Lan in the case of Ibrahim before the invitation is the case of Muhammad thinking of the King of God and not of this monastery that Muhammad doesn't think she is a god, or is she until she's executed or damaged, and ask their obedience if they speak, that the situation of Ibrahim at the hearing as Muhammad &apos; s condition is a surrender, and that is why Muhammad &apos; s name is Abrahim al-Sam al-Sam al-Sam al-Samah al-Sam al-Samah al-Sam al-Sam al-Sa al-Sam al-Sa al-Sa al-Sam al-Sa al-Sa al-Sa al-Sa al-Sa al-Sam al-Sa al-Sa al-Sa al-Sa al-Sa al-Sa al-Sa al-Sa al-Sa al-Salam al-Salam al-Slam al-Sa al-Sa al-Sam al-Sam al-Sa al-Sa al-
+Why Abraham and why Muhammad? Because the state of Abraham before the call is the state of Muhammad: reflection on the dominion of God, and distance from these idols that no reasonable person believes to be gods, or even to benefit or harm. Ask this biggest one of them, if they can speak. The state of Abraham on hearing is like the state of Muhammad: surrender to God. That is why the nation of Muhammad was called Muslim, and the one who named it, from the deed of Abraham and the surrender of Abraham, is Abraham himself; it is he who named you Muslims before. But, most regrettably, are we the nation of Abraham!?
 
-Are we the first people in Brahim?
+Are we the nearest of people to Abraham!? There are those of this nation who live like the Jews in the dream of a kingdom of the earth, which they want to build and set up under the name of the caliphate. And regrettably, once again, there are those of the nation of Muhammad whose creed concerning God is embodiment, padding and likening, so that they have not esteemed God as He deserves. And regrettably there is in the nation of Muhammad a gnosticism that wears the robe of Christ's disciples! It lays claim to an invented monasticism, gives its people the ranks of sanctity, and awards them, rightly and wrongly, the medals of miracle. So it differed, splintered and drifted apart, and the creed of Abraham came to have no nation
 
-Don't the parents of the mushrooms of Kabrahim, the generals of the Muslims, God bless them, leave them for their own kind, away from them with your degenerated mouths, your narrow groups, your vomit attractions, and your artistic changed interests, even if you broadcast and claimed that it was a Brahimi dress.
+of its own!? Except the people of innate nature like Abraham, the ordinary Muslims. So, by God, leave them to their innate nature. Keep away from them with your deviant fatwas, your narrow groups, your ugly rivalries and your changing, perishing interests, even if you wear and claim that it is the robe of Abraham…
 
-And here I tell you to tell myself that if you were the children of Ibrahim, you would have done Ibrahim's job that Ibrahim was a nation that was a nation that was a god and not a morgue...
+“And here I say to you both, and I say to myself: if you were the children of Abraham, you would do the work of Abraham. Abraham was a nation, devoted to God, and he was not of the polytheists…”
 
-Zemind laughed and said, "Le Helen, I asked Azra yesterday for a copy of the Torah with him, and here I ask you do you have a copy of the Bible."
+Zemand laughed and said to Helen: “Yesterday I asked Ezra whether he had a copy of the Torah with him, and here I am asking you: do you have a copy of the Gospel?”
 
-Helen laughed and said: &quot; Yes &quot; .
+Helen laughed and said: “Yes.”
 
-He said: &quot; Las Tekkeka in Mr. Medcore but for the follow-up of the language &quot; .
+He said: “Not to cast doubt on Mr. Madkour, but to follow the language.”
 
-I said: &quot; Yes, I know my little English language. &quot;
+I said: “Yes, yes, I know how meager my English is.”
 
 And I laughed.
 
-Then I said: &quot; Why don't we speak Arabic and you, Mr. Zemind, do the translation &quot; .
+Then I said: “Why do we not speak Arabic, and you, Mr. Zemand, do the translating?”
 
-Helen laughed and laughed.
+Helen laughed and we laughed.
 
-She then said: &quot; No, I understand very well, and the operative part of Mr. Demkor may be unwritten in the Bible, but the concept is one. &quot;
+Then she said: “No, I understand well. What Mr. Madkour utters may not be what is written in the Gospel, but the meaning is one.”
 
-Then Helen looked at Mr. Zimond verifying that he really wanted the Bible.
+Then Helen looked at Mr. Zemand to make sure that he really wanted the Gospel.
 
-He smiled and said: &quot; No, this is a joke &quot; .
+He smiled and said: “No, no, that was a joke.”
 
-He then said: &quot; Yes, Hélène God Al-Harna is one God, in which Jews share with Muslims, and the problem between us is that the Shariah of Musa is eternal, and we do not believe in a prophet coming from non-Jews.
+Then he said: “Yes, Helen, the Lord our God is one Lord, and this is what the Jews share with the Muslims. The problem between us and them is that the law of Moses is eternal, and we do not believe in a messenger who comes from outside the Jews, let alone one sent from among the gentiles.”
 
-I said, &quot; But we believe in Jesus and you do not believe in him, even though he is a Jew?
+I said: “But we believe in Christ, and you do not believe in him, although he is a Jew. Christ, born an emigrant without a father, his mother pure and purified, the lady of the women of the worlds, with his miraculous birth and all his miracles: we never say that he was born of adultery or that Mary was an adulteress; whoever says that is an unbeliever among us. We believe in all the prophets of the children of Israel as we believe in Christ. You accuse Christ of being born of adultery and of blaspheming against the Lord, and say that you crucified him, and we clear him of all this. We clear his mother the Virgin, peace be upon her, of the charge of adultery; she is the pure and purified. As for you, Mrs. Helen, you have fallen into something graver than the charge of adultery: you say that Christ is the Son of God, and we clear him of this claim, and he is innocent of it even by the text of the Gospel that he himself spoke, with many verses overflowing with this meaning. Christ is a Jew who came not to abolish the Law but to complete it, as he said. So we follow Abraham, Jacob, Moses and Jesus, and also Muhammad, who was no innovation among the messengers; he came only with the Law, whose crown is the oneness of God. This is the word of Christ in the Gospel. And are there not now writers in the West and America who deny the very existence of the Lord Christ? There are many who cast doubt on it.”
 
-She said: &quot; Yes, I read more than a book on that &quot; .
+She said: “Yes, I have read more than one book on that.”
 
-I smiled and said: &quot; Even some Jews deny it, here &quot; .
+I smiled and said: “Even some Jews deny it.” Here
 
-Zimund's poison.
+Zemand smiled.
 
-He said: &quot; Yes, we completely deny it &quot; .
+He said: “Yes, we deny it completely.”
 
-I said: &quot; There is someone who believes in his plant, and there are those who believe that he is a son of a son, yes Helen Jewish groups differ in the person of Christ. &quot;
+I said: “There are those who believe in his prophethood, and there are those who believe he was born of adultery. Yes, Helen, the groups of the Jews differ about the person of Christ.”
 
-I said, "What do you think, sir?"
+I said: “And what is your opinion, sir?”
 
-He said: &quot; The truth is as usual with you &quot; .
+He said: “The truth, as is my custom with you?”
 
-I smiled and said: &quot; Yes, please &quot; .
+I smiled and said: “Yes, please.”
 
-He said: &quot; Aysa, a prophet of God and all I have said is true, but we never believed in a man who wanted us to be the slaves of the Romans.
+*[Passage not translated; it appears in the Arabic text.]*
 
-I looked at Helen, who got more scared and worried and took her seat, and you don't know what to say with the amazing guy.
+I looked at Helen, who had grown more fearful and anxious and shifted uneasily in her seat, not knowing what to say to the man's astonishing frankness.
 
-Then I looked at Mr. Zimund with his quiet smile: &quot; Jesus has not made God like him to Jews since the Speedy &quot; .
+Then I looked at Mr. Zemand with a calm smile and said: “God gave the Jews no one like Christ since the Captivity.”
 
-Zemind laughed and said: &quot; There's a rock and a daniel &quot; .
+Zemand laughed and said: “There are Ezekiel and Daniel.”
 
-I said: &quot; You killed them, sir, too, Daniel, you took him to Egypt and you killed him there, and a squirrel and adored each other and killed him in Babylon &quot; .
+I said: “You killed them too, sir. Daniel you took to Egypt and killed there, and Ezekiel was set upon by some of you and you killed him in Babylon.”
 
 And I laughed.
 
-Zemind laughed and said, "Your information is strong I didn't know."
+Zemand laughed and said: “Your knowledge is strong; I did not know that.”
 
-And laugh.
+And he laughed.
 
-He said: &quot; The rule is that no one violates the identity of Jews even if it is a prophet &quot; .
+He said: “The rule is the rule: no one goes against the whim of the Jews, even if he is a prophet.”
 
-Helen looked strangely for the first time with a sharp look at Zemind.
+Helen looked in astonishment, and for the first time with a sharp look, at Zemand.
 
-She said: &quot; You are bragging about the killing of Russell Allah, also with wonders. &quot;
+She said: “You boast of killing the messengers of God, and with a strange coldness too.”
 
-He said: &quot; Yes, if God is with us, we have nothing to lose &quot; .
+He said: “Yes. If the Lord is with us, nothing harms us.”
 
-She said: &quot; You kill his ambassadors and you think he's with you &quot; .
+She said: “You kill His ambassadors and suppose that He is with you.”
 
-He said: &quot; When the Lord speaks of us, my people say, not my own, they only have a role and end, or God will give it to us on our diaspora, our injustice and what we suffer in the days that it is, or it is a property in which we live our kingdom, and if it is not, it is useless. &quot;
+He said: “When the Lord speaks of us He says: My people. He does not say: My messengers. They have only a role, and it ends. Either God gives us patience through him in our dispersion, our oppression and what we suffer in the days of wandering, or he is a king with whom we set up our kingdom. And if he is neither this nor that, there is no use in him.”
 
-You're Helen talking about Jesus with the idea of Christians, this thought we made and promoted, as is the Holocaust umbrella, we used the Holocaust Earth's umbrella, the money, and we used what we made with Jesus that we took you away from God and here, and we made her sure that it was a leopard, a hollow, so that we could just be his people and his own hands.
+*[Passage not translated; it appears in the Arabic text.]*
 
-She smiled and looked at Helen.
+I smiled and looked at Helen.
 
-I said: &quot; I commend your honesty, Mr. Zimund Ant (an honest person as an honest king) &quot; and I smiled.
+And I said: “I commend your frankness, Mr. Zemand. You are (a truthful man, like a truthful king).” And I smiled.
 
-Then I asked him yet. Mr. Zimund didn't tell me what God wanted &quot; .
+Then I asked him: “So far you have not told me, Mr. Zemand, what the Lord wants.”
 
-He said: &quot; We are what God wants, we are the voice of God and the people of God, and God will not be satisfied with the world until the kingdom of his people resides. &quot;
+He said: “We are what the Lord wants. We are the voice of the Lord and the people of the Lord, and the Lord has not been and will not be pleased with the world until He sets up the kingdom of His people.”
 
 Helen looked at me.
 
-She said: &quot; I think what he says is true &quot; .
+She said: “I think that what he says is right.”
 
-I laughed so true and very sincere, but from his point of view, from the point of view of most Jews in the world old and modern.
+I laughed. “Very right and very truthful, but from his point of view, indeed from the point of view of most of the Jews in the world, past and present.”
 
-The question that he asked Jesus so much is that you are Jesus, the King of Jews, here, linked the story, the Prophet King.
+The question that was often put to the Lord Christ was: are you the Christ, the king of the Jews? Here is the heart of the story: the prophet-king.
 
-I have a question, Mr. Zimend, whether the property and the king came from God, or whether Israel intended to ask for it. &quot;
+“I have a question, Mr. Zemand: did kingship and the king come from God, or was it the children of Israel who asked for them?”
 
-He said: &quot; Smile don't you know &quot; .
+He said, smiling: “Do you not know?”
 
-I said: &quot; I want something as honest as you are. &quot;
+I said: “I want something truthful, as is your custom.”
 
-He smiled and said: &quot; We demanded it in the time of the Teh, after Musa died, we asked to shine a king we fight with and enter the Holy Land &quot; .
+He smiled and said: “We asked for it in the time of the wandering. After Moses died we asked Joshua for a king with whom we would fight and enter the Holy Land.”
 
-I said, like the kingdoms around you, especially the kingdoms of Egypt? &quot; Then not the king of God, but the king of your request &quot; .
+I said: “Like the kingdoms around you, especially the kingdoms of Egypt? Then it was not a king from God, but a king at your request.”
 
-He said: &quot; If God executes our request, this is honourable and proud of us, God always executes our demands &quot; .
+He said: “If God carried out our request, that is an honor and a pride for us. The Lord always carries out our requests.”
 
-I said: &quot; Why did you ask a king even though your request to enter would have been made &quot; .
+I said: “And why did you ask for a king, although Joshua asked you to enter and it would have come about?”
 
-He said: &quot; Look around you, Mr. Ahmed, Kings of Egypt, Kings of the Persian, Kings of the Battalion and the Germans, have their gifts, their status, their people, and their slaves &quot; .
+He said: “Look around you, Mr. Ahmed: the kings of Egypt, the kings of the Persians, the kings of the Ptolemies and the Romans. They have their majesty, their standing, their people and their slaves.”
 
-I said: &quot; The size of your king is the landlord, you want a land kingdom to give her the monumental dye, you want a kingdom like this, and that's just an empire industry and control of others, and if you claim that this kingdom of God has been authorized by Emude, Rameses, Alexandre and Zinopea, the rulers of God on your approach &quot;
+I said: “Then the measure of your king is the kingdoms of the earth. You want an earthly kingdom to which you give a divine coloring. You want a kingdom like this one and that one, merely the making of an empire and control over others. If you claim that this is the kingdom of the Lord, then Amenhotep, Ramses, Alexander and even Zenobia are rulers of kingdoms of the Lord by your method.”
 
-So you worshipped the calf like the others?
+“You even worshipped the calf like the others!?”
 
-Zemend laughed and said: &quot; Wilkin &quot; .
+Zemand laughed and said: “So be it.”
 
-I said: &quot; The kingdom of your Lord is provisional and not permanent. All those who have mentioned them and others who are old to date are still the ruler of only 60 years &quot; and the Torah is the rule of David 40 years and the rule of Solomon less or more, because Daoud and Salman of the Kingdom of God, as you claim, why, even though they are prophets, they are not God's property.
+I said: “Then the kingdom of your Lord is temporary and not lasting. All those I mentioned, and others from ancient times until now, have seen their rule pass away; the longest rule was only sixty years. According to the Torah, David ruled forty years, and Solomon ruled less or more. If David and Solomon were the kingdom of the Lord, as you claim, why did it pass away, although they were prophets? Then necessarily the kingdoms of others are not kingdoms of the Lord. What is the kingdom of the Lord in your imagination, and when does it arise, and when does it end!?”
 
-Zemend shut up a lot.
+Zemand was silent for a long while.
 
-He said: &quot; You know that Duad and Süleyman have disobeyed God &quot; .
+He said: “You know that David and Solomon disobeyed the Lord.”
 
-I said: &quot; I know who your books are and I don't believe in them, or we come back to ask again what the model of your kingdom is. &quot;
+I said: “I know it from your books, and I do not believe it. Otherwise we return to the question again: what is the model of your Lord's kingdom?”
 
-He said: &quot; We know, Ahmad, that we promised this kingdom of God &quot; .
+He said: “You know, Ahmed, that we were promised this kingdom by the Lord.”
 
-I said: &quot; You are in contravention of your words. God no longer belongs to you with a king or his kingdom, you asked for it &quot; .
+I said: “You contradict your own words. God did not promise you a king or a kingdom; it was you who asked for that.”
 
-God.
+The Lord
 
-He told you: &quot; Upon your departure from Egypt, enter the sacred land that God has written to you, they did not say the creation of a king or king, but of a land in which you live with others in which you live. Yet Moses died sadly because you did not enter, and they also protested against the power of the earth &apos; s owners, despite God &apos; s incapacity and the indignation of the past.
+said to you: “After you came out of Egypt, enter the Holy Land that God has written for you. He did not say: set up a king or a kingdom, but a land in which you live with the others who dwell in it. In spite of that, Moses died grieving because you did not enter. You also offered worldly excuses and measured your strength against the strength of the people of the land, although God was with you, and out of your fear and terror you said: how can we enter it when there is a people of giants in it? (Who are these giants, Mr. Zemand?) But let me finish the previous point. God showed you His strength and His miracles. He saved you from Pharaoh, who was fiercer in might than the inhabitants of this land; indeed He drowned him before you. And yet you disobeyed the Lord, and He decreed for you forty years of wandering.”
 
-Yeah.
+Indeed
 
-He told you: &quot; Entering, too, you have refused, and you said that we will fight only under the custody of a king. You have come to Talut, and you have also objected because he was poor. &quot;
+Joshua said to you: “Enter. Again you refused and said: we will not fight except under the command of a king. So Saul came to you, and again you objected, because he was poor.”
 
-God told you that his king had a mark, coming to you with a banquet of Moses, the covenant and the remains of Harun, all of which you refused, and when you agreed, he fought with only a few, and you turned on him. What kingdom of God, Mr. Zimond?
+And God said to you that his kingship has a sign: he will bring you the ark of Moses, the Ark of the Covenant, and remnants of his relics and the relics of Aaron. All this, and you were refusing. And when you agreed, only a few fought with him; indeed you turned against him too. What kingdom of the Lord is this, Mr. Zemand!?
 
-You can tell me what your errands were with them, didn't you charge David with betraying his army leader and adultery?
+Even at the height of what you dream of, now and before, with David and with Solomon, can you tell me what your conduct with them was? Did you not accuse David of betraying the commander of his army and of adultery with his wife!? And Solomon of marrying polytheist women, and accuse him of unbelief and the worship of idols!? Can you explain to me your deeds toward the prophets nearest to you, Moses, David and Solomon? They are all tragedies of which your own books speak. These are your messengers, these are your kings and these are your kingdoms. So which kingdom of the Lord do you claim…
 
-Not to mention who you've killed, fired or accused them of their show, their honor and their faith in the prophets?
+Not to mention those of the prophets whom you killed or expelled, or accused in their honor, their dignity and their faith?
 
-Forgive me, Mr. Zimund, there is no kingdom for God here, these claims as Holocaust and Calabrahim we are talking about, there is no God's kingdom on your description?
+Forgive me, Mr. Zemand. No, there is no kingdom of the Lord here. These are claims, [passage not translated] like the Abrahamism we are here to talk about. There is no kingdom of the Lord as you describe it!?
 
-Helen wanted to ease the debate, even though he wasn't a convict, he heard and flipped his face with different fluctuations, yes.
+Helen wanted to ease the sharpness of the discussion, although it was not heated, for Zemand was listening, and the features of his face went through various changes. Yes, anger might fill it at times, but sadness was what marked his face most…
 
-I said Helen: &quot; Christian communities differ in the person of Christ, his mother and the Holy Spirit &quot; .
+Helen said: “The Christian denominations differ about the person of Christ, his mother and the Holy Spirit.”
 
-If I want to walk to the truth, we must be free from inherited, whether cultural or religious, and stripping here is not to challenge or believe in it, it is a state of constructive suspicion that is looking for the right, revoking allegations and flourishing the delusional, imaginary, legendary and even lying.
+I went on: “If we want to walk toward the truth, we must free ourselves from what we inherited, whether cultural or religious. Detachment here is neither attacking it nor believing in it; it is a state of refined, constructive doubt that searches for the truth, refutes claims, and disbelieves in the inheritance built on illusion, imagination, legends and even lies.”
 
-Mrs. Helen scattered and told me: &quot; Are you a believer &quot; .
+Mrs. Helen turned and said to me: “Are you a believer?”
 
-I said: &quot; We all believe, faith itself is beautiful, but what is at the heart of faith is absolute loneliness, God is one who is neither a partner nor the son of this faith, a faith in which we agree with the Torah, you are born from the miracles of Christ without a father and his spiritual miracles from the life of the dead, the extinguishment of the earth and the evil of God.
+I said: “We are all believers. Faith itself is a beautiful thing, but what is the core of faith? The core of faith is absolute oneness: God is one, alone, with no partner and no son. This is faith, and it is a faith in which we agree with the Torah. You set out from the miracles of Christ, that he was born without a father, and from his spiritual miracles, raising the dead, casting out demons and healing incurable diseases, to say that he is the Son of God. Yet the highest aim of these miracles was that the Jews should believe in the spirit, believe in the Day of Judgment and believe in human morals, that they should not rely on this world and on matter, vying with one another to devour the world!? and waiting for a prophet-king to set up their world. So his miracles addressed the Jews, saying that the kingdom of God is in heaven and not on earth, that you will be raised and called to account, and that the kingdom of the earth is an illusion and will pass away. This is the call of Christ, and this is the core of his immortal saying (My kingdom is not of this world).”
 
-Long silence on the Ibrahim table...
+A long, complete silence fell over the table of Abraham…
 
-Helen looked.
+Helen looked up.
 
-She said: &quot; Mr. Ahmed &quot; .
+She said: “Coffee, Mr. Ahmed?”
 
-I said: &quot; Yes &quot; .
+I said: “Yes.”
 
-Mr. Zimund looked at me and said, &quot; I came to you with a cigar that I forgot yesterday, took out a cigar and gave it to me, took it and lit it with a sip of American coffee you needed. &quot;
+Mr. Zemand looked at me and said: “I have brought you the cigar that you forgot yesterday.” He took out a cigar and gave it to me. I took it and lit it with a sip of American coffee; I needed that.
 
-Mr. Zimund remains silent.
+The silence still held, until Mr. Zemand broke it,
 
-He said: &quot; Lehlin, do you have no defence of the Hugh &quot; .
+saying to Helen: “Have you no defense of your God?”
 
-And smile, I still have the first breath of cigar and coffee sip interacting with the brain, no comment from me.
+And he smiled. The effect of the first draw on the cigar and the sip of coffee was still working on my brain, and I made no comment.
 
-Helen said: &quot; Mr. Medcour &apos; s speech makes sense, and he reinforces logic by providing for a link between his logic and my concept, I must read more, but I have no time &quot; .
+Helen said: “What Mr. Madkour says seems logical, and he also supports the logic with the text, so that I find a connection between his logic and my understanding. I must read more, even if I have no time.”
 
-Then she laughed and said: &quot; I belonged to the Unified Church &quot; .
+Then she laughed and said: “I may join the church of the monotheists.” The Unitarian.
 
-Zemend laughed and said: &quot; Jewish closer &quot; .
+Zemand laughed and said: “Judaism is nearer.”
 
-I laughed and said: &quot; You call Helen Jewish &quot; .
+I laughed and said: “You are inviting Helen to Judaism.”
 
-Zemend laughed and said: &quot; We don't call anyone &quot; .
+Zemand laughed and said: “We invite no one.”
 
-I said, "No, I call her, not myself, to invite people to Islam."
+I said: “Nor am I inviting her, and it is not in my nature to call people to Islam.”
 
-It was followed; faith needed special research and conviction, which might be helpful tools designed to search and not surrender.
+Then I added: “Faith needs searching and a personal conviction. We may be instruments of help, whose aim is the search and not surrender.”
 
-He said: &quot; I know that the debate is voluntary, free and transferable to ideas and beliefs, and not unlike having a good time, to spend it together &quot; .
+He said: “I know that. The discussion is voluntary and free, a passing on of ideas and beliefs, and there is no dispute that we have enjoyable time to spend together.”
 
-Then he turned into the shard Helen.
+Then he turned to Helen, whose mind was elsewhere.
 
-He said: &quot; We spoke yesterday with Ezra, but the dialogue on Musa and his eternal law was also a wonderful debate, that Mr. Madcour wins. &quot;
+He said: “Yesterday we talked with Ezra, but the conversation was about Moses and his eternal law, and it too was a wonderful discussion. Mr. Madkour wins.”
 
-I said: &quot; My face has been marked by rage and grief together &quot; .
+I spoke, with signs of anger and sadness together drawn on my face.
 
-I say, "No, God, I don't want to win, and I don't want to win.
+I said: “No, by God, I do not want victory, nor do I seek it. Victory is nothing but a satanic feeling that steals in until it takes a person out of his nature into animality. I love God and the messengers and I love mankind, and I find no fault in difference and variety. My words may seem harsh, or my replies may carry agitation. No, I never intend it. The nature of the discussion may make it appear other than what I mean or wish. I do not love flattery, nor victory. I love truthfulness, Mr. Zemand, just like you in what you put forward. If I am a victor, as you claim, it is for truth and for mankind, not for myself. If I were a pragmatist I would never have spoken; my pragmatism would keep me from talking, for the business between us would make me want to flatter you or lie for the sake of completing the work between us. And by God I want only to be truthful like you, Mr. Zemand, at least with myself. I do not claim that I speak as a Muslim so much as I speak from the mind, and I speak through your sacred books, not through my Book in which I believe. No messenger or prophet ever felt victory when his people were destroyed, but grief and pain, for they call them to paradise and are called by them to the fire. There is no victory when the messenger knows that his people are in the fire; it is a feeling of grief and pain, whatever they did to him. Their prayers against their peoples came only after every means had been exhausted, indeed only when they wanted to kill them or drive them out. The model of that is the story of Noah, as it is with us and with you: more than nine hundred years, sir, calling and hoping and being patient. The messengers and prophets are a model of the perfect human being, sent only as a mercy to the worlds, not for victory or defeat. But human beings, in their obstinacy and with the power of Satan over them, see themselves, in the face of this mercy given to them, as greater than the messengers and with a better right to the truth. And that is the great calamity: that they are richer than them and nobler than them. So came the rejection of the messengers and the mocking of them, and even violence and killing. The human soul is a strange soul, proud and unruly. It does not accept the truth easily; rather it is obstinate, because it sees itself as greater and better than the one who calls it to goodness and morals, and even to beauty…”
 
-Helen looked.
+Helen looked up.
 
-She said: &quot; Jesus was the one who described them as such &quot; .
+She said: “Christ was one of those you have described in this way.”
 
-Yes, ma'am, that Jesus was a soul in a time like this, a time with no spirit or value, a virtue that ate it and drank, every one of his own fats, and he eats a world of evil, corruption and humiliation, and the most powerful of them to fold the scripture of the scriptures for the benefit of the earth, and he uses it lying for the sake of his vision and his immortality, and the cruelty, and the spirit of Christ.
+“Yes, madam. Christ was a spirit in a time that resembles this time, a time without spirit, value or virtue, from which matter had eaten and drunk. Everyone was eating up his world through his religion, and eating up his world with evil, corruption and vice. The worst afflicted of them is the one who twists the neck of the text for a worldly benefit, and uses it falsely to make it agree with his opinion and his wishes. How like the nights of Christ are these nights! He wanted to give the heart, the spirit and virtue the greatest place in a world where matter had grown savage and people supposed that they were immortal. So they ate from the tree until they were drunk on the world, thinking they would not be moved from it, heedless of the Day of Judgment, with the falsehood of their claim, which religion, reality, observation and history all belie: there is no immortality in it. But they said: “We hear and we disobey.””
 
-Jesus, Madame, is an argument for you and Mr. Zimund, but also for us, that the situation of Muslims such as Jews and the situation of Christians, we are all running behind the world, creating what we believe to be immortal, unfortunately, false property, Sister Helen, is all false. &quot;
+“Christ, madam, is an argument against you and against Mr. Zemand, and indeed an argument against us too. The state of the Muslims is like the state of the Jews and the state of the Christians. We all run after the world, making of it and with it what we suppose we shall live in forever: false kingdoms, regrettably, sister Helen, all of them false.”
 
-Mr. Zimund looked at me.
+Mr. Zemand looked at me.
 
-He said: &quot; You love Jesus so much, and by smile he said: &quot; It may be more than Hen! &quot; ?
+He said: “You love Christ very much.” And with a smile he said: “Perhaps more than Hen does!?”
 
 Helen laughed.
 
-I said: &quot; The love of Moussa and the love of Harun, Doude and Suleyman, I love all the messengers and prophets and their innocence from every triumph they accused, from the worship of the Othani, as they accused Sulayman, of being a sperm, and of being so close to David, or are they drinking and weighing their daughters in love.
+I said: “And I love Moses, and I love Aaron and David and Solomon. I love all the messengers and prophets, and I clear them of every vice of which they were accused: of the worship of idols, as they accused Solomon; of being adulterers and profligates, as you accused David; or of drinking wine and lying with their daughters, as you alleged of Lot and his two daughters. We clear all the messengers of the slander of which you accused them, and we draw near to God by loving them and believing in them all. This is a truth: without belief in Jesus or Moses and the others we have no faith. There is no dividing God's call or His message; it is all one. Worship God, the One, the Only, then be upright. And uprightness in its simplest meaning is the human being of innate nature, who loves goodness, virtue and beauty…”
 
-Our Brahimi table deserves a question, Mr. Zimond and Mrs. Helen.
+Our Abrahamic table deserves a question, Mr. Zemand, and Mrs. Helen too.
 
-Who the fuck are the people and first of them Brahim?
+Who among people has the most right to Abraham and is nearest to him!?
 
-Why is it an epiphany?
+Why is it an Abrahamic table!? And not an Adamic one!?
 
-There are questions that were wandering in my head before Mr. Zemend's honest and honest answer, but let's ask who Ibrahim is, why Ibrahim, where is the kingdom and the rule and control of Ibrahim?
+There were questions going around in my head before Mr. Zemand's truthful and frank answer. But let us leave the previous answer and ask: who is Abraham, and why Abraham, and where are the kingdom, the rule and the dominion of Abraham!?
 
-Helen said: &quot; I read in our books and through our interpreters, listen to many words in the church, and I have a great priest to ask on many issues, and truth is, Ibrahim is rarely answered &quot; .
+Helen said: “I read in our books and through our commentators, and I listen to many sayings in the church. I have a wonderful priest whom I ask about many matters. The truth is that Abraham comes up only rarely.”
 
-I was surprised when Mr. Zimond said: &quot; The Brahimi table, I did not hear much about or read about Ibrahim, is in our rare speech. Indeed, I join your voice, Mr. Ahmed &quot; .
+“Indeed I was surprised when Mr. Zemand said: the Abrahamic Table. I have not heard or read much about Abraham; he is rare in our discourse. I truly add my voice to yours, Mr. Ahmed.”
 
-Mr. Zimend: &quot; An Ibrahim Abu al-Bayyeh &quot; said that all prophets from Ibrahim, Musa, his law, Issa and his curriculum, and Mohamed and all his prayers emanated from Ibrahim &quot; .
+Mr. Zemand said: “Abraham is the father of the prophets. All the prophets are from Abraham: Moses and his law, Jesus and his way, and Muhammad and his call all sprang from Abraham.”
 
-I smiled and said: &quot; Do you believe in me, Mr. Zimond, and do you believe in Muhammad &quot; .
+I smiled and said: “Do you believe in Jesus, Mr. Zemand, and do you believe in Muhammad?”
 
 Helen laughed.
 
-She said: &quot; What do you say in Jesus, Mr. Zemend, shut Zemind a minute &quot; .
+She said: “What do you say of Christ, Mr. Zemand?” Zemand was silent for a moment.
 
-He said: &quot; I have told you the truth of my opinion in Jesus, and I say more clearly: it is certainly not the son of God, that is so trivial and obnoxious, Helen, how does God have a son?
+He said: “I have told you my true opinion of Christ, and I say it again more clearly. He is, of course, not the Son of God; that is blasphemy and heresy, Helen. How can God have a son!? And what is his nature!? Everything you say about divinity and humanity, and that he is begotten and not created, and that the Father and the Son are one, does not need much effort of the mind, or even of the text, to prove that it is false and contrary to the simplest rules and self-evident truths of the mind, and to the text as well. If the Lord said: take no god but Me from what is on earth or in heaven or under the earth, or from wood and iron, this is what Abraham called for and what Moses confirmed: no partner with God, no son, nor anything else.”
 
-Then she turned to me.
+Then he turned to me.
 
-He said: &quot; You agree with me, Mr. Medcore &quot; .
+He said: “You agree with me, Mr. Madkour.”
 
-I said: &quot; Yes, college, although your first answer is good &quot; .
+I said: “Yes, entirely, although your first answer was the enjoyable one.”
 
-I laughed and then said: &quot; Jesus himself denied it &quot; .
+I laughed, then I said: “Christ himself denied that of himself.”
 
-He said: &quot; Honestly &quot; why do you call me good only for God &quot; .
+He said plainly: “(Why do you call me good? No one is good but God).”
 
-He said: &quot; Be the sons of God and not the sons of demons &quot; .
+And he said: “Be sons of God and not sons of the devils.”
 
-Every good actor is the son of God on the line, and every messenger and prophet is the son of God on the line, and the evil activists are also the sons of the demons, the truth of Mr. Zemend; God is one of the no-partners, expressly said by Jesus and explicitly said by the Bible, Jesus Christ is a messenger of the Abrahams, but as Christians, you have no place with Ibrahim, the people differing around the three people of Christ to the first.
+So everyone who does good is a son of God, figuratively, and every messenger and prophet is a son of God, figuratively, and the doers of evil are the sons of the devils, also figuratively. That is a truth, Mr. Zemand: God is one, alone, with no partner. Christ said it plainly and the Gospels stated it plainly. Christ is a messenger from the sons of Abraham. But you, as Christians, have no place with Abraham. The difference among people about the person of Christ remained throughout the first three centuries of the Christian era, and indeed until now.
 
-Who's Jesus?
+Who is Christ!?
 
-There are two apartments, one political and one religious, to disguise the truth of Christ.
+There are two sides, one of them political and the other religious, to the obscuring of the truth of Christ.
 
-As a politician, King Constantine, who wanted Christianity for reasons of lower control, why did he find himself to be so much more followed by Jesus, wanted to be supportive and strong, so that, because the Christians themselves started to be the Christians themselves from pursuing the various churches, bringing together hundreds of them and a purely charitable compound, and the meeting was in one word, who was Jesus Christ, who was the eternal cath of Christ Morla Morality of Christ, who did not believe in the Holy Fatherhood of the Holy Fathers of Christ.
+“As for the political, it is King Constantine, who wanted Christianity for reasons of worldly control. When he found that the followers of Christ were increasing greatly, he wanted them to be a support and a strength to him. When the dispute began among the Christians themselves, from the followers of the different churches, he gathered hundreds of them, and that was the Council of Nicaea. The meeting revolved around a single question: who is Christ? So Constantine, the worshipper of idols who did not believe in Christ, was the one who determined the nature of Christ, so that it would agree with his inherited beliefs in the idea of the sons of the gods who dwell on Mount Olympus. He fought everyone who said that Christ is a messenger from God, and put them to the sword, to burning and to torment, in Egypt and the Levant.”
 
-No dispute, Mr. Zimund.
+“No dispute, Mr. Zemand?”
 
-Helen said: &quot; What about the religious dimension if this is the political factor, who is the religious dimension? &quot;
+Helen said: “And what about the religious dimension? If this was the political factor, who was behind the religious dimension?”
 
-I said: &quot; Mr. Zimund responded, but I repeat it in another way with a brief explanation from Mr. Zimund &apos; s words that they are behind Christian futility here &quot; .
+I said: “Mr. Zemand has answered that, but I repeat it in another way, with a brief explanation of Mr. Zemand's words, that they are behind the Christian confusion here.”
 
-I smiled and looked at Mr. Zimund.
+I smiled and looked at Mr. Zemand.
 
-He smiled the other way. Helen laughed.
+He smiled too, and Helen laughed.
 
-I said: &quot; You have a message in the Bible &quot; .
+I said: “How many epistles do you have in the Gospels?”
 
-She said: &quot; 12 letters &quot; .
+She said: “21 epistles.”
 
-I said: &quot; You have a message for Pauls &quot; .
+I said: “How many of the epistles are Paul's?”
 
-She said: &quot; I think it's 12 &quot; .
+She said: “I think there are 12.”
 
-I said: &quot; No, it's 14 messages for Pauls &quot; .
+I said: “No, there are 14 epistles of Paul.”
 
-I said: &quot; You know the story of Pauls &quot; .
+I said: “Do you know the story of Paul?”
 
-She said: &quot; Yes, when Jesus appeared on Damascus &quot; .
+She said: “Yes, when Christ appeared to him at the gates of Damascus”
 
-He said: &quot; Shaul, why are you threatening me &quot; .
+“and said to him: “Saul, why do you persecute me?””
 
-I said: &quot; Yes, and hence the beginning of a new religious phase, far from Jesus Christ, when Messenger Pauls became the same as Jesus? &quot;
+I said: “Yes, and from here a new religious stage began, far removed from the Lord Christ, when Saul became the apostle Paul, and indeed Christ himself.”
 
-The one who killed and eaten Christians became Jesus, but became Jesus, but was the main source of the ideas that came later, and although the majority of the Christians, his pupils and his Jews were Jews, Paulus, had the highest word even for the Christians? Isn't it admirable that he said: &quot; Jesus came with a new era, although Jesus said: &quot; What did you come to veto the Numos?
+The one who killed and tormented the Christians became Christ, became the tongue of Christ, and became the main source of most of the ideas that came later. And though most of the followers of Christ, his pupils and his disciples were Jews, this Jew called Paul had the upper word even over the companions of Christ. Is it not strange that he said Christ came with a new covenant, although Christ said: “I have not come to abolish the Law but to complete it”?
 
-Isn't it adorable to find all his letters summed up in the power of Jesus to God, to lunch and to vengeance?
+“Is it not strange that you find all his epistles summed up in the sonship of Christ to God, redemption and atonement?”
 
-Here Ximand said: &quot; To make sure that Christians worship Paul La Jesus &quot; .
+Here Zemand said, laughing: “The Christians worship Paul, not Christ.”
 
-I said: &quot; Yes, what Paul said is contrary to what Jesus said. See the disagreement between him and Bernarda, one of the Christians &apos; dialogues, about the invitations and letters of Pauls to the people of the cities, and that this is not the word of Christ, that the ambiguity, confusion and misery made by Paulus speak only intentionally to remove Christianity from the Uniformed Ibrahim! &quot;
+I said: “Yes, truly, for what Paul said contradicts what Christ said. Look at the dispute that arose between him and Barnabas, one of the disciples of Christ, about Paul's preaching and his epistles to the people of the cities, that this was not the word of Christ. The obscurity, confusion and haze that Paul made could only come from someone deliberately taking Christianity out of monotheist Abrahamism!”
 
-In his letter to the people of Corntheus &quot; .
+In his epistle to the people of Corinth
 
-He said: &quot; It is Jesus the image of God incomprehensible, and the God has been dissolved &quot; .
+he said: “He, that is Christ, is the image of the invisible God, and divinity dwelt in him.”
 
-He said: &quot; For Christ he is God who is blessed forever &quot; .
+And he said: “Of Christ, that he is God who is over all, blessed forever.”
 
-He said: &quot; In his first message to the people of Corntheus as well (the solidity of Christ is not a historic act, it is a measure of God, with the devotion of humanity, with sin alone, with the destitution of us and in his letter to the people of Acesss &quot; .
+And he said: “In his first epistle to the people of Corinth also (the crucifixion of Christ is not a historical act but a plan from God for the salvation of mankind, that he alone might bear the sin, and through his blood we have redemption, forgiveness). And in his epistle to the people of Ephesus”
 
-He said: &quot; Jesus Christ is an abhorrent and creates everything in heaven and earth, and that he is the supreme head of the church whose body is all these articles and others he has ignored about Jesus, and even Jews who did not believe in it as a messenger, and hence the greatest transformation of the person of Christ, because of two factors, one religious, which is a shaoul, after the rise of Christ, and the other three centuries after Jesus. &quot;
+he said: “Christ is the firstborn of creation, and through him all was created, what is in the heavens and what is on the earth, and he is the supreme head of the church, which is his body. All these sayings and others were composed by Paul about Christ, and his companions knew nothing of them, nor did even the Jews who did not believe in him as a messenger. From here came the greatest transformation of the person of Christ, because of two factors: one religious, who is Saul, after Christ was raised up, and the other political, three centuries after Christ…”
 
 Helen looked at me.
 
-She said: &quot; Jesus is a messenger, but do not believe in Jesus &quot; .
+She said: “Let Christ be a messenger, then. But do you not believe in the crucifixion of Christ?”
 
-I quoted and said: &quot; Question me or Mr. Zimond &quot; .
+I smiled and said: “Is the question for me or for Mr. Zemand?”
 
-She said: &quot; Both of you &quot; .
+She said: “For both of you.”
 
-Mr. Zemind laughed and said: &quot; Your faith in Jesus and its imaginary holy faith is made that is not present in the history of ethnicities and is unrealistic &quot; .
+Mr. Zemand laughed and said: “Your belief about Christ and his crucifixion is a formless, imagined, manufactured belief. It has no existence in history except among the pagans, and no reality.”
 
-He then looked at me and said: &quot; It resembles the story of the Minister, Horus, Wasis and West, but the beliefs around Baal and Aqtar &quot; .
+Then he looked at me and said: “It resembles the story of Osiris, Horus, Isis and Set, and indeed the beliefs around Baal and Ishtar.”
 
-And laugh, I saw Helen's face changed, because the Zimund needle was uptight and sarcastic, and for us to get out of the neurological or degraded atmosphere.
+He laughed. I saw Helen's face change, because Zemand's tone was haughty and mocking, and in order to take us out of an air of tension or disdain
 
-I said: &quot; Jesus is a real and realistic person whose history has been shown by the manuscripts and even by the old covenant. The Koran has demonstrated that Jesus is a blessed messenger. In the travel of the Shia, the Virgin says that the Virgin is pregnant and gives birth to a son called Amanoil.
+I said: “Christ is a real, historical person. History has shown it, the manuscripts have shown it, the Old Testament has shown it and the Quran has given proof of it. Christ is a blessed messenger. In the Book of Isaiah it says (The virgin shall conceive and bear a son, and shall call his name Immanuel). Indeed in the Book of Genesis his lineage is traced directly to Abraham.”
 
-He said: &quot; The title of Schiloh comes from the Yehudha Palace and in a fashion. &quot;
+It says: “(The one called Shiloh comes from the tribe of Judah). And in Isaiah”
 
-He said: &quot; From Ysse Bin Daoud, the fact that he is truly in existence, but the disagreement as he has about who Jesus is? Many Jews say his daughter as Mr. Zimend? Yesterday, Mr. Azra said it explicitly, but we are in front of a dilemma at Mr. Azra.
+it says: “(And from the branch of Jesse, father of David). The truth of Jesus stands, and his existence is a truth, but the dispute, as I said before, is about who Christ is!? Many Jews affirm his prophethood, like Mr. Zemand!? And Mr. Ezra said it plainly yesterday. But we face a dilemma with Mr. Ezra. Either he says, as he said, that he is a messenger whom they killed, and there is no problem; or he says he is a messenger whom we killed by crucifixion, and then he is cursed by the ruling of the law of Moses,”
 
-Because he's cursed, everyone on the wood, and the damned don't be a messenger?
+because everyone who is crucified on wood is cursed, and the cursed one cannot be a messenger.
 
-And the months they say he's someone who strove on God and they don't remember a way to kill him, and in any case Jesus is a messenger.
+“The better known view is that they say he was a person who blasphemed against the Lord, and they mention no manner of his killing. In any case, Christ is a messenger.”
 
-He said: &quot; Why do you say anything to a messenger? &quot;
+Zemand said: “Why do you say: in any case a messenger!?”
 
-I said: &quot; Because the divine punishment of you as usual occurred after his death indicates his message, every messenger you have killed in the wake of God's misdemeanour and what happened after him is a witness, who said it and predicted the destruction of the structure. &quot;
+I said: “Because the divine punishment that is usual for you came about after his death, which points to his message. For every messenger you killed, God made you taste those who inflicted on you the worst torment, and what happened after him is a witness. He himself, peace be upon him, said so and foretold the ruin of the Temple.”
 
-He said: &quot; Do not leave here a stone on an independent stone &quot; , the Romans burned the entire city and destroyed the entire structure &quot; .
+He said: “(Not one stone will be left here upon another that will not be thrown down). The Romans burned the whole city and demolished the Temple completely.”
 
-Isn't that a sign, Mr. Zimond, look at any messenger you're killing, what God does to you, and if you come back...
+Did this not happen, Mr. Zemand? Look at any messenger you kill, what God does to you. And if you return, We return…
 
-And if Christians were to ruin the structure by moving spiritual leadership and priesthood to them, they are.
+And if the Christians took the ruin of the Temple as proof that the spiritual leadership and the priesthood had passed to them, still they
 
-They said: &quot; It is important that there is no Jesus after Jesus Christ as no Moses, except when, because of this act, they try to kill Jesus, and these evil words about him, withdraw the privilege of Jews and the reason for the conversion of the message, withdraw the spiritual and religious leadership of you, but also not the Christian priests, as they claim, is null and contrary to the law of Moses, but also for the illiterates, and for the Muslims.
+spoke of something important: “There is no Christ after Christ! Just as there is no Moses after Moses! Except when the Comforter comes. Because of this deed, their attempt to kill Christ, and these evil sayings about him, the privilege was withdrawn from the Jews. It was the cause of the transfer of the message and of the withdrawal of spiritual and religious leadership from you. But it did not go to the Christian priesthood either, as they claim, for that is false and contrary to the law of Moses, but to the gentiles, as Mr. Zemand likes to say of the desert Arabs.”
 
 And I laughed.
 
-She said: &quot; What about its hardness &quot; .
+She said: “And what about his crucifixion?”
 
-I said: &quot; between the steel that is cursed in the Sharia of Musa and the expulsion from the mercy of God, the sharia that Jesus has not replaced, and the survival of steel, what do you choose &quot; ?
+I said: “Between crucifixion, which in the law of Moses is the curse and expulsion from the mercy of God, a law that Christ did not change, and being saved from crucifixion, which do you choose?”
 
-She laughed and said: &quot; God enforces his law in his messenger, expels his messenger from mercy, unacceptably curses our religion and no reason, and saves his messenger from the hatred of the people and their dignity is acceptable &quot; .
+She laughed and said: “That God should carry out His law on His messenger, expel His messenger from mercy and curse him is unacceptable to religion and to the mind. And that He should save His messenger from the hatred and unbelief of the people is acceptable.”
 
 I laughed.
 
-I told her: &quot; Tough answer &quot; .
+I said to her: “A difficult answer.”
 
-She said: &quot; But why don't we just tell him what happened to us &quot; .
+She said: “But why do we not say that he was crucified as a ransom for us?”
 
-Zemind laughed and said: &quot; You broke, Helen, because the Torah also opposes you and the mind, and even the positive laws, have you seen a murderer take his son to take away from him, or a robber's son take his father to Lisbon? &quot;
+Zemand laughed and said: “You are bankrupt, Helen, because the Torah opposes you too, and the mind too, and even man-made laws. Have you ever seen a murderer whose son is taken to be punished in his place, or a thief's son whose father is taken to be jailed?”
 
-We said earlier, the son doesn't carry his father's button.
+“We said earlier that the son does not bear the guilt of his father.”
 
-She said: &quot; The Shakah shall be the crown of God, shall not curse Jesus, shall not be expelled from his father &apos; s mercy and shall not prosper the earth, here I laughed and said: &quot; How many Jews have cursed and how many have been killed &quot; .
+She said, laughing: “Then God saved him from crucifixion, and Christ is not cursed, nor expelled from the mercy of his Father, nor is the land defiled.” Here I laughed and said: “How many prophets the Jews have cursed, and how many they have killed.”
 
-And I looked at Ximand Shakka, one smile.
+I looked at Zemand, laughing, and he answered with a smile.
 
-He said: &quot; God prefers us to his prophets &quot; .
+He said: “God prefers us to His prophets.”
 
-She laughed and laughed Helen.
+I laughed and Helen laughed.
 
-I said: &quot; This is what you claim because every prophet has broken or killed him is the argument of you that he has vowed upon you, angered or abhorred you &quot; .
+And I said: “This is what you claim, because with every prophet you opposed or killed, your argument was that he was hard on you, or angered you, or hated you.”
 
-Zemend laughed and said: &quot; Our people are his chosen people &quot; .
+Zemand laughed and said: “Are we not His chosen people?”
 
-I said: &quot; An Ezra &quot; .
+I said: “Ezra”
 
-He said: &quot; Yesterday you are his people who are so many Messengers and prophets to you, now you say even the messengers and the prophets have no place to love God for your people. Do I know why you are his people and why you are his loved ones? &quot;
+said yesterday: “You are His chosen people by the great number of messengers and prophets sent to you. Now you say that even the messengers and prophets have no place before God's love for your people. May I know why you are His people, and why you are His beloved?”
 
-Helen said: &quot; Permission from the first people in Brahim on your table? &quot;
+Helen said: “Then who are the nearest of people to Abraham at this table of yours?”
 
-Zemend laughed: &quot; We are all Jews, Christians and Muslims &quot; .
+Zemand laughed and said: “All of us, Jews, Christians and Muslims.”
 
-I said: &quot; This resembles King Constantine &apos; s choice of the divine nature of Christ, without the most controversial views &quot; .
+I said: “This is like King Constantine's choice of the divine nature of Christ, against most of the opinions, which were contrary to it.”
 
-This triad is also wrong, Mr. Zimond, to collect the discrepancies, either to tell me that you're following Ibrahim and the words of Ibrahim are clear and clear to his building, not to any category, or to follow what comes after the break-up of Solomon's kingdom?
+“This trinity is false too, Mr. Zemand; bringing contradictories together is false. Either you tell me that you follow Abraham, and the words of Abraham are clear and plain to his sons and not to one group rather than another, or that you follow what came after the breakup of Solomon's kingdom!?”
 
-I then said: &quot; It is politics, Mrs. Helen, and Mr. Zimund &apos; s words about the rule of the world, they cannot at present dispense with America and the Western Christians, and they cannot now rule the east from the Nile to the Farts, so that the Abrahim table, which collects the dispersion and casts the argument on the breach, is not another political means and the King of Shauluste and is not the King of His Majesty.
+Then I said: “It is politics, Mrs. Helen. [passage not translated] The nearest of people to Abraham are those who followed him: those who are on the path of Abraham, who do as Abraham did, who do not covet a passing kingship, for Abraham is not a king or the owner of a kingdom; whoever is near and beloved and a friend to his Lord, whoever is a nation by whom people are guided; they are not obstinate and they make no claims…”
 
-Do we review who follows Ibrahim?
+Shall we review who follows Abraham?
 
-The Christians are no doubt following Ibrahim, but only through the old era and without what they know, they worship the eye of what Ibrahim fought, abandoned and abandoned, worshipped by a cross, or an ancient East Methology found at the slaves of Baal and Aqtar, as Mr. Zibrand said: &quot; Azas and Uzbah &apos; s body, whose blood is not broken by the monks.
+The Christians, without doubt, do not follow Abraham. Indeed they know him only through the Old Testament, and but for it they would not have known him. They worship the very thing that Abraham fought, cast off and forsook. They worship an idol in the form of a cross, or an ancient Eastern mythology found among the worshippers of Baal and Ishtar, as Mr. Zemand said: Isis and Osiris, the one who died and rose from among the dead. They drink wine as his blood, and eat bread, or pork, as his body. Can Christianity then belong to Abraham the monotheist, who broke the idols, was exposed to the fire and forsook his father?
 
-How they worship Labrahim's son, do you think so, I don't think.
+“How, when they worship a son of Abraham? Do you believe that? I do not.”
 
-Then I looked at Mr. Zimund.
+Then I looked at Mr. Zemand.
 
-I say: &quot; Two Abrahams have two sons, Ismail and Isaac, if we exclude the third brother, as you say, from his balance, from Isaac Yakub, Assab and the building of Israel, and from Ismail Muhammad, both of whom have been invited by Ibrahim, to whom God responded, but the nation of Ismail is the largest, most commonly known as the King of Palestine, and after which he was murdered.
+And I said: “Abraham had two sons, Ishmael and Isaac, if we leave Esau, the third brother as he is mentioned among you, out of the comparison. From Isaac came Jacob, the Tribes and the children of Israel, and from Ishmael came Muhammad. For each of them there is a prayer of Abraham that God answered. But the nation of Ishmael is greater in number, wider in land and more widespread, while the nation of Jacob has depended on others for its existence: before Islam on Pharaoh, the Ptolemies, the Romans and the Persians. They had no kingship in history except for forty years in one opinion, or seventy years in another, more or less. After Islam they lived under the protection of the Muslims, then under the protection of Britain, and now under the protection of America. [passage not translated]”
 
-He said yes, this is his faith, and I will not break it, and no matter how different we will rule the world and value the Kingdom of God: &quot; Here &quot; , I laughed.
+*[Passage not translated; it appears in the Arabic text.]*
 
-And I said, "Yes, you shall rule and control, never oppose you, nor disagree with you, I wish all Jews in your honesty, Mr. Zimund, you are truly an honest person...
+Helen looked at me and said: “Where do you get all this knowledge of texts and of reason?”
 
-But this is a final warning that your kingdom will be this time not the destruction of the structure, or your displacement, and your tyranny, no, it will be the end of the planet, the end of the human being, and the day after which the religion will be taken, there will be a real abysss, Mr. Zimond.
+Zemand laughed and said: “All of it is from his doctoral thesis, which he has not yet defended.”
 
-She looked at Helen and said: &quot; Where do you have all this volume of transport and mind &quot; .
+I looked at him in surprise, asking myself: he knows a great deal about me, as he said, “but to this degree?”
 
-Zemend laughed and said: &quot; All of his message in the doctorate he has not yet discussed &quot; .
+Then Zemand said: “You know, Hen, Mr. Madkour's doctoral thesis is on the role of the mind in the heavenly religions.”
 
-I looked at him wondering between me and myself, he knows a lot about me, as he said: &quot; But this way?
+She gave me a look of admiration.
 
-Hen then said: &quot; You know that Mr. Mudakor &apos; s doctoral message on the role of the mind in celestial religions is &quot; .
+She said: “You have researched a great deal, Mr. Madkour.”
 
-She looked at me admirably.
+I smiled and said: “Loving research is different from research. The work of the mind is for me a pleasure beyond all pleasures. And if you were not wonderful people, who accept the one who is different and the one who disagrees with you, and enrich the discussion, I would have brought nothing out of the quiver of the mind.”
 
-She said: &quot; I have looked too much, Mr. Madakor &quot; .
+Zemand said: “And if you were not a cultured, well-read man who speaks so much with the mind, the heart and love, along with your breadth of knowledge, I would not still be here.”
 
-I smiled and said: &quot; The love of research other than research, and the work of mind for me is the joy of later pleasure, and if you are wonderful people who accept the different and dissenting of you and enrich the debate, nothing has come out of the mindset. &quot;
+He laughed and I laughed.
 
-Zimund said: &quot; For the first time, you are a well-informed human being who speaks so much with mind, heart and love with your science capacity that I haven't been there yet &quot; .
+Helen said: “Yes, yes, I was surprised at how many hours Mr. Zemand spent with you yesterday, and today too; it is past three o'clock.”
 
-I laughed and laughed.
+Zemand looked at his watch and got up with a start: “I have an important appointment.”
 
-Helen said: &quot; Yes, yes, I was surprised for the hours Mr. Zimond spent with you yesterday and even today at three o'clock &quot; .
+And he said: “Ahmed, take your ease. We may meet again, but it is not a promise. My answer about the business is with Frederick; he will tell you of it.” Helen got up with Mr. Zemand and was gone for some time.
 
-Zimund looked at his watch, and I've had a big date.
+I was thinking about how the man had been so truthful with me, and about his bravado, which had reached the point of defiance, as if he were saying to me: I speak, and you will do nothing…
 
-Ahmed said: &quot; Take your comfort we may meet again, but it is not a promise, pink on the pessimism with Frederick, who will inform you, Helen, together with Mr. Zemind, has missed some time. &quot;
+Yes, Mr. Zemand, we do nothing. Indeed we have become stiff-necked like you. We do not hear, and if we hear we do not understand, and if we understand we say: we hear and we disobey. We follow you into a lizard's hole. We dream of the kingdom of the Lord like you, and we worship the world and look for no place but it. We forgot God and so He forgot us. Since the first king in the first century of the Hijra we have been dreaming of another king, a king after a king!?
 
-I'm thinking about how the man is so honest with me, and his flavor, which is so challenging, is like he's telling me that you're not gonna do anything...
+Where is the Islam of Muhammad, of Abraham, of Abu Bakr, of Omar, of Ali? This is the truth that you did not hear from me, Mr. Zemand, and it is, regrettably, the truth. [passage not translated] We pant after a kingdom of the Lord on your path… It was a divine forty on earth, and after that a biting kingship and a kingdom. There is no power and no strength except in God.
 
-Yes, Mr. Zimund, we do nothing, we are as hard as you do, we do not hear, and if we hear unbelievable, and our minds say our hearing and disobedience, a fog we enter and dream about the kingdom of God as you are, we worship the world and nowhere else we look for, we have forgotten God, since the first glimmer of the first century, and we dream of another king, king and king!
+Helen came back and sat down, drawing a breath and saying: “I do not want to get up. I want to bring out all my questions and doubts freely now. I was feeling some shyness in Mr. Zemand's presence. I have a question, Mr. Ahmed: do you see Christianity as nearer to you, or Judaism…?”
 
-Where is Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty Almighty, the fact that you have not heard from me, Mr. Zimund, you have been able to do us with what you did in following Jesus.
+I said: “Is nearness to me or distance the problem? Madam, my measure is nearness to God and distance from Him; that is what matters most. And regrettably I say that we are all far from God. The whole world is far from God. All humanity is far from its humanity and from the truth of its existence, but they are God's creation, and they continue to differ. As for me personally, with my compassion for you, I find Christianity close to my heart, in its morals and its loftiness, as the Lord Christ, peace be upon him, said, called for and did, and as he lived and counseled. The teachings of the Lord Christ take the heart so that it clings to the spirit, and make it angelic, without sin, despite his saying: let whoever among you is without sin cast a stone at her. For he knows that man is the child of sin. But he called for tolerance and forgiveness, for answering a bad deed with a good one, and for not exalting oneself by the text, nor even by one's nearness to God. The haughtiness of the Jews over the common people brought them to speak as Mr. Zemand spoke: their law, their blood and His holy people. The essence of his call, peace be upon him, was the essence of the call of all the messengers: that we are departing, so let us leave a beautiful trace and prepare to meet God. His whole call was: flee from false reality, from changing, fleeting dreams and lying kingship, to the kingdom of God. We are free, so let us not cling to what perishes or worship matter; and we are servants of God, all of us from Adam, servants of God. Let there be none among us who worships gold and silver and takes palaces and gardens as an eternal kingdom for himself. The call of Christ was to those Jews who had distorted the law of Moses. It came to correct their evasion of the text and their devouring of the world through religion in the name of the Law. He used to address them as hypocrites and workers of iniquity. Indeed he accepted non-Jews into his call, just as some of his disciples were not Jews. He came to magnify God and His limits, and to magnify man, pardon and forgiveness. This is the call of Christ, as it is the call of his brother Moses and his father Abraham: a call for you to be a free, reasoning human being with a choice, who affirms the oneness of God, learns good morals and practices them for a good end. This is the summary of Christ and true Christianity, from my heart. So who will buy in order to work, and who will follow the example and act? And whoever opposes God and His messenger, it is the party of God who are the victors.”
 
-Helen's back, and I'm not trying to get all my questions out, and now I'm finding some salutation in Mr. Zimond's presence.
+Mrs. Helen gave a great sigh.
 
-I said, &quot; Does the nearest thing to me or to the demise, is that my measure is near and far from God, and unfortunately, we are all away from God, the whole world is free from humanity and from the fact that it is, but it is the creation of God, and it is still the great prayers of Christ that I am so close to my heart, and that it is true to God.
+She said: “When I hear you I love Christ more, and I am more attached to him.”
 
-Mrs. Helen sighed great.
+I said: “This is the call of all the prophets. Christ was a special case in a special time, for a stiff-necked people who always said to their prophets: we hear and we disobey. The whole of Christ was a miracle, from his birth without a father to the rest of his miracles, addressing the spirit cast out by the Jews on the plea that they were the people of the Law.”
 
-She said: &quot; When I hear you I love Jesus more, I attach it more &quot; .
+He said to them: “The Law is not rigid, and a legal ruling without spirit is a lie. They used to rush to apply the punishments, and he wanted them to apply them to themselves and not to play god over others. He wanted them to be humble through the text, not proud through the Law. He wanted for them mercy and entry into the kingdom, and they wanted for him a dwelling in hell or a descent into the Abyss. He wanted to give them the spirit and establish it among them after they had neglected and abandoned it and made this world everything and what is after it nothing. He wanted to make them understand that the worldly kingdom they were striving for is a lying, illusory kingdom and not a truth. So they ignored him, and would that they had left him alone; rather they wanted to kill him. And in their playing with the text and their evasion of the Law and of God, they also wanted to crucify him, so that it would not be said that he was a prophet or a messenger, but one cursed and expelled from mercy. So he cursed them, as David had cursed them before, and God saved him from their hands. [passage not translated]”
 
-I said: &quot; This invitation to all prophets and Jesus was a special case in a special time for a hard-headed people, who have always said to their prophets that we have heard and disobeyed. All of Christ has been a miracle of birth without father, to all of his miracles, talking to the Jewish spirit, arguing that they are shariars. &quot;
+They were waiting for the prophet-king and not this meek, peaceable, loving, giving man. When he had emptied his quiver of all he had to call them with, and after they had laid their plot to drive him to crucifixion, and he had no means left, he sat weeping and praying and saying: my soul is sorrowful unto death. Sorrowful for the rejection he had met and for the killing they were plotting against him, not sorrowful for himself. The sincere and truthful one does not grieve for himself, but grieves for the obstinate opponents who pant after their false kingdom.
 
-He told them: &quot; Shariah is not immortal, and legitimate judgment without a spirit of lies, they were persecuting the border, so they wanted to apply it to themselves, not to be so humble, they wanted to destroy it.
+“Christ asked his Lord to take this cup from him, but he was content with all that God brings. The truthful one does not fear death. God saved him from crucifixion, so that it would not be said that he was a false prophet who was crucified, cursed and expelled from the mercy of God, as the Torah says. That was an honor for the standing of the Lord Christ and a punishment for those who claimed to be the heirs of the prophets: He withdrew the message from them, this privilege by which they held themselves above mankind and distinguished themselves as the people of the Law and the prophets, and He placed it among the desert Arabs. And above that came the knowledge of heaven, in verses that will not be distorted or altered, which God promised to preserve, so that His last and truthful word might be upon the earth, and the prayer of Abraham for Ishmael be fulfilled. [passage not translated]”
 
-He said: &quot; Other than that, they were waiting for the Prophet King, not this peaceful, loving depositary, and when he unleashed his &quot; call upon them, and after they cried him to hard, lost his tricks, cried and prayed, and said myself sad to death, sad to his reciprocity, and what they asserted to kill, not sad, but to their own sadness.
+And he said: “Ibn Saba said: I wonder at one who says that Jesus will return and Muhammad will not return.”
 
-I ask: &quot; Jesus Christ may defuse this trophy, but he is satisfied with all that God has come to him, so the Jews are not afraid to die, but the thought of the Jews is greater than the murders, they know after all the prophets are killed, and they are driven by the wickedness of the gods, so the Jews don't say he's a savvy of God, and those who worshipped.
+As Saul said before of Christ that he is the Son of God, he wanted to foster sedition and create a problem, but innate nature confronted him and stood before him. God preserves His religion even if its followers do not preserve it. God promised to preserve the religion of Abraham and his creed with Muhammad, so that what happened before would not happen again; He promised to preserve it because there will be no other messenger. [passage not translated]
 
-He said: &quot; Ben Saba liked who says Isa returns and Muhammad will not return &quot; .
+*[Passage not translated; it appears in the Arabic text.]*
 
-As Shaul said earlier that, by God, he wanted to look after his sorrows and make shapes, but the mushrooms fought him and stood before him.
+Helen laughed and said: “It is better that Mr. Zemand has gone.”
 
-They are a truce and the aid of the throne that Jesus will fight for more than a thousand years, from one civilization to another, and then they move to another, to this time and to view many of it.
+I said: “He knows that; indeed he said it himself, but you did not notice. But the fault is in us and in humanity.”
 
-Helen laughed and said: &quot; I'd rather Mr. Zemend walked &quot; .
+“Also, Mr. Zemand does not concern me. If you want my opinion on a subject that you opened, then this is my opinion. And if you want me to flatter for the sake of work or an interest, you will not find me doing it. I will say what Christ said: you will look for me and you will not find me. He wanted to know from me and about me what the Arab Muslim mind has arrived at, but he was shocked, and did not imagine that they still have much to do; though in truth it is not so very much. We are turning into consumer states, and the mind among us is being lost through the model of education we follow. So too is religion, which supports this world and neglects the hereafter. Indeed our preachers are more like the rabbis of the Jews, using religion to serve their kings and to serve their own interests. [passage not translated]”
 
-I said: &quot; He knows that, but he said that, but you didn't pay attention but the shame in us and humanity? &quot;
+Here she looked at me. Helen
 
-And I don't care, Mr. Zimond, if you want my opinion on the subject that you opened, that's my opinion, and if you want me to perform for a job or an interest that you won't find me, sir, I'll say what Jesus said, you'll look for me and you won't find me, and he wanted me to know what the Arab-Muslim mind had, but he was shocked and yet to imagine that they had much to do.
+said: “You are truly honest with yourself before you are honest with people. I have seen many who fawn on Mr. Zemand, and I am afraid to tell you that among them are many Arabs, indeed very rich emirs and sheikhs. I do not know the reason for their fawning on him, for they need nothing from him. Rather they come to Florida with millions of dollars, drinking, gambling, playing and committing every grave sin. Among them is a Saudi prince whom I still remember well. One day we went to Miami, and he lost more than twenty million dollars in a single night, and got up staggering and laughing, until Mr. Zemand said: “If you want to know the Arabs, this is a sample of them, and judge the rest by it.””
 
-Here I looked at Helen.
+I said, with pain wringing the whole of me: “It does not surprise me, madam. And speaking of Florida, Mr. Frederick showed me the palace of one of the princes, where he used to work. He said that the prince comes only a week or two in the year, and may not come at all, and yet more than two hundred thousand dollars a month is spent on it. And so we see them everywhere.”
 
-She said, &quot; You are truly honest with yourself before you believe in people, I have seen so many skunks of Mr. Zimund and I fear to tell you so many Arabs, but very rich princes and elders. I don't know why they're sliding.
+That is the kingdom of the Lord among the oil states!?
 
-I said: &quot; I have all the pain that my lady is not surprised to me, and on the occasion of Florida, Mr. Frederick saw me as a palace for one of the princes he was working on earlier, saying that he only comes a week or two a year, and he may not yet come and spend more than $200,000 a month, so we see them everywhere &quot; .
+[passage not translated] But, Mrs. Helen, neither these people nor even I represent Islam. Islam is greater than to be represented by an individual, a group or a sect, just as Mr. Zemand does not represent true Judaism, and just as you do not represent Christ. We are only examples of people striving to be a Muslim, a Jew or a Christian. Allow me to tell you that when I speak of the identity and essence of the religions, it does not mean at all that we are the essences of religion. We are only accidents, madam; we alter and change, we are right and we are wrong, and we hope for forgiveness. [passage not translated] There is no problem with one who has a belief, even a false one, and strives to realize it. The problem is with one who has a true belief and has moved away from it or abandoned it, and has followed the false belief that this world is a dwelling to settle in and not a dwelling to pass through. The problem is us and not them.
 
-That's the kingdom of God in the oil States!
+She said: “And what are the rulers of the Arabs afraid of?”
 
-It is another way and another game that Jews do to get people out of reason and not to say religion, but his master Helens and I do not see Islam as greater than an individual, group or community.
+I said: “Of the spreading of their debauchery and their scandals. [passage not translated] There are sincere, righteous Jews. [passage not translated]”
 
-She said: &quot; and fear of what &quot; .
+She said: “Yes, and I live it in every election cycle. The candidates come here and take money.”
 
-I said: &quot; From spreading their pity and scandals, their money and their throne are in the hands of the Jews, then the sources of sorrow and the world &apos; s vices are in the hands of the Jews, who seek to clean, drink and gamble and take their lust from women, minors and even men through them. This does not mean launching or college, there are loyal Jews, but the rule of the rule of the people of the world and of the Holy Fathers of the Holy Fathers of the Holy Fathers of the East.
+I said: “America is striving to rule the world alone, and that is what is happening now. The collapse of the Soviet Union, Romania and Yugoslavia was all for the sake of America's sole rule of the world. [passage not translated]” Helen shook her head, and signs of dejection were drawn on her face.
 
-She said: &quot; Yes and live in every election cycle, candidates come here, take money &quot; .
+She said: “Why all this?”
 
-I said: &quot; America seeks the rule of the world alone, which is what happens now. The collapse of the Soviet Union, Romania and Yugoslavia, all of which was unique to the rule of the world of America, which necessarily alone Israel, has shaken its head and its face has been marked by frustration &quot; .
+I said: “[passage not translated] And regrettably we help, even with religion. Do you know that those who fought the Russians in Afghanistan were strict, rigid Muslims who were driven like cattle to jihad, as they claimed, against the atheist Russians?”
 
-She said: &quot; All this &quot; .
+The Orthodox Christianity of the Russians is greater and nearer than the Christianity of the Americans and the West. And yet our sheikhs passed fatwas to these insignificant, ignorant men, and they fought against the Russians, a war of jihad for the benefit of the CIA. The religion that God sent down,
 
-I said: &quot; For what we said so much this morning, the creation of the Kingdom of God, Jews put their hands in the hands of the devil to get it, and then demons make fun of them, demons from the weakest of the souls and lusts to do so. Unfortunately, we help them even with religion, do you know that those who fought the Russians in Afghanistan were stunted Muslims?
+“and with which He sent the messengers, does not do that. God is innocent of all of it. Corruption in the world has reached its limit.”
 
-The Christianity of the Orthodox Russians is greater and closer to the Christianity of the Americans and the West, yet our elders have passed an advisory opinion to these ignoring Ruipules and fought against the Russians, a jihad war for the CIA, the religion that God has claimed.
+Helen sighed and said: “Mr. Ahmed, I do not know, I do not know anything. There is a kind of interference in my head. My mind has come apart and my heart is tired. This conversation and the one before it, for all the beauty in them, have scattered my mind, and I cannot gather the pieces. I am an old woman. I want nothing from this world except a sign that God loves me, that He is pleased with me, that I am a believer and truthful with myself. I need rest.”
 
-He said: &quot; The messenger does not make it, God is innocent of all, that corruption in the world has reached an amount &quot; .
+I said: “You are looking for a beautiful peace of mind. I will tell you of it. Open the Gospel and look for the night of Christ's arrest, the night Christ prayed to his Lord. Read it as if you were he, with all the sorrow, weariness and pain in it. Pray as he did and sleep. I promise you, firmly and with certainty, that rest will come to you. There is no request made of God that carries supplication, in a state of pain, sorrow, doubt and exhaustion of the mind, but God has given the one who asks signs that calm his fear, still his heart and gather up the scattered pieces of his soul. Do you know that Abraham, when his pondering and reflection reached a dead end,”
 
-Helen sighed and said, "I don't know, I don't know, Rusty, I'm confused, I'm tired of heartbreaking, this conversation that he accepted, and with its beauty, but with a mental stalemate, I can't tell that an old lady, I want nothing but a sign that God loves me, that he is satisfied with me, that I believe and befriend myself, that I need rest."
+said: “If my Lord does not guide me, I shall surely be among the people who go astray. And Joseph, when he found that he could not resist Zuleikha,”
 
-I said, &quot; Looking for a nice reassurance to tell you, open the Bible and look for the night Jesus was arrested, the night of praying to Jesus Christ, read it like you are, with all the grief, pain and pain, pray like him and grow your promise.
+said: “If You do not turn their scheming away from me, I shall incline toward them and be among the ignorant. And Jonah, when the whale swallowed him,”
 
-He said: &quot; While my Lord has not given me to be a stray people, Wessef has found that he cannot resist a slide &quot; .
+said: “There is no god but You, glory be to You; I was among the wrongdoers. These are the prayers of messengers close to God, and we are more in need of their prayers. Pray as Christ prayed, call with his prayer, and God will open for you a light in your heart.”
 
-He said: &quot; I don't have to act so hard and be out of nowhere, and, when the whale swallowed it &quot; .
+Helen sighed and said: “Thank you, Ahmed. Your words make me feel at peace. I will do that.”
 
-He said, "No, God, you only forgive you that I was an oppressor, these are prayers sent close to God, we need their prayers as praying to Jesus and praying that God will open you up in your heart.”
+“But I have a question. You say: do what Christ did, pray like him and call with his prayer. You did not say to me: Islam says and Muhammad says.”
 
-Helen sighed and said, &quot; Thank you, thank you, feel me safe, I will do so &quot; .
+I said: “Mrs. Helen, there is no difference between the prayer of Christ and the prayer of Muhammad, and no difference at all between the Gospel of Christ, by which I mean the words of Christ in the Gospel, not the history, not the description and not the story, only his own words. You will find no difference between what God said to Muhammad, or what Muhammad said; both are from one spring, the word of God.”
 
-But I have a question you're saying do what Jesus did and pray like him and never tell me Islam says and Muhammad says &quot; .
+An example of that is the prayer of Jesus in the text of this scene from Luke 22, verse 40: “When he came to the place, he said to them: Pray that you may not enter into temptation.”
 
-I said: &quot; Mrs. Helen makes no difference between the prayer of Jesus and the prayer of Muhammad, and there is no difference between the gosspel of Jesus, which means the words of Jesus in the Bible are not history, not description, not tale, only his words, find no difference between what God said to Muhammad or Muhammad, both from one spring of the words of God. &quot;
+“And he withdrew from them about a stone's throw, and knelt down and prayed,”
 
-For example, the claim of Issa in this text of the stand with Jesus of Luke M40: &quot; Why would they have said: pray to you not to let them in?
+“saying: Father, if You are willing, remove this cup from me. Yet not my will, but Yours, be done.”
 
-&quot; And they've lost their sense of humor and found their knees arrived &quot; .
+“And there appeared to him an angel from heaven, strengthening him.”
 
-Dad, it's something you can't find out.
+“And being in agony he prayed more earnestly, and his sweat became like drops of blood falling down upon the ground.”
 
-&quot; Shows his angels of water they power &quot; .
+“Then he rose from prayer and came to his disciples, and found them sleeping for sorrow.”
 
-&quot; If he was in an effort he was praying to find a face-to-face struggle &quot; .
+“And he said to them: Why do you sleep? Rise and pray, lest you enter into temptation.” And this happened with Muhammad at Taif. The text of his prayer, the prayer of the Prophet ﷺ when he left Taif after its people had harmed him, is in full: “O God, to You I complain of the weakness of my strength, the scarcity of my means and my lowliness before people. O Most Merciful of the merciful, You are the Lord of the oppressed and You are my Lord. To whom do You leave me? To a distant one who receives me with a frown, or to an enemy to whom You have given power over me? If You are not angry with me, I do not care, but Your protection is wider for me. I seek refuge in the light of Your face, by which the darknesses are lit and the affairs of this world and the next are set right, from Your anger descending on me or Your displeasure befalling me. Yours is the right to reproach until You are pleased, and there is no power and no strength except in You.”
 
-&quot; Then he came from prayer and came to blame him for finding them days of sorrow &quot; .
+It is the very same meaning: a state of distress, sorrow and lowliness that Christ felt from his people is the very thing Muhammad met at Taif, when the people turned him away, struck him and insulted him until his face and his foot bled, and the angel of the Lord came down to him too…
 
-Why do you sleep?
+“Pray, Helen; this is the prayer of those people.”
 
-It's the same meaning, a state of distress, grief and humility that Jesus has felt from his people is what Muhammad met in the cult, people clashed about him, beat him, poured his face and feet, and the angel of God came down on him...
+She smiled and her face lit up.
 
-Call, Helen. That's the people's prayer.
+She said: “Thank you once again, with a promise from me to you that I will do what”
 
-She smiled and fainted.
+“you told me to.”
 
-He said: &quot; Thank you again with my promise to do what &quot; .
+I said: “It is better that your promise be to yourself, not to Ahmed or to anyone else. God sees you and hears you and knows your need, and there is no intermediary between us and Him. But I ask you to pray for my guidance.”
 
-You told me: &quot; Ali &quot; .
+She gave me a quiet smile.
 
-I said: &quot; It better be your promise not to be thankful or to anyone else. God sees you, hears you and knows your needs, and there is no way between us, but I ask you to call me a gift. &quot;
+And she said: “I will…”
 
-I got a quiet smile.
+We got up from Zemand's favorite place and walked together without speaking. I lit the cigar again. The sun was about to set and the sky was taking shape with clouds of different kinds.
 
-She said: &quot; Do...
+She said: “I cannot walk. With your leave, I will take a cart home.” She headed for the parking area of the electric carts, got in and said: “Are you coming?”
 
-We walked out of Zimund's favorite place, not talking, lit the cigar again, the sun is about to fall apart and the sky is shaped by a different withdrawal.
+I said: “No, I will stroll to my place.” She said goodbye to me and left.
 
-She said: &quot; I can't walk. Excuse me. I'll take a bus home, headed towards Parking for the electric carpentry, and said: &quot; Come &quot; .
+I walked to the villa. The weather really was beautiful, but I wanted to pray, to pray for myself and for her, and to relax… I reached the villa, went in, changed my clothes, prayed and sat on the balcony thinking about what had been said at this meeting, and about this strange man in his nineties, and a truth no one dares to say that he says at the top of his voice and with full belief. The phone rang; it was Helen: “Mr. Ahmed, what would you like to eat?”
 
-I said: &quot; I don't walk into my place, and she invited me and went &quot; .
+I said: “Tell Chef Khaled to make me any Arab food.”
 
-I've already walked to the villa, it's beautiful, but I want to pray and pray for her and relax... and I got to the villa... and I've changed my clothes, prayed and sat in the balcony, thinking about what was said at this meeting, and this fabulous 90in fact that no one dares to say is full of it and thinking, the phone rang was Helen Sid Ahmed.
+She laughed and said: “Wait, I will put you through to him.”
 
-I said: &quot; Go to the Shef Khalid makes me any Arab food &quot; .
+Khaled answered: “Hello, Mr. Ahmed.” “Hello, Khaled.”
 
-She laughed and said: &quot; Wait for your ride &quot; .
+He said: “What shall I make for you?”
 
-- Khaled Bald. - Hello, Mr. Ahmed.
+I said to him: “Mandi. And if time is short, anything you make will be good.”
 
-He said, "What do I do for you?"
+He said: “Time is no matter; we have the means to make anything.”
 
-I told him: &quot; Mindy, if time is tight, something you make is good &quot; .
+I said: “Lovely. Then mandi or a tagine.”
 
-He said: &quot; It's okay with time. We have possibilities to do anything. &quot;
+Khaled laughed and said: “In less than an hour it will be with you.” I thanked him, and he left the line.
 
-I said: &quot; Beauty, then Mandy or Tajin &quot; .
+Helen took the line and said: “Then let us have dinner together. I want to eat what you ordered.”
 
-Khalid laughed and said: &quot; Less than an hour and you have, thank him, hang up &quot; .
+I laughed and said: “I would be happy.” Helen hung up.
 
-I took the line and Helen said, "We're refreshing together, so I want to eat what I asked."
+I went back again to the conversations I had spent these two days in, but a loud knocking at the door disturbed me. I got up to open it and found Frederick, laughing, joyful and dancing, saying to me: “Come to me, I want a hug.” I hugged Frederick, and the reason for his joy did not occur to me at all. We went out to the balcony.
 
-I laughed and said: &quot; Be happy, Helen closed the line &quot; .
+He said: “Congratulations! Mr. Zemand has made his offer for the deal: twenty million dollars.”
 
-I went back to the dialogue I had on these two days, but the doorways bothered me. Open up. Frederick found a dancer who told me to give me a hug. Frederick hugged me. He never came in Bali.
+I said: “For me?” and I laughed.
 
-He said: &quot; Congratulations, Mr. Zemind presented his offer to work at $20 million &quot; .
+I said: “And you?”
 
-You told me and you laughed.
+He said: “My share will be two million. I am the happiest man on earth.”
 
-I said: &quot; Ont &quot; .
+I said: “Yes, I will call and inform them, for I am merely an intermediary.” And the truth is that I was no longer interested after these discussions.
 
-He said: &quot; My share will be two million, I am the most joyful person on Earth &quot; .
+I made an international call and informed them of Mr. Zemand's offer.
 
-I said: &quot; Yes, call them in. I'm just an intermediary, and the fact that I haven't been interested after these discussions &quot; .
+And I said to him: “The man is thinking it over; he will answer in less than 48 hours.”
 
-I made an international call informing them of Mr. Zimund's offer.
+He said: “And does he need to think, Mr. Ahmed?”
 
-I said: &quot; The man thinks he will reply less than 48 hours later &quot; .
+I said: “Like you, I am merely an intermediary. I own nothing and have no decision.”
 
-He said: &quot; Does he need to think, Mr. Ahmad &quot; .
+He said: “Why do I not see you happy? This is a deal that happens only once in a whole lifetime. For you it may be more than once, for the man has taken to you.”
 
-I said: &quot; I'm just like you a mediator, I have nothing, and I don't decide. &quot;
+I said: “Mr. Fred, I truly do not care. I have done my work and you have done your work, and we have fallen short in nothing. If Mr. Zemand had refused, would you have expected me to blame you?”
 
-He said: &quot; Why don't I see you happy, this is an agreement that happens at all times and you may have more than once, the man loves you &quot; .
+He said: “No, for I have no say in the matter.”
 
-I said: &quot; Mr. Fred, I don't really care, I did my job, you did your job, and what our palace is, if Mr. Zimund refuses, are you waiting for me to blame you &quot; .
+I said: “I am the same. Whether the owner agrees or refuses, I too have no say in the matter.”
 
-He said, "No, I have nothing to do with it."
+He said: “You must have a word in it.”
 
-I said: &quot; I am if the owner agrees or refuses, too. I have nothing to do with it. &quot;
+I said: “There is no word to say in what I do not own.”
 
-He said: &quot; You must have a word &quot; .
+I smiled and said to him: “Mr. Fred, God has given us striving and the taking up of means, and I am completely content with myself. I have accomplished my task, and the rest is in their hands as God has decreed. But look, I have not even thought about what will come to me, whether it is ten percent, less or more. I truly do not care. I have thrown the burden of the trust off my shoulders and sent it to its owner; let him do as he wishes.”
 
-I said: &quot; No talking about what I don't have &quot; .
+He said: “From your point of view, will he agree?”
 
-I smiled and told him, Mr. Fred: &quot; God has made us seek and take reason and I am perfectly satisfied with myself. I have accomplished my interest, and the rest is in their hands as God, but look, I haven't even thought about what would come back to me, if 10% or more are actually less, I don't care.
+I said, from the point of view of how I manage work: “If I were in his place I would never hesitate, and not only because of the price offered. The relationship is greater than the price and than the first piece of work, and when it is built on truthfulness and contentment, not hesitation and greed, the matter deserves no second thought…”
 
-He said: &quot; From your point of view, will he agree &quot; .
+And I know well the situation of the owner; I know his means, and that he has more to think about in what is coming and not in what is under his feet. I smiled.
 
-I said, from the point of view of my antology, &quot; if I'm his place, never hesitated, not just for the price offered, the relationship is bigger than the price and the first job, and when he's based on honesty and satisfaction, not the frequency and greed he deserves, he doesn't think...
+And I said: “In any case, I am very much at ease, praise be to God, and content with all that God sends my way, completely content, for it is in my hand and not in my heart.”
 
-And I know very well about the employer, and I know his potential, and he has more to think about what's coming and not under his foot.
+He said: “You are strange, Ahmed. Every person here says that you are special, from the cleaner to Mr. Zemand.”
 
-I said: &quot; In any case, I am very relieved, thank God, and satisfied with all God offers to me, she is in my hands and not in my heart &quot; .
+I said: “I hope to live up to everyone's good opinion, and to be as they claim.”
 
-He said: &quot; You're weird, Ahmed. Everyone here says you're special, from the cleaner to Mr. Zimund. &quot;
+He laughed and said: “What have you done to the man? He has now taken his plane and is heading for Spain.”
 
-I said: &quot; I hope I'm at the best of everyone's thought, and if I'm what they call &quot; .
+And he said to me, word for word: “No one is to anger Mr. Ahmed, and everything he asks for is granted.”
 
-He said, "What you did to the man is now taking his plane and heading for Spain."
+“And he left you a gift. He was hoping to sit with you longer, and he did ask to postpone the Spain appointment, but there were businessmen from Switzerland and Italy who had already set out for there.”
 
-He told me: &quot; No one angry Mr. Ahmad, and all he asks is a response &quot; .
+I said: “May God help him.”
 
-He left you a present, and he hoped to sit more with you, and indeed asked for the postponement of Spain &apos; s appointment, but there were already businessmen from Switzerland and Italy who went there.
+He said: “Ahmed, I only want to know, in order to learn, how you put the matter to Mr. Zemand, so that I may gain experience from you.”
 
-I said: &quot; God help him &quot; .
+I laughed and said: “I did not speak with him about the business at all, nor did I say a single word about it.”
 
-Ahmad said: &quot; I just want to know how to offer it to Mr. Zimond, so I can gain experience from you &quot; .
+Fred looked at me in astonishment.
 
-I laughed and said: &quot; I never talked to him at work, nor did I speak one word about him &quot; .
+He said: “Are you serious?” I swore that I was serious, and that the subject of the business had not come up until less than two hours before.
 
-Fred looked strange.
+He said to me: “Frederick will put to you what I have offered, and what you came for. I did not venture a question; indeed I did not care, and neither approval nor refusal crossed my mind.”
 
-He said: &quot; Are you serious, I swore I was serious and the business process only came in less than two hours &quot; .
+Fred looked at me in astonishment.
 
-He told me: &quot; Frederick will offer you what I did, and what I came for, I didn't ask, but I didn't care, and there's no way in my mind.
+He said: “I am all curiosity now. Many hours yesterday in the office and at Ezra's, and this morning, a whole day by the number of its hours. What were you talking about?”
 
-He looked at Fred with surprise.
+I laughed and said: “About many things, and business was not among them.”
 
-He said: &quot; I am now intruding for many hours yesterday in the office, at Ezra and in the morning of a whole day of hours what you were talking &quot; .
+Fred laughed and said: “You truly are a wonder, as everyone says.”
 
-I laughed and said: &quot; In many things not including work &quot; .
-
-Fred laughter said: &quot; You are as adorable as everyone says &quot; .
-
-You came here for the deal and left your job and left, and you didn't talk about what you came for.
+“You came here for the sake of the deal, left your work and traveled, and did not talk about what you came for.”
 
 I laughed.
 
-I said: &quot; Yes, there was more important than work &quot; .
+And I said: “Yes, there was something more important than business.”
 
-He said: &quot; We booked you a private plane to New York and your plane to your destination. &quot;
+He said: “We have booked you a private plane to New York, and from there your flight to your destination.”
 
-I said: &quot; Thank you very much &quot; .
+I said: “Thank you very much.”
 
-But a private plane?
+“But a private plane!?”
 
-He said it was Mr. Zimund's orders, and then he said, "Your second plane came back at noon, Samar on you for your company."
+He said that these were Mr. Zemand's orders, then he said: “Your second flight is at noon. I will come by to accompany you.”
 
-I said: &quot; Thank you &quot; .
+I said: “Thank you.”
 
-He said: &quot; Before I walk, I almost forgot, Mr. Zimund's gift put his hand in his trunk and took me out a green box, learned from the box, put it in front of me &quot; .
+He said: “Before I go, I almost forgot: Mr. Zemand's gift.” He put his hand in his bag and took out a green box for me. I knew from the box what was in it. He placed it in front of me,
 
-He said: &quot; Do not open it &quot; .
+saying: “Will you not open it?”
 
-I said: &quot; I know what is &quot; .
+I said: “I know what it is.”
 
-He said: &quot; Did he talk to you about it &quot;
+He said: “Did he tell you about it?”
 
-I said: &quot; No, you haven't talked to me, but I have a similarity to her, and I've been given my wrist for the hour that one of the pros of the kingdom gave me. &quot;
+I said: “No, he did not tell me, but I have one like it with me.” And I waved my wrist to show my watch, which one of the preachers of the Kingdom had given me.
 
-He said: &quot; Vaka may be different &quot; .
+He said, laughing: “It may be different.”
 
-I said: &quot;olo: I know time only the value of time above its value &quot; . And I laughed.
+I said: “Even so, I only tell the time. The value of time is higher than its value.” And I laughed.
 
-He said: &quot; I'm eager to see it &quot; .
+He said: “I am eager to see it.”
 
-I said: &quot; I let you open it. It was Rolix Detona, the year model, between me and myself, whispering that I gave it to Fred, but the doorways made me unconscious, but God's wisdom &quot; .
+I said: “You have my leave to open it.” He opened it: it was a Rolex Daytona, that year's model. Between me and myself, I was about to give it to Fred, but a knock at the door distracted me. It was God's wisdom.
 
-Fred opened up the Shef Khalid and some of his employees with the food.
+Fred got up and opened the door. It was Chef Khaled, and some of the workers with him, with the food.
 
-He said: &quot; Where do you like to sit &quot; .
+He said: “Where would you like to sit?”
 
-I said: &quot; Out on the pool &quot; .
+I said: “Outside, by the swimming pool.”
 
-I told him: &quot; Mr. Helen &quot; .
+I said to him: “Where is Mrs. Helen?”
 
-He said: &quot; Five minutes be here &quot; .
+He said: “She will be here in five minutes.”
 
-I said: &quot; For Khalid, put the bait and when you're done, I want you &quot; .
+I said to Khaled: “Put the food down, and when you finish I want you.”
 
-&quot; present &quot; .
+He smiled and said: “Certainly.”
 
-I went back to Mr. Fred who said: &quot; I'm going to prepare some work for Mr. Zimund &quot; .
+I went back to Mr. Fred, who said: “I will go to prepare some work for Mr. Zemand.”
 
-I said: &quot; Good &quot; .
+I said: “Good.”
 
-Fred went and sat down the clock and looked at her close.
+Fred left and I sat down, took hold of the watch and looked at it closely.
 
-And I smiled like he knew my wrist size... he knew.
+I smiled; it was as if he knew the size of my wrist… He does know.
 
 I laughed.
 
-Khalid came to say: &quot; What have I prepared &quot; .
+Khaled came and I said: “What have you prepared?”
 
-He said: &quot; A goat shoulder as he loved the messenger of God prayed for him and a Moroccan peace and vegetation &quot; .
+He said: “Shoulder of goat, as the Messenger of God, may God bless him and grant him peace, used to like, and a Moroccan tagine.”
 
-I said: &quot; Jazak Allah Khaira, Khaled what she did in bringing your mother &quot; .
+I said: “May God reward you well. Khaled, what have you done about bringing your mother over?”
 
-He said: &quot; I wish this year to complete the money to bring it. &quot;
+He said: “I hope this year to complete the money to bring her.”
 
-I said: &quot; How much do you need &quot; .
+I said: “And what is the sum you need?”
 
-He said: &quot; $30,000 &quot; .
+He said: “30 thousand dollars.”
 
-I said: &quot; And you're with you &quot; .
+I said: “And how much do you have?”
 
-He said: &quot; Just five grand &quot; .
+He said: “Only five thousand.”
 
-I smiled and said: &quot; Come on &quot; .
+I smiled and said: “Come.”
 
-We entered the living room.
+We went into the living room.
 
-I said: &quot; Sit down and no trace, take this &quot; .
+I said: “Sit down and make no comment. Take this.”
 
-He said: &quot; What is this &quot; .
+He said: “What is this?”
 
-I said: &quot; This is a Rolex watch. I know it's worth over $25,000. &quot;
+I said: “This is a Rolex watch. I know well that its price is more than 25 thousand dollars.”
 
-I whispered a tear from Khalid's eye to fall.
+A tear was about to fall from Khaled's eye.
 
-He said: &quot; But &quot; .
+He said: “But...”
 
-I said, &quot; Don't hang up and tell him my watch with me one, and I'm not wearing two hours &quot; .
+I said: “No comment.” And I pointed to my watch: “I have one, and I do not wear two watches.”
 
-And I laughed, I gave Khalid the watch.
+I laughed and gave Khaled the watch.
 
-I said: &quot; This, when sold, will not require time to recruit your mother &quot; .
+And I said: “When this is sold, you will need no more time to bring your mother over.”
 
-Khalid hugged me and cried.
+Khaled got up, embraced me and wept.
 
-He said: &quot; All he says about you is good, all of their tongues, colors, nations and beliefs. &quot;
+He said: “All they say of you is good, everyone, with their different tongues, colors, countries and beliefs.”
 
-I said: &quot; I hope I'm &quot; .
+I said: “I hope to be so.”
 
-I said: &quot; Take it now before Helen and please sell it quickly and don't see it to anyone, the papers in the box with the Rolks. &quot;
+I said: “Take it now, before Helen comes. Please sell it quickly and show it to no one. The papers are in the box with the Rolex card.”
 
-Khalid put the clock in his big pocket in his white dress, walked...
+Khaled got up, put the watch in the large pocket of his white uniform, and left.
 
-Helen came.
+Helen came,
 
-She said: &quot; I won't be long on you eating and I only have two questions I know you're traveling tomorrow &quot; .
+saying: “I will not keep you long. We will eat, and I have only two questions. I know that you are traveling tomorrow.”
 
-I said: &quot; Don't worry about it. Ask as you wish. &quot;
+I laughed and said: “Do not trouble yourself; ask as you wish.”
 
-We went to the table and the food smelled.
+We went to the table, and the smell of the food filled the air.
 
-Helen said: &quot; Good in choosing food &quot; .
+Helen said: “You are good at choosing food.”
 
-I said: &quot; No way east &quot; .
+I said: “Rather it is longing for the East.”
 
-Helen laughed at us well, and then we went into honor.
+Helen laughed. We ate well, then went in to the balcony.
 
-She said: &quot; Just question &quot; .
+She said: “Only a question.”
 
-I said: &quot; Just ask you to pray for Morocco and we speak &quot; .
+I said: “With your leave, just the sunset prayer, and then we will talk.”
 
-I went in and I went to kiss. He was immortal of who set her way to me earlier. I prayed to Morocco and I didn't realize Helen was looking at me and seeing me.
+I went in, performed my ablutions and turned toward the qibla; Khaled was the one who had shown me its direction before. I prayed the sunset prayer and did not notice that Helen was looking at me and watching me.
 
-She said: &quot; So you pray &quot; .
+She said: “Is this how you pray?”
 
-I said: &quot; Yes &quot; .
+I said: “Yes.”
 
-She said: &quot; The work in the tourists here makes you not watch the ritual of the other I've been this long since I came from Germany yet to see your connections &quot; .
+She said: “Working in tourism here means you do not see the rites of others. In all this time, since I came from Germany until now, I have not seen your prayer.”
 
-I said, &quot; When did you come here &quot; .
+I said: “When did you come here?”
 
-She said: &quot; In 1952 I was his child with eight years, I was a little amused &quot; .
+She said: “In 1952. I was a child of eight.” Her thoughts drifted a little.
 
-Then she said: &quot; Who brought me here, my mother and my sister was Mr. Zimund... impressed. &quot;
+Then she said: “The one who brought me here, me and my mother and my sister, was Mr. Zemand…” I was surprised.
 
-I said: &quot; You know him a long time ago &quot; .
+And I said: “You have known him a long time.”
 
-She said: &quot; Yes, he was a friend of my father and lived in our neighborhood &quot; .
+She said: “Yes, he was a friend of my father's and lived near us.”
 
-I said: &quot; I now learned the nature of the relationship, it is not a relationship with a spa with his director. &quot;
+I said: “Now I know the nature of the relationship. It is not the relationship of a resort owner with his director.”
 
-She said: &quot; It is a long story, short of which my father helped Ximand and his family out of Germany a few months ago in 1945, and Mr. Zemind carries a secretariat to be peaceful after the war, but my father died in the war and my mother died days later, and my great brother and I stayed caring for each other until the war ended, Zemend came and carried us here.
+She said: “It is a long story. In short, my father was the one who helped Zemand and his family to get out of Germany some months before the war, in 1944 to be exact, and Mr. Zemand took upon himself the trust that we should be safe after the war. But my father died in the war and my mother died days after him, and my elder sister and I were left to look after each other, until the war ended and Zemand came and carried us here. He took charge of us, our papers, our studies and our work. He was truly wonderful to us, Ahmed. Yes, my father ran a great risk for him and his household, but he repaid this in the fullest way.”
 
-But thankfully this isn't the big deal, history, what I care about right now is to relax, I'm tired.
+But, Ahmed, this is not the great subject, and history is history. What matters to me now is to find rest. I am tired, Ahmed. Tonight I will do what
 
-You told me: &quot; On him and I wish I could find comfort as promised, but I forgot to know the prayers of Jesus and his proponents in the garden of my army.
+“you told me to do, and I hope to find rest as you promised me. But I forgot: I know the prayer of Christ and his supplication in the garden of Gethsemane. When I left you I went back and read it and stopped before it. It is indeed beautiful and refined. But what is the prayer of Abraham?”
 
-I said: &quot; Abraham &apos; s prayer after I see God as the king of heaven and earth and looked at every creature created by God so that he can see, among them, the planets that were ancient religions in the east, and then in the moon, the Cinna Arabs were the goddess, so that his name was taken from the Sun, the moon, and then the sun was seen as the greatest and the greatest creatures, and not all worshipped in the sun.
+I said: “The prayer of Abraham came after God had shown him the dominion of the heavens and the earth, and he had looked at every creature God created, to see which of them most deserved worship: the stars, which were ancient religions in the East, then the moon, for the god of the desert Arabs of Sinai was the moon; its very name is taken from Sin, who is the moon, and so it was called Sinai. Then the sun, which he saw as the greatest and largest of created things, and it too was worshipped, in Egypt, under the name of Aten. But he saw that all of them set and disappear, and the Lord does not disappear.”
 
-He said: &quot; Because my Lord did not threaten me to be a guerrilla, this is the claim of Ibrahim (because my Lord Lakonen did not threaten me of the stray people), Helen took a small book out of her hand and wrote the prayer &quot; .
+So he said: “If my Lord does not guide me, I shall surely be among the people who go astray. This is the prayer of Abraham (If my Lord does not guide me, I shall surely be among the people who go astray).” Helen took out a small notebook and wrote down the prayer.
 
-She then said: &quot; From a brief conversation about Ibrahim that I have never heard of, Ibrahim deserves the dispute over him, and each team deserves to claim its own relative to Labrahim &quot; .
+Then she said: “From a brief talk about Abraham, of whom I had not heard before, Abraham deserves to be contended over, and it is worth it for each party to claim descent from Abraham.”
 
-I said: &quot; Yes, and more so, that Ibrahim was a nation with which all nations were attached, but as I told you: &quot; Let &apos; s Brahimiin and Abraham have a story in the Quran that shows how this man was in a state of faith that no one has ever come to us &quot; .
+I said: “Yes, and more than that: Abraham was a nation to whom all nations attach themselves. But, as I told you, let us be Abrahamic. Abraham has a story in the Quran that shows how far this man was in a state of faith in which no one had preceded him, until he became an example to us by it.”
 
-Helen's the one who's the apple in the covens.
+“Helen, who is the one to be sacrificed in the two Testaments?”
 
-She said: &quot; Isaac Ben Ibrahim &quot; .
+She said: “Isaac, son of Abraham.”
 
-I said: &quot; I owe Ismail, not Isaac, and all you know is the slaughter story &quot; .
+I said: “I hold that it is Ishmael and not Isaac. In any case, do you know the story of the sacrifice?”
 
-She said: &quot; No &quot; .
+She said: “No.”
 
-I said: &quot; Abraham saw a vision of slaughtering his son, a boy who came after tens of years ago, slaughtered your son alone, and here it is apparent that his son is Ismail because he &quot; .
+I said: “Abraham saw a vision that he was to sacrifice his son, the son who came after decades of waiting: sacrifice your son, your only one. Here, from the plain wording of the Torah, his son is Ishmael, because”
 
-He said, "Only you"?
+He said to him: “Your only one!? If Isaac had been the sacrifice, God would not have said to him: your only one!?”
 
-Going back to the story of the slaughter wasn't direct, it was a vision, and here's how you imagined a person who had reached the ages and swallowed God in killing his son, not another one who didn't drown or die.
+I return to the story. The command to sacrifice did not come directly but by way of a vision. Here, how do you imagine the state of a man who has reached extreme old age and whom God has tested with the killing of his son? And not that another should kill him, nor that he should drown or die, but a divine command that he himself should slaughter him. What a command! What
 
-He said: &quot; Ibrahim went to his son &quot; .
+did Abraham say? He went to his son
 
-He said: &quot; I see in sleep I'm slaughtering you, so see what you see if there's a human on the back of the earth who can bear it. He says that.
+and said to him: “I see in my sleep that I am sacrificing you, so look, what do you think? Is there a human being on the face of the earth who can bear this, or even say it? Yes, it was Abraham, who bore the weight of the words and the torment of the heart because he had seen a vision. He could have said that it was a jumble of dreams, or that it was Satan. But the vision of the prophets is true, and the vision of Abraham is truer still. He put the matter to his son, and the wonder of wonders is the answer Abraham found from his son when his father said to him: I see in my sleep that I am sacrificing you.”
 
-He said: &quot; Father do us conspiring, the father has realized that God and the son have understood it as God's will &quot; .
+He said to him: “Father, do as you are commanded. The father had grasped that it was God's command, and the son understood that it was God's will.”
 
-He said: &quot; Do what you are told, you will find that Sashallah is a soap, what a breeding, what a great faith and here &quot; .
+He said: “Do as you are commanded; you will find me, God willing, among the patient. What an upbringing, and what great faith! And here”
 
-Lord Aziz and Glennah Alam I said that Ibrahim and his son surrendered to the justice of God and his command. We say peace or peace to the justice and order of God, which is the meaning, concept and essence of Islam.
+the Lord, mighty and majestic, said: when they had both submitted, that is, Abraham and his son surrendered to God's decree and His command; or rather we say they yielded, or submitted, to God's decree and His command. This is the meaning, the concept and the essence of Islam.
 
-The faith, Hen, that we give up and criticize the gods and the gods, and that the father of the prophets is the mother of which we must be the first Muslims, surrendered, while it was overwhelmingly surrendered in a situation that no one would ever accept, surrendered himself and his son to God, this is the father of the Prophets, the son of the Rahman.
+Faith, Hen, is that we surrender and yield to God and His commands, and the best model to follow in that was Abraham. So it is his due that he is the first of the Muslims. He surrendered although the matter was immense; he surrendered in a situation that no one has ever accepted or ever will. He submitted himself and his son to God. This is the father of the prophets, this is the friend of the Merciful, this is the nation of which we must be part. After this hard test and great trial from God for Abraham and his son Ishmael came the good news. God Most High called him
 
-He said: &quot; Abraham has ratified the vision and yet this illustration of the clear tribute of Allah Ihsan, Islam Ibrahim and his son, with great slaughter of Heaven, and made Ibrahim a model of peace and peace in the world and in the rest of the world. &quot;
+and said to him: “O Abraham, you have fulfilled the vision. And with this plain, clear trial, God rewarded the goodness and the submission of Abraham and his son with a great sacrifice from paradise, and made Abraham, peace be upon him, a model of peace and of Islam in this world and the next; peace be upon him.”
 
-He then said: &quot; The two signs of self-confessing are the essence of Islam and its religion. Ibrahim was a sign and proof of Islam, Islam, charity and faith.
+Then He said: “After that: thus do We reward those who do good. Goodness and faith are two signs of the believing soul; indeed they are the essence of Islam and its inner side. So Abraham was the sign and the proof of them: submission, goodness and faith. Whoever follows him must have these things in harmony within him…”
 
-After that, after God had survived alone with Pasak, then behind the Yakub Straits, then a great nation of her own, another mother of Ismail, and so that these two Abraham nations must be the same condition as Ibrahim, the act of Ibrahim and its surrender, the surrender of Ibrahim, the faith of which is Ayman Ibrahim and the Hasan Faqrahim of the Kingdom.
+“Then after that, when God had saved his only son, He gave him the good news of Isaac, and after Isaac, Jacob, then a great nation from his offspring, and another nation from the offspring of Ishmael. And so the state of these two Abrahamic nations must be the state of Abraham, their deeds the deeds of Abraham, their surrender the surrender of Abraham, their faith the faith of Abraham and their goodness the goodness of Abraham, in order to deserve descent from Abraham. For Abraham was not a king or the owner of a kingdom. The soul of Abraham is the great kingdom that must be founded on earth and in the souls of the sincere. So which of the two parties has more right to security, if you are truthful?”
 
-Here I took a tear from Helen's eye a tear made her feel a little bit reassured.
+Here a tear fell from Helen's eye, a tear that made her feel a little peace.
 
-I said Ahmad: &quot; I love Ibrahim and I like to be my example &quot; .
+She said: “Ahmed, I love Abraham, and I would love him to be an example to me.”
 
-I said: &quot; The Ibrahim faith in God, whose parents and even father have returned for him, after a hard work of my mind, thinking of God, and after this short story about the act of Ibrahim Waimana, who the first people hold on to Brahimi... &quot;
+I said: “The creed of Abraham concerning God, for whose sake he broke with his people and even his father, came after persistent work of the mind and reflection on God's creation. And after this short story of the deed of Abraham and his faith, whoever holds fast to it is the nearest of people to Abraham…”
 
-The invitation of Ibrahim was to call upon his son after him and to call Musa, Issa and Mohammed, never different from their father &apos; s invitation, Ibrahim &quot; who wanted neither a king nor a kingdom, but God and the way to him. He described him as his mother, described him as the first Muslim, and was taken by God as a boyfriend, and no one said that Hebron was a partner of God or a son of God, even though Hebron was closer to the son of the son.
+“Then, the prayer of Abraham is the prayer of his sons after him, and the prayer of Moses, Jesus and Muhammad never differs from the prayer of their father. Abraham wanted neither a kingship nor a kingdom; he wanted God and the way to Him. That is why the Quran described him as a nation, described him as tender-hearted and forbearing, and described him as the first of the Muslims, and God took him as a friend. And no one said that the friend is a partner to God or a son of God, although the friend is nearer than the son, for the son of Noah was an unbeliever.”
 
-She said: &quot; Thank you, thank God, for giving me his way as Ibrahim &quot; .
+She said: “Thank you, Ahmed. Perhaps God will guide me to His way as He guided Abraham.”
 
-I said: &quot; Inspiration is safe. &quot;
+I said: “O God, amen.”
 
-I begged Helen and went...
+Helen took her leave and went…
 
-I want to pray and sleep. I need a deep sleep due to long discussions, long travel tomorrow.
+The time of the night prayer was near. I wanted to pray and sleep. I needed a deep sleep after the long discussions, and tomorrow was a long journey.
 
-I got dressed and changed, and I got ready to pray, prayed and fell asleep... and I woke up early at 5:00 a.m., prayed and sat on my purse, and I made a cup of coffee.
+I got up, performed my ablutions, changed my clothes and made ready for prayer. I prayed and slept… I woke early; it was five in the morning. I prayed and sat putting my bag and my papers in order, and my thoughts with them. I made a cup of coffee and went out to the balcony, where I found Roger getting ready to change shifts. When he saw me he came quickly: “Good morning, Mr. Madkour.”
 
-I said: &quot; Good morning &quot; .
+I said: “Good morning.”
 
-He said: &quot; I knew you'd travel today &quot; .
+He said: “I heard that you are leaving today.”
 
-I said: &quot; Yes &quot; .
+I said: “Yes.”
 
-He said: &quot; May I hand over you &quot; .
+He said: “May I say goodbye to you?”
 
-I said: &quot; For sure, Roger came to open the door, embraced me &quot; .
+I said: “Of course.” Roger came, I opened the door, and he embraced me,
 
-I wish to see you again &quot; .
+saying: “I hope to see you again.”
 
-I said: &quot; And so, she invited Roger back to the balcony, ringing the phone bell, she ordered a light breakfast and asked about Mrs. Helen. &quot;
+I said: “And so do I.” I said goodbye to Roger and went back to the balcony. The telephone rang; it was room service. I ordered a light breakfast and asked about Mrs. Helen.
 
-They said: &quot; Not yet. &quot;
+They said: “She has not come yet.”
 
-I sat on the balcony, it was cloudy, and the sun didn't show up in the middle of the night, and after a while, breakfast came, I made them put it in the balcony, I sat on some bread with cheese, and suddenly I saw Helen coming fast, and her face didn't look scared or worried, but her speed suggested she wanted to tell me something, but she pointed it out, and she opened the door, and she wanted to go.
+I sat on the balcony watching the sky. The weather was overcast and the sun had not yet let down its bucket; it was as if you were in the middle of the night. After a short time breakfast came, and I had them put it on the balcony. I sat eating some bread with cheese, and suddenly I saw Helen coming in a hurry. Her face showed no fear or anxiety, but her haste suggested that she wanted to tell me something important. She waved her hand in greeting. I got up and opened the door, and she came in, her breath coming fast and hard, but it was the breath of someone who wants to bring good news to somebody…
 
-I sat on the table, I had a glass of water, and I drank, and then I calmed down.
+She sat at the table, took the glass of water and drank, then grew calm.
 
-Then she said: &quot; Happened, Ahmad.
+Then she said: “It happened, Ahmed, it happened.”
 
-I said: &quot; What &quot; .
+I said: “What?”
 
-She said, "I have a mark, I have a vision I have a miracle."
+She said: “I have a sign, I have a vision, I have a miracle.”
 
-I smiled and said: &quot; Breathe before us at a time &quot; .
+I smiled and said: “Breathe; we have time.”
 
-She said: &quot; Since I woke up and I wanted to talk to you but &quot; .
+She said: “Ever since I woke up I have wanted to talk to you, but”
 
-I said: &quot; In myself, you're sleeping until I knew you woke up and ordered breakfast, I came rushing &quot; .
+“I said to myself that you were asleep, until I learned that you had woken and ordered breakfast, so I came in a hurry.”
 
-I said: &quot; Calm down, ma'am &quot; .
+I said: “Calm yourself, madam.”
 
-I smiled and said: &quot; Yes, I am calm &quot; .
+She smiled and said: “Yes, yes, I am calm.”
 
-I made her a cup of coffee and sat down.
+I got up, made her a cup of coffee and sat down.
 
-I said: &quot; Now speak &quot; .
+I said: “Now speak.”
 
-She said, &quot; I walked into my house at night and I went to take a hot bath and dressed up, prayed as Jesus and prayed, as called Ibrahim, and found God like you, and I was in Sjudi that I couldn't die.
+She said: “I went into my house in the evening, took a hot bath and put on my clothes. I prayed as Christ prayed, and called as he called and as Abraham called, and I prostrated myself to God like you, as I had seen you do. In my prostration I wanted to die; I could not leave it. It was very long, and I did not count the time while I was prostrate. The prayer of Abraham kept coming to my tongue: if my Lord does not guide me, I shall surely be among the people who go astray. I said it so many times, hundreds of times if not more, and the tears were pouring from me abundantly, so that I did not notice them until after I had risen from the prostration. On the rug there was a large patch from my tears. I carried my tears and went to the bed. Everything in me was quiet, neither mind nor body, only the beats of my heart.”
 
-I feel the dangers of my heart and my tears, and they inspire the prayer, I saw a vision: I saw Ibrahim breaking the sleeve and when I came near him, smiled at a man standing on a great sea, and then I thought he smiled at a man in a big garden, all of which he was smearing, and he was waking up, and then he said, "Great,"
+“I felt the beats of my heart and my tears both panting with the prayer, and I saw a vision. I saw Abraham breaking the idols, and when I came near him he smiled and pointed to a man standing by a great sea. I went to him, and he smiled too and pointed to a man in a large garden full of graves. He was pulling the crosses from them and throwing them down so that they broke, and he kept repeating: depart from me, you workers of iniquity. When I came near him, he had the same form as the two other men, with their features and even their smiles. He too looked at me and smiled, and pointed to a man very far from me. The distance was very great, and I thought that I would not be able to reach him. But the wonder was: a step, then steps, toward the man in a wide, barren desert, and wherever I took a step it turned green and put out large, beautiful trees. Then I saw the man on the summit of a mountain. He stretched out his hand to me, and without my touching it I rose to his side. He smiled and pointed me to a square black house, in which I heard Arabic words, of which I remember only one word that has not left my ear until now: Labbayk, labbayk, labbayk. And I woke up…”
 
-You talk and tears I see, but they don't feel it.
+Helen was speaking, and I could see her tears, but she did not feel them.
 
-I told her: &quot; The inspiration of Beck, I cried so hard &quot; .
+I said to her: “Labbayk Allahumma labbayk, here I am, O God, here I am.” She wept hard.
 
-She said: &quot; Yes, that's what I heard. Yes, I also can't hold her. &quot;
+She said: “Yes, yes, this is what I heard, yes, yes.” I too could not hold back the tears.
 
-I said: &quot; God hear your prayers, Fajabek. Yes, I see you, Ibrahim, Moses, Issa and Mehmet. I also cry, what a lady. God has gathered his prophets and gave you his way &quot; .
+And I said: “God heard your prayer and answered you. Yes, He showed you Abraham, Moses, Jesus and Muhammad. I am weeping too. What a lady you are! God has gathered His prophets for you and guided you to His way.”
 
-And raise your doubt and your disrespect for your loyalty to know right, yes it's only a sign of who God wants his gift, to whom God loved and loved.
+“He has lifted your doubt and your weariness through your sincerity in seeking to know the truth. Yes, it is a sign, only for the one whom God wishes to guide, for the one who loves God and whom God loves.”
 
-She said: &quot; I want Islam &quot; .
+She said: “I want Islam.”
 
-I said, "You're a Muslim believer in all his messes, you've seen it, you don't need anything, but I hear his words and what he likes to hear from you, your lust for Beck."
+I said: “You are a Muslim, a believer in all His messengers; you saw that. You need nothing. Indeed He made you hear His words and what He loves to hear from you: Labbayk Allahumma labbayk.”
 
-He said: &quot; Your heart and your happiness, congratulations to you &quot; .
+And He said to you: “Here I am, and at your service. Congratulations to you.”
 
-She said: &quot; I want to read the Koran Book of God, do you have a copy &quot; .
+She said: “I want to read the Quran, the Book of God. Do you have a copy?”
 
-I said: &quot; I will bring him today before traveling &quot; .
+I said: “I will bring it to you today before I travel.”
 
-She said: &quot; I want to hear it too, as I heard the words of your inspiration to Beck &quot; .
+She said: “I want to hear it too, as I heard the words Labbayk Allahumma labbayk.”
 
-I said: &quot; Try &quot; .
+I said: “I will try.”
 
-She said Ahmad: &quot; I called you in the morning &quot; .
+She got up and said: “Ahmed, I prayed for you this morning.”
 
-I said: &quot; We are likewise evenings &quot; .
+I said: “And I likewise in the evening.”
 
-She said: &quot; God bless you and rest your heart, as I rest my heart &quot; .
+She said: “May God make you happy and give rest to your heart, as you gave rest to my heart.”
 
-I said: &quot; Inspiration is secure, all this tears are falling from both of us unstoppable, moving to the door, taking a tissue that wiped her face and eyes and came out &quot; .
+I said: “O God, amen.” All this, with the tears pouring from both of us without stopping. She moved to the door, took a tissue, wiped her face and eyes and went out.
 
-I didn't think much. I just raised the hearing and asked Khalid.
+I did not think long. I just picked up the receiver and asked for Khaled.
 
-I said, "Do you have a copy of the Koran translated?"
+I said to him: “Do you have a copy of the Quran in translation?”
 
-He said: &quot; Yes I have &quot; .
+He said: “Yes, I do.”
 
-I said: &quot; Do you have anything else about Islam or the Unoccupied Koran &quot; .
+I said: “And do you have anything else about Islam or the Quran besides the Book itself?”
 
-He said: &quot; Yes, I have cassette tapes with Egyptian readers &quot; .
+He said: “Yes, yes, I have cassette tapes in the voices of Egyptian reciters.”
 
-I told him: &quot; You can bring me it &quot; .
+I said to him: “Can you bring them to me?”
 
-He said: &quot; Yes, less than half an hour and I'll be there, after the call is over and I felt like I didn't come here to work or beans, I came here as much as God for this Hallelujah. &quot;
+He said: “Yes, in less than half an hour I will be with you.” After the call ended I sat down and felt that I had not come here for work or business. I had come here by God's decree for the sake of this lady. Glory be to God, the Most High, the All-Powerful.
 
-Khalid came with a translator and a lot of tapes.
+Khaled came with a translated Quran and many tapes.
 
-He said: &quot; Take what you want &quot; .
+He said: “Take what you wish.”
 
-I said: &quot; The press is the most important thing &quot; .
+I said: “The Quran is the most important thing.”
 
-The tapes looked at the voice of Sheik Al-Shaqawi and another of the cross-spirited beit, took some and left the other.
+I looked at the tapes. They were in the voice of Sheikh al-Minshawi, and others of Abdul Basit, various surahs. I took some of them and left the rest.
 
-I told him: &quot; Thank you very much. &quot;
+I said to him: “Thank you very much.”
 
-God facilitates things by Halloween the Great Ali. &quot;
+“May God make things easy. Glory be to God, the Most High, the Almighty.”
 
-Smile Khalid said: &quot; Let you here with us &quot; .
+Khaled smiled and said: “If only you were here with us.”
 
-I said: &quot; I came on a well-known mission, and the wisdom was unknown to me, but I realize it now &quot; .
+I said: “I came on a known mission, and the wisdom of it was unknown to me, but now I have grasped it.”
 
-I pulled a plastic bag out of spa bags, put the museum and some tapes, and wrote a short message.
+I took out one of the resort's plastic bags and put the Quran and some of the tapes in it, and I wrote a short letter.
 
-To Mrs. Helen Ayik, greeting Islam with peace on you, the mercy of God and its blessings, and Islam is to surrender and to lead God, no one else, claim God to be one of his mercy, blessings in the world and the luxury, and after all the reasons for God to move them as he wishes and what is bestowed upon God, what she knows is gaining tomorrow and what she knows the same land to die.
+To Mrs. Helen: I greet you with the greeting of Islam, peace be upon you and the mercy of God and His blessings. As for Islam, it is surrender and obedience to God, to no one but Him. I pray God that we may be among the people of His mercy and His blessings in this world and the next. We are all God's means, which He moves however He wills, and how beautiful it is to be a means to the knowledge of God. No soul knows what it will earn tomorrow, and no soul knows in what land it will die.
 
-Salaam Alaikum, Rahm Allah and his blessings Ahmed.
+Peace be upon you and the mercy of God and His blessings. Ahmed.
 
-I put the bag on a table next to the door, and I got ready to travel, and I wore it, and Mr. Frederick was on the door, and he sat there waiting for me to carry my bag and grab my handbag, the driver came to take the suitcase, grab the plastic bag, and we got out the car.
+I put the bag on a table beside the door and got ready to travel. While I was dressing, Mr. Frederick was at the door. I opened it for him and he sat waiting for me. I brought my suitcase and took my hand bag. The driver came and took the suitcase, I picked up the plastic bag, and we went out. I got into the car.
 
-I said: &quot; I must order Ms. Helen &quot; .
+And I said: “I must stop by Mrs. Helen's.”
 
-We went to the management building. I found her waiting on the door.
+We went to the administration building and I found her waiting at the door. I got out, went up to her and gave her the bag.
 
-She said: &quot; May I hug you? &quot;
+She said, with tears in her eyes: “May I embrace you?”
 
-I said, "Of course you're my mother's age, you embraced me for a term."
+I said: “Of course, you are of my mother's age.” She embraced me for a while.
 
-Then she left me with tears in her eye.
+Then she let me go, with tears in her eyes,
 
-She said: &quot; I don't meet you anymore, but don't forget me from praying &quot; .
+saying: “Perhaps I will not meet you after today, but do not forget me in your prayers.”
 
-I said: &quot; I will not forget &quot; .
+I said: “God willing, I will not forget.”
 
-She said: &quot; And we also called you &quot; .
+She said: “And I too will pray for you.”
 
-I smiled and landed at the security and other people's warehouse, and the car took off to Orlandoa Airport on the way, and I didn't even talk so much.
+I smiled and went down, saying goodbye to the security men and others, and the car set off for Orlando airport. On the way I did not talk much, and Mr. Fred noticed it and did not want to bother me. My mind and my whole being were with Mrs. Helen and her great, luminous, divine, prophetic vision. There was a private plane for me at the airport, with special procedures: only a quick exit stamp, which Frederick brought in a minute, no search nor anything else. I boarded the plane, but I was surprised that Fred was going to travel with me to New York.
 
-I said: &quot; No need. &quot;
+I said: “There is no need for that.”
 
-He said: &quot; These are the orders of Mr. Zimend &quot; .
+He said: “These are Mr. Zemand's orders.”
 
-And smile.
+And he smiled.
 
-I said: &quot; It's okay. &quot;
+I said: “No matter.” He sat in front of me.
 
-He said: &quot; Don't want to talk about something &quot; .
+He said: “Do you not want to talk about anything?”
 
-I laughed and said: &quot; My journey is over, and I teach you what they think comes first, and the rest will be on you &quot; .
+I laughed and said: “My trip is over. I will let you know their opinion as soon as it reaches me, and the rest will be up to you.”
 
-He smiled and said: &quot; I'm optimistic with their consent, it's a non-rejective offer, I didn't just comment on it, set up my chairs and shut my eyes, I don't want to talk about anything. &quot;
+He smiled and said: “I am optimistic that they will agree, for it is an offer that is not refused.” I made no comment; I only nodded and closed my eyes. I did not want to talk about anything.
 
-We got New York waiting with me, Fred, until the second take-off date was two hours, he came to us with coffee and some wets and ask questions, and when he came in, he hugged me.
+We arrived in New York, and Fred waited with me until the time of the second departure, which was two hours. He brought us coffee, some refreshments and snacks. When it was time to go in, he embraced me,
 
-&quot; I hope that we will be together soon in Egypt, thank you for your visit, and thank you more for not giving up my mind and hope that you will respond positively and quickly &quot; .
+saying: “I hope we will be together soon in Egypt. Thank you for your visit, and thank you more for not disappointing me. I hope the answer comes to you positive and soon.”
 
-I told him: &quot; Thank you for your time, your efforts, your good treatment and your kindness, and I wish to see you soon that God will...
+I said to him: “Thank you for your time, your effort, your good treatment and your kindness, and I hope to see you soon, God willing…”
 
 <!-- translated -->
