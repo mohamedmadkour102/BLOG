@@ -1,1258 +1,1258 @@
 ---
-title: Table Brahimi
+title: La Table abrahamique
 slug: al-maidah
 chapterNumber: 3
 published: true
 ---
 
-## Chapitre I
+## Chapitre un
 
-## Table Brahimi
+## La Table abrahamique
 
-Je suis parti de l'aéroport du roi Abdulaziz en Arabie saoudite, en avion pour l'Amérique, en vol à l'aéroport John Kennedy à New York, j'ai eu une heure pour un autre avion pour la Floride qui est allé errer à l'aéroport, errant, regardant la vaste collection, façonnée et objective, de la peau à la langue, et avec la destruction de toutes les destinations de tous les autres, mais il attend cet esprit qui lui a fait un long voyage.
+J'ai embarqué à l'aéroport du Roi-Abdelaziz, en Arabie saoudite, à destination de l'Amérique. L'avion s'est posé à l'aéroport John-F.-Kennedy de New York, et j'avais une heure devant moi avant un autre avion pour la Floride. Je suis allé me promener dans l'aéroport, l'esprit ailleurs, en regardant cette foule immense, si diverse de forme et de fond, de la couleur de la peau à la confusion des langues. Bien que chacun eût une direction différente, tous étaient réunis par cette raison à laquelle Dieu a donné un tel rang et à laquelle Il a soumis une si grande part de Sa création. Et, à la fin, chacun attend son vol.
 
-Toutes mes pensées à la réunion pour laquelle j'ai voyagé, portant l'honnêteté et la dureté des gens, je suis à un rendez-vous quelques jours avant de rencontrer un homme qui est moins que le rencontrer, et mes informations sur lui sont peu nombreuses, mais je ne sais pas pour lui, mais je ne veux pas seulement être le propriétaire du spectacle.
+Toutes mes pensées allaient à la rencontre pour laquelle j'avais voyagé, chargé de la confiance des gens et de la difficulté de l'affaire. J'avais rendez-vous, dans quelques jours, avec un homme que peu de gens ont rencontré. J'avais peu d'informations sur lui. Je ne savais rien de lui, sinon ce qu'il possédait en ce monde : des complexes touristiques, des puits de pétrole et des mines d'or. Ces gens-là, personne ne les connaît et personne ne se mêle à eux. Et je n'étais pas le seul à porter la crainte de cette rencontre : il y avait un groupe de propriétaires de l'offre et d'intermédiaires, dont tout le souci était de ne pas perdre l'homme !?
 
-Et ne gaspillez pas le marché, ce qui pourrait être leur marché d'âge.
+Ni de laisser échapper l'affaire, qui pouvait être l'affaire de leur vie.
 
-J'ai déménagé de New York et j'ai atterri à l'aéroport international d'Orlando, et j'ai reçu le plus hâte de rencontrer M. Frederick, le salaire pour rencontrer et garder tout le soin de l'homme, qui ne veut que le garder près de lui, pour terminer l'affaire, pour avoir un des jeunes qui semble être un Sud-Américain, et un autre est un américain, un américain, un étranger, un américain, un américain, un américain, un américain, un américain, un arche et un américain.
+J'ai quitté New York et j'ai atterri à l'aéroport international d'Orlando. M'attendait celui qui tenait le plus à la rencontre, monsieur Frederick, qui l'avait organisée, qui tenait à l'homme par-dessus tout et qui ne voulait rien d'autre que garder sa proximité avec lui et conclure l'affaire. Il était accompagné d'un jeune homme dont les traits laissaient penser qu'il était sud-américain. Telle est l'Amérique, un étrange mélange d'êtres humains par la langue, la peau et le parler. C'est comme si Dieu avait fait l'Amérique pour qu'habitent sur sa terre tous les fils de l'homme, différents par la langue, la religion et la race. Celui-ci est afro-américain, cet autre latino-américain, celui-ci est européen et celui-là arabe. Chacun a son origine et sa langue, la couleur de sa peau et son point d'ancrage, même s'il n'a jamais vu sa terre mère…
 
-J'ai pris mon coffre et je suis monté dans la voiture, et c'était une conversation complète sur le plan de la réunion, que faire et dire à l'homme, ce qu'il aime et déteste, mais je ne me souciais pas beaucoup, donc je n'aime pas dicter à une manière ou comment parler, jusqu'à ce que nous sommes arrivés à un grand complexe dans la ville de Tampa sur la baie Atlantique du Mexique, qui était à la réception de M. Helen, le producteur et la main droite en Floride.
+Il a pris ma valise et je suis monté en voiture avec lui. Toute la conversation portait sur le plan de la rencontre, sur ce qu'il fallait faire et dire avec l'homme, sur ce qu'il aimait et ce qu'il détestait. Mais je n'y ai pas prêté grande attention, car je n'aime pas que l'on me dicte la manière de présenter une offre ou la façon de parler. Il a parlé jusqu'à notre arrivée dans un grand complexe de la ville de Tampa, qui donne sur le golfe du Mexique, relié à l'océan Atlantique. M'attendait madame Helen, directrice du complexe et bras droit, en Floride, de monsieur Zemand.
 
-Avec un sourire d'elle et un accueil chaleureux avec un sourire de moi, elle a dit: &quot; Vous êtes trop fatigué, M. Medcour, le voyage est difficile &quot; .
+Avec un sourire, après un accueil chaleureux et un sourire de ma part, elle a dit : « Vous devez être très fatigué, monsieur Madkour. Le voyage est rude. »
 
-Frederick a dit: &quot; Oui, c'est dur &quot; .
+Frederick a dit : « Oui, il est rude. »
 
-Il sourit, mais avec le baptême du voyage, il a eu le plaisir de la route, pas la chaleur de l'accès; Helen a ri et a dit: &quot; M. Ahmad doit avoir toute sa vie un chemin &quot; .
+Et il a souri : « Mais avec Ahmed, le voyage a le plaisir du chemin, et non la chaleur de l'arrivée. » Helen a ri et a dit : « Alors la vie de monsieur Ahmed doit être tout entière un chemin. »
 
-J'ai dit: &quot; Oui, nous sommes tous sur la route &quot; .
+J'ai dit : « Oui. Nous sommes tous sur un chemin. »
 
-Il sourit tranquillement.
+Elle a eu un sourire paisible.
 
-Elle a dit: &quot; Aller de l'avant &quot; .
+Elle a dit : « Je vous en prie. »
 
-On est allés dans un grand hall et on s'est assis.
+Nous sommes entrés dans un grand hall et nous nous sommes assis.
 
-Elle a dit: &quot; Je ne serai pas long pour vous, juste quelques minutes quand nous prévoyons de rencontrer M. Zimond &quot; .
+Elle a dit : « Je ne vous retiendrai pas longtemps. Quelques minutes seulement, pour préparer ensemble la rencontre avec monsieur Zemand. »
 
-J'ai dit: &quot; Oui, bien sûr &quot; .
+J'ai dit : « Oui, bien sûr. »
 
-Elle a dit avec un sourire spontané avant de parler de réunion, j'ai une question, &quot; Je ne vais pas quitter ici &quot; .
+Elle a dit, avec un sourire spontané : « Avant de parler de la rencontre, j'ai une question. Moi, je suis ici, je ne pars pas. »
 
-Puis j'ai suivi un rire comme la brise sur les vents, comment dites-vous que nous sommes sur la route ?
+Puis elle a poursuivi, avec un rire pareil au passage de la brise sur les tiges de basilic : « Comment pouvez-vous dire que nous sommes sur un chemin ? »
 
-J'ai dit, &quot; Rien ne vous semble et la vérité, que vous soyez un résident ou un déménageur, le monde entier est une route, et le sens de la stabilité est un sens délirant, même si un homme pense qu'il est un résident ou un stable; la route est en mouvement, le mouvement sans fil ne s'arrête pas.
+J'ai dit : « La chose est pour vous telle qu'elle vous paraît. Mais la vérité est que, que vous restiez ou que vous bougiez, le monde entier est un chemin, et le sentiment de stabilité est un sentiment imaginaire. Même si l'homme se croit immobile ou établi, le chemin bouge, et le mouvement des sphères ne s'arrête pas. Vous, madame, vous bougez, vous changez, vous vous transformez, même si vous pensez être immobile. Le temps passe avec vous et à travers vous. Le temps est un train rapide qui vous prend quelque chose, et vous voyez les signes du changement jusque sur les traits de votre visage. L'important est de savoir que vous êtes sur le chemin… »
 
-Helen a ri et a dit: &quot; La mort est en train de mourir, M. Ahmad, quand nous pensons à la vraie façon &quot; .
+Helen a ri et a dit : « La mort meurt, monsieur Ahmed, quand nous méditons sur la vérité du chemin. »
 
-J'ai dit, &quot; est la dernière chose qui meurt à la fin de la route &quot; .
+J'ai dit : « Elle est la dernière à mourir, au bout du chemin. »
 
-Elle a dit: &quot; Soyons optimistes &quot; .
+Elle a dit : « Soyons optimistes. »
 
-J'ai dit: &quot; Oui sur la route doit être optimisé comme nécessaire &quot; .
+J'ai dit : « Oui. Sur le chemin, il faut être optimiste, comme il faut méditer. »
 
-Elle a dit: &quot; Jésus Christ dit que j'ai raison, chemin et vie &quot; .
-
-Souris.
-
-J'ai dit, &quot; Ici, il entrera dans une autre bataille qui peut sembler contredire la route entre la route et celle qui a quitté la route &quot; .
-
-Elle a dit: &quot; La foi en Jésus vous donne le chemin, le bénéfice de la route et la fin de la route &quot; .
-
-J'ai dit: &quot; Oui, en effet, mais si nous souhaitons ses mots sur le côté de la route, comme un signe indicatif, nous comprenons ce qui est juste, nous marchons sur la route et touchons la vie pour toujours &quot; .
-
-En regardant Frédéric avec un sourire dicté par le soleil, elle a dit que les paroles de Jésus étaient claires sur le chemin et l'a fait clair et parfait pour la vie avec un sourire de moi: &quot; Votre interprétation apparente, ce qui signifie belle et droite &quot; .
-
-Elle a dit: &quot; Comment &quot; .
-
-J'ai dit: &quot; Le choeur n'était pas censé être dans le monde, être installé, être assuré ou rester sur la route &quot; .
-
-C'est un chemin incarné au fait que les gens marchent derrière elle, c'est torche ainsi pour ceux qui voulaient la lumière éternelle; mais avec sa mort la torche est sortie, les routes ont changé, les gens ont changé ses mots, et puis le concept a changé, même si sa façon était la vie, si nous connaissions le chemin!
-
-Mais malheureusement, il a quitté le chemin de Jésus et a inventé différentes voies et chemins; il a dit entre ses lignes que vous étiez sur une route qui allait se terminer, et il a expliqué que le fils d'un homme n'a pas trouvé ce qu'était sa tête.
-
-Un regard admirable d'Helen.
-
-Elle a dit: &quot; Jésus Christ &quot; .
-
-J'ai dit: &quot; Oui &quot;
-
-N'ai-je pas dit, Madame, mon royaume n'est pas de ce monde, ni de ce monde & quot; .
-
-Helen la ferme tellement.
-
-Frederick a dit: &quot; Je ne vous ai pas dit &quot; .
-
-Elle a dit: &quot; Oui, oui, nous devons nous asseoir beaucoup et sourire.
-
-Et puis elle a dit, "Vous devez vous reposer, M. Zimund arrivera bientôt, et vous n'aurez que quelques minutes, et puis je suis juste le chemin et j'ai ri...
-
-Elle a ensuite dit: &quot; Lafredric, je vais escorter M. Medcour à son successeur &quot; .
-
-Tu m'as emmené dans une villa d'un grand spa.
-
-Elle a dit, &quot; Je vous laisserai vous reposer, mais avec une promesse de prendre un café ensemble demain si vous voulez &quot; .
-
-J'ai dit: &quot; Oui, pourquoi n'avons-nous pas de jour et de nuit pour rencontrer M. &quot; .
-
-Elle a dit: &quot; Oui il arrive après demain matin &quot;
-
-J'ai souri et rempli de la tête, Helen est sortie et est allée aux toilettes, puis a prié et s'est endormie.
-
-Le lendemain matin, pendant toute une journée, j'ai connu beaucoup de travailleurs du spa comme d'habitude, et j'adore ça.
-
-Douce et engagée, elle était East Shiva dans la station, et nous avons beaucoup parlé et je ne serais pas long ici.
-
-### Au revoir.
-
-J'ai essayé d'appeler M. Zimund dans mon imagination, et j'ai interrogé tous les employés à son sujet, et ils ne savent rien de lui, des visites limitées, il peut s'asseoir dans l'année, mais s'il y a quelques jours aussi, il ne se mélange pas et il ne parle à personne, même Roger, qui travaille en sécurité, et depuis plus de 10 ans il ne lui a pas parlé, il a pris le sac, il a ses papiers, et il a son premier tour, et il a sa tête dehors.
-
-Roger a remarqué que l'agent de sécurité Tutry conduisait le véhicule.
-
-Il a dit: &quot; Tout sera parfait &quot; .
-
-J'ai dit: &quot; Oui, cela Dieu &quot; .
-
-On est arrivés dans un immeuble en verre bleu qui n'est pas haut, il pourrait être deux ou trois étages, avec un gros jeu de score pour arriver à l'entrée, et à la porte de l'extérieur, j'ai trouvé Helen et Frederick, attendant.
-
-Je suis venu avec un sourire de salutation, alors ils ont répondu ensemble, et Fred a pointé, à ma droite, une échelle de bois qui montait devant moi, Helen, aussi vite que son âge, a monté l'échelle, me trouvant dans un grand hall.
-
-Helen a dit: &quot; Aller de l'avant &quot; .
-
-C'est un grand bureau en verre, avec deux chaises en métal, avec leur spray en cuir bleu, et Lee Helen a souligné assis sur l'un d'eux. Le bureau est l'avant du bâtiment en verre que vous voyez autour de vous. Je me suis assis autour du bureau avec un écran d'ordinateur, avec un tas de draps et un verre blanc à vapeur avec du bleu peint par une fille avec une plume.
-
-Helen m'a quitté et elle est revenue.
-
-Elle a dit: &quot; Aller de l'avant &quot; .
-
-Et avant de partir.
-
-Je lui ai dit: &quot; Votre bureau est ici &quot; .
-
-Elle a dit: &quot; Oui &quot; .
-
-J'ai déménagé avec Helen dans un lobby qui semblait génial jusqu'à ce qu'elle se tienne devant une porte en bois géante comme un tronc d'arbre a explosé comme une keta, et elle a frappé Helen.
-
-Elle a dit: &quot; Aller de l'avant &quot; .
-
-Je suis entré dans un bureau beaucoup plus grand que le premier, un homme proche des années 90, un homme droit et maigre, quand il s'est levé pour m'accueillir, il semblait être un très vieux garçon, portant une chemise ciel vif, un pantalon brun foncé, un petit vêtement, pas de marque de monde, plus, le voyant dans la rue, pensant qu'il était l'un des employés de l'Agence internationale pour le soulagement des historiens, et malgré le fait qu'il faisait la paperasse.
-
-Il a dit: &quot; Bonjour, M. Medcour, nous avons enfin rencontré &quot; .
-
-Il m'a montré qu'il était assis dans la chaise sur laquelle il était assis, et il est allé à sa chaise derrière le bureau...
-
-Helen est toujours debout, puis M. Frederick est entré et a remis à M. Zimond et Thamessa ensemble, et a mis un papier et sortie, M. Zimund a regardé Helen de ses lunettes.
-
-Elle m'a demandé: &quot; Qu'est-ce que je bois &quot; .
-
-J'ai dit: &quot; café turc &quot; .
-
-M. Bhai a ensuite dit : &quot; Hooti et veuillez fermer la porte &quot; .
-
-Helen est sortie et M. Zimund a enlevé ses lunettes. Après avoir lu le papier devant lui, il était très semblable aux gens de l'Est, le tissu de peau avait des cheveux courts, qui n'avaient pas été entièrement infiltrés par le Sharp et la barbe, il ne semblait pas beaucoup à l'impact du temps, et il lit le papier que Frederick placé devant le bureau, il semble comme une pièce d'art spéciale.
-
-Même la table de conférence était son type de bois de bureau. Je suis dans un endroit où j'aimerais vérifier chaque article et lire chaque livre.
-
-Il a regardé Ximend au-dessus de ses lunettes, après avoir trouvé un badge dans sa seringue et a dit, &quot; Argua, et j'espère que vous êtes heureux ici avec nous, M. Medcour, et vos demandes sont répondues &quot; .
-
-J'ai dit: &quot; Oui, personne n'est à court de ceci, mais au contraire &quot; .
-
-M. Zimund a agressé sa chaise et a ouvert une boîte de bois et m'a demandé d'avoir une cigarette, et j'ai dit, "Laisse moi te fumer, je sais que tu n'aimes pas fumer."
-
-Souriez un sourire qui n'a pas emménagé.
-
-Il a dit, &quot; C'est bon, si vous voulez, c'est votre &quot; .
-
-Il m'a donné le cigare et l'a remercié.
-
-Il a dit : "Comment va ton vol ?"
-
-J'ai dit: &quot; Très bien. &quot;
-
-Puis il a suivi une étrange question : comment va l'Est ?
-
-J'ai souri et dit: &quot; L'âme de Dieu reste dans l'est &quot; .
-
-C'est là qu'il sourit jusqu'à ce que ses fenêtres apparaissent.
-
-Il a dit: &quot; L'âme de Dieu ne sera pas absente du monde dans son ensemble, et l'Orient est spécial. &quot;
-
-J'ai dit: &quot; Oui, la manifestation de Dieu en Orient et de Dieu en Orient &quot; .
-
-Le regard de M. Zimund soulève des questions.
-
-&quot; Oui, je sais que vous travaillez dans le Royaume d'Al Saoud, êtes-vous à l'aise là &quot; .
-
-J'ai dit: &quot; Oui, mais je n'aime pas la délinquance de la mentalité sur la péninsule arabique et les vieilles idées propriétaires &quot; .
-
-Il a dit: &quot; Sur l'île seulement &quot; .
-
-J'ai dit: &quot; Tout dans l'est &quot; .
-
-Il a ri: &quot; Même des juifs beaucoup d'entre eux ont la mentalité du désert &quot; .
-
-J'ai ri.
-
-J'ai accidentellement dit spontanément, &quot; Nous sommes tous des personnes dures du cou &quot; .
-
-Il regardait sous ses lunettes, souriant, stimulant, nous donnant son cou vers le bas,
-
-Il a dit: &quot; Pour chaque fois, M. Medakor &quot; .
-
-J'ai dit qu'on m'a appris à comprendre mon point : « Toute l'humanité, M. Zemend, porte toutes sortes d'intransigeance, d'égoïsme et même de nombreuses illusions. &quot;
-
-Il a dit: &quot; Êtes-vous un croyant, M. Madakor &quot; .
-
-J'ai dit: &quot; Je m'efforce, je m'efforce, je ne vis pas sur moi-même &quot; .
-
-Il a dit: &quot; Il y a la politesse et l'intransigeance dans toutes les religions, l'espace aérien, les couleurs et les langues, comme l'homme & quot; .
-
-J'ai dit: &quot; Ils sont encore différents &quot; .
-
-La porte a frappé Helen avec sa dame avec un plateau en bois sur ses boissons, mis du café devant moi, mis le café de M. Zimund et deux tasses d'eau, et est sorti et Helen est toujours debout.
-
-M. Zemind lui a dit : &quot; Avez-vous parlé avec M. Medcour &quot; .
-
-Ouais, ouais, ouais, ouais.
-
-Le maître sourit, mais il la pointa, et elle sortit.
-
-Il a dit: &quot; Vous êtes le chemin d'admirer les gens ici &quot; .
-
-J'ai dit: &quot; Ouvrir le cœur brise les barrières &quot; .
-
-Et connaître sans but ou dans le meilleur intérêt de connaître est un beau acte humain.
-
-Il a dit: &quot; Oui, je croyais &quot; .
-
-Il a dit: &quot; Voici votre café &quot; .
-
-Manger, c'est son café.
-
-Il a dit: &quot; Pensez - vous avoir affaire à des humains qui ont du cœur ou de l'esprit? &quot;
-
-J'ai dit: &quot; Selon la qualité de la transaction &quot; .
-
-Si je souhaite qu'ils soient tous purs, purs, purs, mais non humains, une différence entre la montagne et acquis, tous les messagers ont parlé aux gens avec leur cœur et leur peur, avec leur amour, même leur esprit, à travers l'esprit du cœur, qui est plus sincère, plus nutritif et fidèle, et est évident dans les histoires de tous les prophètes &quot; .
-
-Sentez et dites: &quot; Nous avons une mère que vous avez &quot; .
-
-J'ai dit: &quot; Aucune controverse dans l'essence de l'histoire, le voyage de la formation raconte l'histoire comme si nous l'avions, sauf pour quelques détails qui ne restent pas loin du but de l'histoire &quot; .
-
-Il a dit: &quot; Vous lisez formation voyage &quot; .
-
-Souris.
-
-J'ai dit: &quot; Oui, monsieur, j'ai lu tous les voyages et j'ai voyagé avec eux tellement que Dieu est prêt à ne pas appartenir &quot; . Et j'ai ri.
-
-Il a dit: &quot; Je connais votre spécialité, la philosophie, pas la luxure. &quot;
-
-J'ai dit: &quot; La philosophie sans la philosophie n'est plus sa philosophie, la plus importante étant la question de savoir où et où &quot; .
-
-Une réponse à cela ne sera claire et claire que par le chemin royal, qui est les Messagers de Dieu, que les sujets les plus importants de la philosophie sont la recherche de l'écologie, qui est liée à la preuve mentale de l'existence de Dieu &apos; et, comme je l'ai dit sans cette recherche, il n'y a pas de philosophie, comme nous le disons, le trône est prouvé et ensuite discuté.
-
-Zimund sourit pur.
-
-Il a dit: &quot; Quelle est la signification du trône et ensuite du trône?
-
-J'ai dit: &quot; C'est ce que Decart a fait dans son bâtiment philosophique quand il voulait sortir de sa suspicion, sortir de son fantasme, prouver l'existence de Dieu, et alors Dieu le croira tout ce qu'il veut prouver, et le décapiter du démon immortel qu'il a donné à la perte, c'est une signification qui a prouvé le trône et ensuite dégradé... &quot;
-
-M. Zimund est empoisonné.
-
-Il a dit: &quot; Votre attachement aux choses est différent, M. McKor, et ici je veux dire, c'est génial, et le sourire est toujours sur son visage...
-
-Il a ensuite dit: &quot; Avons-nous une autre histoire alors &quot; .
-
-J'ai dit: &quot; La controverse dans le mot seulement, pas la substance, le but et la sagesse. &quot;
-
-Puis j'ai dit: &quot; Avons-nous un désaccord de votre point de vue? &quot;
-
-Il a dit: &quot; Je pense qu'il n'y a aucun moyen que je lis les jeux de hasard dans certaines histoires des prophètes d'Israël comme l'histoire de Yusuf. Il n'y a pas de différence, mais de petites différences, qui sont influentes, mais pourtant que toutes les cornes dans la création, et franchement de ma part, je trouve qu'il est pleinement compatible avec l'esprit moderne, à propos de l'histoire dans la Torah. &quot;
-
-La description de la création et de Dieu dans la Torah n'a pas de sens, alors dites-le sur un doigt et c'est sur un doigt, si loin du concept de puissance divine dans la création que les cornes représentent.
-
-Je cite: &quot; Nous avons aussi ceux qui le disent, Speed Zemind, mais ils ont beaucoup de renaissance, et la Torah a été influencée par les civilisations anciennes, l'innovation physique et le chant d'une volonté différente, même dans leur concept de soi divin et les qualités divines, qui ont donné à Dieu un droit &quot; .
-
-Il a dit: &quot; Comme dans l'histoire de créer et de gérer l'univers...
-
-J'ai dit: &quot; Oui &quot; .
-
-Ils sont comme du matériel classique, leur mesure de l'absentéisme sur le témoin.
-
-Il a dit : "Qu'est-ce que tu dis ?"
-
-J'ai dit: &quot; Décrivez Dieu dans la Torah et puis ce groupe dans l'Islam est un caractère matériel. Dans la Torah, il trouve le doigt et le trouve comme une colonne de feu.
-
-J'ai dit: &quot; Mais ces descriptions des choses divines M. Zimund?
-
-Il a dit: &quot; Oui sont des choses &quot; .
-
-J'ai dit, &quot; Pour moi comme je l'ai demandé, comme je l'ai dit, "Venez dans son livre est le créateur de ces choses, et ce n'est rien, et tout ce qui passe par votre esprit ou imagination est autrement...
-
-Il a ri : &quot; De vos équipes il dit ceci &quot; .
-
-J'ai dit: &quot; Al Saud band &quot; et j'ai ri.
-
-Il a dit: &quot; Le nouveau groupe et le nouveau soi-disant &quot; .
-
-J'ai dit: &quot; Le groupe qu'Al Saud adopte est un groupe appelé sulphilis, toutes les descriptions et recettes de dieux comme disent les scientifiques amateurs juifs, et les écoles religieuses ne sont pas différentes d'une religion à l'autre, entre ceux qui maudissent l'esprit et ceux qui glorifient, entre ceux qui travaillent l'esprit dans le texte, et ceux qui prennent le texte tel qu'il est. Chaque nuit, ils trouvent des phères, des amis et des lecteurs, aucune différence. &quot;
-
-M. Methalla sourit et se secoue la tête.
-
-Il a dit: &quot; Vous vivez avec ces &quot; .
-
-J'ai ri et dit: &quot; Oui, nous essayons de développer cette pensée odieuse par le développement de l'éducation &quot; .
-
-Il a dit: &quot; Mais ce développement est une instruction pour L. Saud! &quot;
-
-Taisez-vous beaucoup et j'ai dit : "Comment ça va ?"
-
-Il m'a regardé dans les yeux et a dit: &quot; La pensée du meurtre et de la haine de l'humanité doit changer. &quot;
-
-J'ai dit, "En moi et heureux" ?
-
-Je l'ai ensuite utilisé pour dire que cette idée est un rôle politique dont nous n'avons pas besoin maintenant, puisqu'elle a été fondée et utilisée à la chute de ceux que nous voulons tomber, et même la chute de vos grandes notions de succession, dans le concept de piquet et d'unité, comme je l'ai dit.
-
-Et laissez-moi vous dire honnêtement, non, et cette pensée ne ramènera jamais votre parole, et plus franchement, c'est l'idée qui est utilisée pour vous disperser et combattre entre vous et déchirer votre rêve de l'unité!
-
-Je l'ai regardé surpris.
-
-&quot; M. Zymend ne doute pas que vous êtes bien informé sur les groupes et groupes islamiques &quot; .
-
-Je ne doute pas que vous soyez très franc et sincère, et si vous me demandez ce qui n'est qu'un pouls ou une manifestation de ma foi et ce que j'appartiens à des groupes.
-
-Il a dit: &quot; Faites-vous partie du groupe de M. Madakor &quot; .
-
-J'ai dit, &quot; Vous appartenez aux champignons, et les réputations de toute leur idéologie sont bonnes et mauvaises, et laissez-les mal. J'appartiens à l'idée, M. Ximond.
-
-Il a dit: « &quot; Nous, M. Maddukor, ne gâchons pas avec la pensée, nous transformons l'idée en un instrument, puis la servante d'un projet sur lequel nous travaillons, et nous avons réussi dans beaucoup et un peu plus. &quot;
-
-J'ai souri et dit : &quot; Pensez à votre esprit &quot; ?
-
-Une foi en les particules, une politique du djihad.
-
-M. Zimund a ri.
-
-J'ai dit: &quot; Cette pensée est de la chute de la Russie communiste et de la Yougoslavie, et depuis les années 80 a été utilisé pour l'intérêt politique des États-Unis, qui a nécessairement votre politique. &quot;
-
-Zemend sourit et dit: &quot; Le monde est gras et faible, ne servant qu'une seule direction, M. Madakor &quot; .
-
-J'ai dit ignorer: &quot; De la direction &quot; .
-
-Il a ri et dit: &quot; We &quot; .
-
-J'ai dit, "Vous en tant qu'Américains, ou votre foi en Juif" ?
-
-Voilà le scotch Ximand.
-
-Il a dit: &quot; Vous dire la vérité que nous et les Amériques sommes un &quot; .
-
-Puis il a beaucoup ri.
-
-J'ai dit: &quot; Comme les chrétiens disent sur Jésus Christ, moi et le Père One &quot; .
-
-Et elle a souri.
-
-Zimond riait et s'arrêtait à sa chaise de bureau et riait encore.
-
-Il a ensuite dit: &quot; Nous sommes aussi les propriétaires de ce dicton, puis compléter le paradoxe de Saul ce qui n'est qu'une de nos idées &quot; .
-
-J'ai dit: &quot; Oui, messager Pauls, il y a beaucoup de prophètes qui mentent &quot; .
-
-Il a dit: &quot; La préservation de l'identité et de la vie privée, M. Medcour, est le travail de chaque civilisation et le travail de toutes ses nations, si vous détruisez votre vie privée et ce que vous possédez, ou comment vous n'obtenez pas ma vie privée? &quot;
-
-Je suis plus spécifique et précieux pour être seul dans ce monde, et si je ne peux pas douter de votre intimité, votre identité et votre croyance jusqu'à ce que je la perde, ainsi que pour moi-même dans votre civilisation et votre culture, même dans votre nourriture.
-
-J'ai dit: &quot; Vous êtes très franc, M. Zimund &quot; .
-
-Il a dit: &quot; Vous aimez l'honnêteté &quot; .
-
-J'ai dit: &quot; Il n'y a pas de meilleure valeur que l'honnêteté, et il n'y a aucun moyen de réduire les distances au-dessus de la droite. &quot;
-
-Il a dit: &quot; Bientôt vous réaliserez la force et l'ampleur de ce que nous faisons dans ce monde &quot; .
-
-J'ai dit: &quot; Je ne l'exclus pas. Les distinctions monde &apos; sont entre vos mains et vos idées, mais, Monsieur Zimund, puis-je demander &quot; .
-
-Il a dit: &quot; Aller de l'avant &quot; .
-
-J'ai dit: &quot; Quel est le rôle de Dieu dans ces arthropodes, dans le mouvement de l'univers et de l'histoire, est Dieu un fabricant de celui-ci, a une mesure et une force pour accepter ou contredire ce que vous faites &quot; .
-
-Il a dit: &quot; Dieu est le destin des raisons qui le prennent fabrique, apprécie et contrôle &quot; .
-
-J'ai dit: &quot; Excuse toi et Dieu un &quot; .
-
-Il a ri et a dit : "Oui" ?
-
-Il est notre dieu et nous sommes son peuple.
-
-J'ai dit: &quot; Avant de frapper à ce point, c'est l'Hürrem et le peuple de Lui, Dieu a identifié ce que vos scientifiques amateurs ont fait dans ses qualités, les qualités matérielles limitées avec la longueur, le pain et la profondeur, et vous êtes limité par Dieu. &quot;
-
-J'ai souri et dit : « J'ai une question, M. Zimund, qu'il n'est qu'un abominable. " Est-ce que Dieu viole ces raisons que vous prenez, est-ce que Dieu est prêt à rompre avec les raisons et les lois que vous pensez posséder, gouverner et contrôler, et il prétend être son peuple?"
-
-M. Zimund, fermez-la un peu...
-
-Il a dit, &quot; Que voulez-vous dire par un miracle &quot; .
-
-J'ai dit: &quot; Y avait-il une violation de ces lois et raisons &quot; .
-
-Il a dit: &quot; Le temps des miracles est terminé, M. Madakor &quot; .
-
-J'ai dit, "Dieu, donc ça ne marche pas." Tu peux lui trouver un travail ?
-
-Zemend sourit et dit: &quot; Nous les fonctions de Dieu sur le terrain &quot; .
-
-J'ai dit: &quot; Donc vous travaillez avec salaire ou sans salaire & quota; .
-
-Il a dit: &quot; Oui, nous travaillons avec pay &quot; .
-
-J'ai dit: &quot; Quel est votre salaire &quot; .
-
-Il a dit: &quot; Run est de me donner le royaume de Dieu &quot; .
-
-J'ai dit: &quot; Ces fonctions sont autorisées par des fonctions sacrées &quot; .
-
-Il a dit: &quot; Oui, nous faisons ce que Dieu veut &quot; .
-
-J'ai dit, &quot; Où ai-je su que vous faisiez la volonté de Dieu sur Terre &quot; .
-
-Il a dit: &quot; De la charia de Moïse, c'est la parole de Dieu et la volonté de Dieu à nous &quot; .
-
-J'ai dit: &quot; Quel est votre concept de charia? &quot;
-
-Il a dit: &quot; La charia est les lois et les dispositions que Dieu a imposées pour gouverner la terre, qui est immortelle et éternelle. &quot;
-
-J'ai dit: &quot; Son éternité réside en la prenant ou en la laissant &quot; .
-
-Il a dit: &quot; Prenez-le &quot; .
-
-J'ai dit: &quot; Vous utilisez la loi du but qui justifie les moyens, pas dans le concept de charia tautoire. &quot;
-
-Il a dit: &quot; Non, c'est le noyau de la Musa Shariah &quot; .
-
-J'ai dit: &quot; Si le but est contraire à la charia, nous le prendrons ou non &quot; .
-
-Il a dit: &quot; Il n'y a pas de cibles qui contreviennent à la charia, dont le but est d'atteindre le royaume de Dieu, et de quelle façon nous marchons pour atteindre le royaume de Dieu est le crucifix de la charia. &quot;
-
-J'ai dit: &quot; Vous suivez Mekavili et non Dieu Almah &quot; .
-
-Rire.
-
-Il a dit: &quot; Si le but est noble, les moyens de toute sorte ou jugement sont nobles &quot; .
-
-J'ai dit: &quot; Aucun moyen noble à la fin si les moyens ne sont pas nobles, ce qui est mal est invalide. &quot;
-
-J'ai ensuite dit: &quot; Les dix commandements sont faits du public et ne leur sont pas consacrés dans la charia, ne me tuez pas, ne me méprisez pas, ne mentez pas. Non, non, non, non, non. Si vous prenez la fin et le faites comme un moyen d'atteindre la charia, vous avez détruit la charia et désobéi à sa maison. &quot;
-
-Par exemple, des rabbins et des intellectuels juifs sont en compétition pour le voyage d'Esther?
-
-Qui n'a jamais mentionné la parole de Dieu une fois pour toutes, et avec ses positions et ses actions contraires à l'essence de la Musa sharia, y compris la vie et l'adultère, est encore un voyage sacré en lequel vous croyez, croyez-vous au voyage d'Esther M. Zimond?
-
-M. Zimund, ferme-la un peu.
-
-Il a dit: &quot; L'autre fait ce que nous faisons &quot; .
-
-J'ai dit : &quot; Même si l'autre est destiné aux musulmans ou aux chrétiens ou à d'autres, ce n'est ni un argument ni une justification pour faire l'effort de Dieu et réclamer cela pour l'amour de Dieu?
-
-M. Zimund a souri.
-
-Il a dit, &quot; Qu'est-ce que la corruption dans les rayons ? Si vous voulez dire se pousser mutuellement, c'est l'acte de Dieu &quot; .
-
-J'ai dit : « Non, monsieur, ce n'est pas l'acte de Dieu que, comme je l'ai dit, vous avez pris un moyen de prétendre faussement que vous enquêtez sur la volonté de Dieu. &quot;
-
-Puis je lui ai dit, &quot; et il veut le mal Dieu, monsieur &quot; .
-
-Dieu paie le spoiler pour le bien, paie le plus juste, c'est le concept de paiement, si vous voulez dire paiement divin, ne pas pousser sous la table, et je ris.
-
-Il a dit: &quot; Quelque chose en soi est bon, permettant la parole de Dieu beaucoup, même si c'est mal &quot; .
-
-J'ai dit : "Nous prenons le contrôle du Seigneur...
-
-Et revenons à l'histoire d'Adam sur le voyage de formation ou la galerie, la question de M. Zimond ?
-
-Quel est l'avertissement de Dieu d'Adam quand il entre au ciel & quot; .
-
-Il a dit: &quot; Dieu a dit Ladam ne mange pas de l'arbre &quot; .
-
-J'ai dit: &quot; Quel arbre est &quot; .
-
-Il a dit: &quot; Il n'est pas important d'avertir &quot; .
-
-J'ai dit: &quot; Oui, cela n'a pas d'importance pour l'arbre, ni pour l'avertir, et pourtant cet avertissement est de manger du sang, Adam fait le mal ou le bien. &quot;
-
-Il a dit: &quot; Oui mal &quot; .
-
-J'ai dit: &quot; Dieu l'ordonne &quot; .
-
-Il a dit : "Non, il l'a prévenu." &quot;
-
-J'ai dit: Qu'est-ce que l'argument d'Adam de manger de l'arbre & quot; .
-
-Il a dit: &quot; les souhaits de Satan il n'est pas mort &quot; .
-
-J'ai dit: &quot; Le même sang de complaisance pour l'immortalité coïncidait avec ce que le diable lui a donné &quot; .
-
-Il a dit: &quot; Oui &quot; .
-
-J'ai dit: &quot; immortalité pour le mal ou le bien &quot; .
-
-Il a dit: &quot; Good &quot; .
-
-J'ai dit: &quot; et les moyens de désobéissance de Dieu &quot; .
-
-Il a dit: &quot; Oui &quot; .
-
-J'ai dit: &quot; Et Lucille, dont le but est nul et vide, est la désobéissance &quot; .
-
-Il a dit: &quot; Oui &quot; .
-
-J'ai dit: &quot; Le but est d'être atteint par Dieu et par le diable &quot; .
-
-Il a dit: &quot; Oui, ils savent tous les deux que, pas d'éternité à manger, toute douleur dans le bâton &quot; .
-
-J'ai dit: &quot; Qui a été pris dans un strip-teaseur &quot; .
-
-Il a dit: &quot; Adam &quot; .
-
-J'ai dit: &quot; Voici la règle de la sagesse, si le but de l'immortalité est bon, et son intransigeance est mal, quel but justifie le moyen &quot;?
-
-M. Zimund a été silencieux mais avec son silence.
-
-Souriez, puis il s'est assis sur le bureau pour décrocher le téléphone.
-
-Il a dit: &quot; Ce n'est jamais assez quelques minutes avec M. Demkor, un autre jour Helen a arrangé les choses &quot; .
-
-Il m'a ensuite regardé et a dit, &quot; M. Medcour, je voudrais en voir plus de votre point de vue &quot; .
-
-J'ai dit: &quot; Le concept de but justifie les moyens totalement contraires à la charia musulmane et ses textes évidents, et si nous considérons le concept de la nature du Royaume de Dieu comme vous croyez, &quot; ?
-
-Les moyens ne seront jamais de désobéir au propriétaire du Royaume, de faire ce qu'il hait, de former son royaume, comment son royaume est et comment il est attribué à lui comme une sorte de diversion à Dieu et peuple & quot; .
-
-Si nous supposons que dans le royaume de Dieu est bon, le bien n'est pas fondé sur le mal ou le mal, que l'idée de l'immortalité est l'idée du royaume de Dieu, et Dieu sait et le diable sait que ce n'est ni le royaume de Dieu ni le Seigneur, et le royaume de Dieu ne sera pas dans une terre délirante, même si son chef pense que c'est un œil de Dieu, que le royaume de Dieu n'est pas fait par le royaume de Dieu.
-
-Il a dit: «Comment mettre chrétiens et chrétiens en une seule capacité?»
-
-J'ai dit, et je cite les chrétiens que Jésus est le fils de Dieu, et comme Dieu est blasphématoire, vous dites que vous êtes les fils de Dieu et son peuple élu sans tous les peuples, comme Christ Bin Dieu Donna pour tous ses prophètes et ses désordres, et que le royaume céleste de Dieu dit qu'il est trop peu profond pour Dieu, et qu'ils sont tous deux attachés à Dieu, M. Zimond, comment Adam revient-il au ciel? &quot;
-
-Comment se fait-il que vos ancêtres reviennent à elle si vous cherchez sa résidence ou si vous l'installez ? Même si nous disons que la Torah est loin de fausser, la révolution avec ses nombreux scripts va à l'encontre des tribunaux, en violation de votre royaume et ce que nous croyons est l'ordre et le dessein de Dieu.
-
-L'écriture de la bonté, son acte, son édition et le suivi de la parole de Dieu est l'équilibre de la charia, qui est bon, et vous justifiez les mauvais moyens aux yeux de Dieu pour le dessein que vous l'appelez à Dieu, prier pour son bien et ensuite à Dieu?
-
-La radio dit.
-
-(apprendre à faire le bien, demander justice, sauver le parachute, défendre l'orphelin, aider la veuve) et dans les ceintures dire, "Arrêtez le mal, faites le bien, demandez une grande sécurité derrière elle", ici, sourire Zemend et dire: &quot; Pensez-vous que la Torah est pervertie &quot; .
-
-J'ai dit: &quot; Nous venons de la Torah maintenant, et ma croyance ne sert pas le débat &quot; .
-
-J'ai cité et dit: &quot; Attari, la volonté de David La Suleiman sur sa mort &quot; .
-
-Il riait et disait : "Tu me connais."
-
-J'ai ri et j'ai dit: &quot; Sur le premier roi voyage &quot; .
-
-Il a dit : &quot; Je vais tout le chemin vers la terre, serrer et être un homme, préserver les rites de Dieu, tandis qu'il marche dans ses voies et préserve ses honneurs, commandements, jugements et témoignages comme écrit dans la loi de Moïse pour réussir. &quot;
-
-Quel chemin vers Dieu, Selik Suleiman, est-il marié, païen, et l'esclave d'Assnam, comme vous le dites, vos courants?
-
-M. Zimund veut simuler le royaume de Dieu, qui appartenait à Shadow et Süleyman.
-
-Il a regardé et ne voulait pas commenter.
-
-Il a dit: &quot; Je suis avec vous &quot; .
-
-J'ai dit, &quot; Un modèle plus clair de domination de la terre du Royaume de Salomon?
-
-Le royaume de Dieu est-il toujours après à cause de sa désobéissance?
-
-Demandez-lui beaucoup, M. Zimond ?
-
-Et où sont ces questions avec d'autres questions?
-
-Quand la Torah est tombée, M. Zimund, quand j'ai perdu, quand j'ai réécrit, nous parlons de centaines d'années &quot; .
-
-Il a dit: « &quot; Je n'ai jamais pensé, M. Medcour, que nous étions venus jusqu'ici. &quot;
-
-Et rire.
-
-Puis il a dit: &quot; J'étais ici pour vous rencontrer pendant 10 minutes &quot; .
-
-J'ai dit: &quot; Lehlane est sur dix minutes. Viens jusqu'à ce que je sorte de la réunion, mais maintenant je sors d'Helen pour qu'elle ne vienne pas lui parler au téléphone. &quot;
-
-Il a ensuite dit: &quot; Vous m'avez donné un concept de l'histoire d'Adam à qui je n'ai pas prêté attention, bien que je pensais moi-même que j'en étais bien conscient, et on m'a donné un concept plus large et complet chez Daoud et Süleyman et les questions qu'elle posait, et franchement de ma part, vous avez besoin de plus de réflexion et de perspicacité, mais s'il vous plaît, M. Medcour, quel est le but de l'histoire d'Adam, mais les nombreuses histoires dans la Torah, qui est une histoire humaine des Juifs depuis la création, attend roi fidèle.
-
-J'ai dit: &quot; Les histoires tat n'appartiennent pas aux Juifs, M. Zimund, sont humaines. &quot;
-
-Et votre monopole sacré n'est pas très différent du monopole du sanctuaire d'Al Saud !
-
-Puis j'ai dit: &quot; Nous revenons à l'histoire et à la Bible, Monsieur, que le nom des Juifs comme vous avez choisi n'a pas encore connu beaucoup plus, M. Zimend, quand le Royaume de Salomon s'est séparé après sa mort &quot;?
-
-Et la formation voyage tout autour de l'humanité, pas les Juifs, l'histoire de la création, l'histoire du sang et des descendants de toute l'humanité, pas les Juifs, même l'histoire de Noé et Ibrahim, une histoire d'humanité, pas les Juifs?
-
-Et je vous dis, beaucoup d'histoires de sermons, M. Zimund, que quand Dieu coupe l'histoire de la création dans la Torah et le Coran, il coupe pour sermons et considération, pensées et pensées, preuve de son existence et son Journal, il doute, M. Zimond...
-
-Il a dit: &quot; Non &quot; .
-
-J'ai dit : &quot; Dieu a coupé l'histoire d'Adam et d'autres prophètes de Dieu afin que nous sachions la vérité de notre présence sur Terre, et que cet astéroïde est ce qui est le voyage et le chemin de notre destin et puis en sortir, peu importe combien d'heures nous vivons à bord, combien d'heures nous courons, même la taille de l'âge ou de la corruption que nous répandons, tout le but d'une histoire de sang ne mange pas, puis se réveille.
-
-Le but, Monsieur, qu'il pensait être sa charité, l'a conduit à descendre du ciel, pas de tout prophète juste, comment il serait en contravention des ordres de Dieu, comment le sens serait de faire ce qu'il avait fini, et sans un texte étonnant, ne pas manger, et avec le pardon et la miséricorde de Dieu, le châtiment était qu'il était venu du ciel, et que nous avions notre maison dans ce pays mangé, descendant, avec ses bénédictions, avec ses bénédictions, avec ses bénédictions, avec ses bénédictions, avec ses bénédictions, avec ses bénédictions, avec ses bénédictions, avec ses bénédictions, avec ses bénédictions, et ses bénédictions, et ses bénédictions, et son cœur.
-
-L'illusion de l'illusion leur a donné le même sang dans l'éternité et nos âmes dans leur sainteté, souhaits et éternité, y compris le souhait du royaume du Seigneur ! Alors l'impossible diable est sur nous pour gagner, bannir, posséder, espérer et faire le mal par Dieu, et par le mal nous allons créer et construire le royaume de Dieu, comme ils ont inspiré son immortalité et de manger.
-
-Si vous n'avez pas de souhait, c'est dur pour le diable de travailler avec vous, et si vous n'avez pas de souhait, il essaie de vous faire un vœu, jusqu'à ce qu'il vous en sorte, ce sont les vraies excuses qui vous protègent de l'atterrissage à nouveau, mais pas du ciel, mais en enfer, mais si vous avez fini et que votre destin vous prévaudra, et dans le paradis de notre père, pas d'avertissements.
-
-Le but de l'histoire est également loin du fait que Dieu a créé la création, entre les sujets de la théorie évolutionnaire, loin des opinions philosophiques et religieuses sur ce qu'est et pourquoi la création, ainsi que de l'accord entre musulmans et juifs de la solitude de Dieu, et du cas du café, de l'acier et du karma aux chrétiens.
-
-Il y a une université commune de pensée philosophique et religieuse, mais un collectionneur commun de tous les Adams qu'ils sont humains et que l'humanité doit respecter et aimer, et les âges doivent être répandus, si nous excluons les vues de ceux qui ne croient pas en Dieu, les elfes dans le pays, et ceux dans les villes, les facteurs communs dans la cause de la création, la cause de l'existence et de l'affliction, la cause de la désobéissance et la cause de la punition.
-
-Zimund se tenait autour et me regardait.
-
-Il a dit: &quot; Ne portez pas votre café et suivez-moi &quot; .
-
-Souris.
-
-J'ai dit: &quot; Tenez votre croix et suivez-moi &quot; .
-
-Combien de ce beau concept libre des explications des gens voulait que Jésus endure tous les durs et fatigués pour l'amour de Dieu, l'honnêteté et la loyauté, faisant une croix et portant les abrutis?
-
-M. Zimund a ri.
-
-Il a dit: &quot; Je ne vous ai pas dit que vous avez la capacité d'accélérer Vanna &quot; .
-
-J'ai dit: &quot; Tenez votre café et suivez-moi, et ici vous faites un mot spontané un grand cas, vous allez tenir les chrétiens pour nous haïr, continuer à rire, tenir votre café et me suivre, alors! &quot;
-
-J'ai dit: &quot; Oui, il a porté Ximand Kobe et est allé au parc du reste à côté de la fenêtre et l'a suivi &quot; .
-
-Il a dit: &quot; Je pense que c'est mieux ici, parce que notre réunion sur le Bureau n'est pas confortable &quot; .
-
-J'ai souri et dit: &quot; Merci, je n'aime pas adhérer aux formalités &quot; .
-
-Il a regardé Zemind voulait dire quelque chose et je ne sais pas ce qu'il a empêché, mais il est revenu et a dit: &quot; Le comité et le feu, il l'a répété deux fois mais sans regarder &quot; .
-
-Il s'est ensuite tourné vers moi et m'a dit: Y a-t-il un paradis et un feu, ou le destin de tous est l'abîme. &quot;
-
-J'ai dit: &quot; Dans la Torah, il n'y a aucun compte, aucun comité ou incendie, et tout le monde est assuré et forcé dans l'abîme. &quot;
-
-J'ai souri et j'ai dit: «La parole est venue comme dans le Coran, oui l'abîme, mais pour ceux dont la face est sa mère, et l'identité que nous avons est le feu, pensez-vous, Monsieur Zimond, que Moïse rencontre le sort de Pharaon?»
-
-Il a considéré et dit: &quot; Il n'est pas juste d'être égal &quot; .
-
-J'ai dit: &quot; Tous ses bons noms sont la justice. N'importe quel royaume de ce vivant, et toutes les morts dans l'abîme, leur bien-être et leurs spoilers en un seul lieu, ils n'ont pas l'intention de faire ses propres yeux, l'émancipation pour lui-même, et sa parole égale à la branche tadjienne, avec le bâton, le dissuasif, les poignards de Dieu, le temple des brebis et le jet.
-
-M. Taisez-vous tellement,
-
-Il dit: Ils ont encore un certain retour, comment Moïse finit-il mort et ne revient-il pas?
-
-J'ai dit: &quot; Certainement, ou nous n'étions pas conscients de la réalité de l'existence et de la masculinité, les anciens Egyptiens croyaient à la résurrection beaucoup plus tôt et ils croyaient au récit, et même énuméraient l'énormité de leur argent et de leur cœur. Il était important, comme les 10 commandements, si cela n'augmentait pas.
-
-Il a dit: &quot; Hakam Al Hakim, un signe historique de Dieu &apos; existence et message &quot; .
-
-C'est ici que Ximonde sourit.
-
-Il a dit: &quot; Donnez-moi un exemple, M. Madakor &quot; .
-
-J'ai dit, &quot; Les fervents ont dédié l'idée que la mort n'est pas une fin absolue, c'est une vie d'éternité à ceux qui possèdent une bonne œuvre, et des mots les plus célèbres de paix à vous, grand Dieu, je suis venu à vous, et je n'ai jamais rien fait entre mes mains.
-
-Pour le début de ce texte, c'est ce que Dieu veut, ce texte a été trouvé avant Moïse, Issa et Mehmet... et sans sourire sur les morts.
-
-J'ai dit: &quot; Je sais que vous lisez ce livre et même contesté beaucoup de conversation qui est profonde ou délicatement débattue sur les murs des décharges, instituts et palais &quot; .
-
-M. Zimund a regardé son toit et sa peinture soigneusement peinte, en disant quel pouls d'une pierre pendant des milliers d'années, même après ces milliers d'années, vous trouvez le pouls sage et faire craquer les cœurs et les esprits sourire.
-
-Il regarda un morceau de vieille pierre sur l'étagère de son bureau profond et me regarda sourire avec shusha.
-
-Il a dit : "M. Medakor, je ne veux pas vous enlever votre lien...
-
-J'ai dit: &quot; La Torah, la Bible et le Coran sont remplis de tels concepts et de tels textes que ceux qui sont arrivés à l'âge de tous les Messagers, nous sommes ici dans un test que nous sommes ici sur un chemin qui finit par être vivants pour mourir et mourir pour la vie éternelle, où est le vrai royaume de Dieu. &quot;
-
-Dans la Torah dans un voyage radioactif il dit.
-
-"Dieu existe dans la religion du peuple et est le maître de la justice."
-
-Volonté parce que le jour de Dieu est proche et il dit.
-
-"Le jour de Dieu est si grand et si terrifiant" et alors le mot "debt" est un mot plein de l'ancienne alliance, qui est un hébreu.
-
-Dit en voyage universitaire;
-
-"Dieu apporte toute œuvre au dinosaure sur tout caché, bon ou mauvais, et dit dans le voyage des ceintures:
-
-Dieu a déjoué son trône de justice, et il condamne la justice du peuple avec intégrité, comme l'a déclaré Amos et me décrit aujourd'hui comme étant.
-
-Toutes ces choses décrivent le jour de la religion et l'accomplissement de la justice de Dieu.
-
-Comme dit Aria.
-
-"Vive ta mort, fais les corps et dis "Daniel" sur son voyage:
-
-Et beaucoup d'adversaires sur la terre, ceux-ci à la vie éternelle, et ce mépris éternel, vous ou M. Netanyahu?
-
-C'est là que Ximond s'est arrêté et a commencé à entrer dans son grand bureau, mettant une de ses mains derrière son dos et l'autre dans son comité, Harda à nouveau.
-
-Il a ensuite dit: &quot; Ces questions doivent rester longtemps devant elles, afin de réaliser de grands messages, à travers lesquels il pourrait penser à un fait qui pourrait sembler absent, mais qu'il existe et clair, qu'il y a un but et un but pour ce qui constitue la création et l'humanité &quot; .
-
-J'ai dit: &quot; Oui en effet &quot; .
-
-Il a dit: &quot; L'idée du but de la création semble difficile en termes de reconnaissance mentale, mais le but de la création lui facilite &quot; .
-
-Mais il y a une question, Monsieur Mudcor, pourquoi une telle discussion n'a pas lieu sans but, juste à droite et à droite, pourquoi nous essayons de gagner la défaite, et nous sommes impatients de le dire clairement. &quot; Pourquoi ne pas nous rencontrer comme ça, vous et moi parlons, discutons, revoyons le texte et l'histoire, et nous pensons juste à la création de Dieu et ce qu'il veut ?
-
-J'ai dit: &quot; Le problème réside dans la notion de triomphe et de défaite, que la notion de défaite ou d'extase de la victoire est l'un des obstacles qui empêchent le cœur de suivre la droite, ou même sa volonté, faisant de l'esprit une créature fanatique de l'identité, l'empêchant de connaître la vérité qui est au cœur de son existence.
-
-Notre débat est arrivé à un point, mal organisé ou même réfléchi de sa nature, qu'il n'a pas de calendrier, d'éléments ou de sujet, sans frapper ni même suivre, mais je ne m'attendais jamais à rester avec vous tant d'heures, sachant que nous avons rencontré des minutes et que nous étions ici pour travailler. Croyez-nous autant que nous avons organisé cette réunion?
-
-Zimond a ri et s'est approché en regardant la fenêtre et est ensuite allé à son bureau ramasser le téléphone.
-
-Helene a dit: &quot; et raccrocher &quot; .
-
-Deux secondes plus tard, Helen était présente. &quot;
-
-Il a dit: &quot; Pouvons-nous passer à mon propre coin &quot; .
-
-Elle a dit: &quot; Il n'y a pas de pluie mais le vent est sévère, et je ne le trouve pas approprié &quot; .
-
-Alors tu l'aimes plus demain matin, et tu me regardes comme une merveille.
-
-Elle a dit: &quot; Avez-vous encore le temps?
-
-M. Zimond a ri et a dit: &quot; Oui beaucoup de temps &quot; .
-
-Puis il a dit: &quot; C'est bon. Dites-leur de préparer ma voiture &quot; .
-
-Helen aime toujours me regarder et regarder M. Zimund, et puis elle est sortie avec un sourire de Zimund.
-
-J'ai dit: &quot; Oui, c'est dans mon esprit que nous allons nous asseoir à sa place préférée &quot; .
-
-Il est descendu avec lui et dans le hall, il y avait Frederick, Helen et deux autres hommes.
-
-Il a dit: &quot; L'un d'eux, la clé... lui a donné la clé et a fait référence à tout le monde en allant &quot; .
-
-Je suis sorti avec lui, et si j'avais une Jaguar ancienne, mais elle était debout avec un gant intouchable comme M. Zimund était doré.
-
-Il a dit: &quot; Aller de l'avant &quot; .
-
-J'ai dit: &quot; J'ai oublié mon plan &quot; .
-
-Il a dit: &quot; C'est bon que vous n'ayez pas besoin de &quot; .
-
-Je suis monté à côté de lui, Helen et les deux hommes sont sortis avec Fredrich pour voir ce qui se passait, et les deux hommes regardent la voiture et regardez Helen, le regardent avec des signes de puzzle et d'admiration, Zemend est allé tranquillement.
-
-Il m'a dit: &quot; Je voudrais partager un endroit spécial avec mon cœur, dans lequel nous nous asseyons, mangeons quelque chose et poursuivons notre conversation &quot; .
-
-Je regarde ma montre et regarde encore, j'ai plus de sept ans, ça fait plus de quatre heures avec M. Zimond, sans savoir et sans savoir...
-
-Dans la voiture, le gars a commencé une conversation privée.
-
-Il a dit: &quot; Je n'ai pas eu une telle session, ni j'ai eu une telle discussion en un temps, mais jamais dans ma vie n'a un tel dialogue, cela peut être arrivé entre moi et moi quand je trouve un texte qui fait bouger mon esprit, demander et regarder. &quot;
-
-Alors suivez.
-
-Mes garçons se soucient de leur propre vie, ils ont tous leur propre travail, et je suis aussi occupé au travail et aux voyages. &quot;
-
-Il me semblait que ça se passait tout seul.
-
-Il a ensuite dit : "M. Medakor, vous savez que je n'ai pas conduit cette voiture depuis des années. Je ne me souviens pas combien, ici je comprends pourquoi les deux hommes nous ont regardés avec sensation. &quot;
-
-Il m'a dit: «Quand j'ai touché mon volant, j'étais de retour dans des années, comme pour la première fois mon père m'a appris à conduire, le mouvement du temps, l'émerveillement d'Ahmadi, je remarque, le plus de temps je reçois, le plus de temps, le temps que personne n'attend, personne ne sait et ne veut connaître vos plans, ce que j'ai fait, et que faire, juste le temps de courir silencieux, ne veut pas vous voir, et nous ne le regardons pas, et nous ne l'entendons pas, et nous ne l'entendons pas, et nous ne l'entendons pas, et nous ne l'entendons pas, je lui dis de lui dire de ne rien dire.
-
-J'ai dit: &quot; Oui, et je suis heureux de le faire. &quot;
-
-Il a dit: &quot; Au plus jeune âge de mes enfants, vivant, est un homme d'affaires qui rétablit mon scénario, en cherchant de l'argent, a une compagnie pétrolière et ne le voit qu'accidentellement, et la différence entre nous est fondamentale, car à son âge j'ai beaucoup lu et lu et pris soin de la charia, et il ne le fait pas et il ne se soucie pas de la maison juive.
-
-Je l'ai laissé prendre son temps.
-
-Puis il a dit: &quot; Avec un rire sarcastique il conduit sa voiture, comme un enfant, et comme je sors de l'aéroport avec Frederick, je n'ai pas regardé la route ou ses caractéristiques, juste écouter et me dire ce que plus tard &quot; .
-
-Quelle heure est-il, une créature est &quot; .
-
-J'ai dit: &quot; C'est une question pour moi, ou très récente. &quot;
-
-Il a dit: &quot; Les deux Ahmadi, si le temps était le tournant du mouvement de cordon, ce n'était pas avant la création des cordons, comme le dit la science, alors le même temps a le temps de commencer, et qui a le commencement qui a la fin du temps meurt &quot; .
-
-J'ai dit: &quot; On dit que la mort elle-même est en train de mourir sous la forme d'un ketch, en ordonnant à Dieu de la massacrer, où est l'éternité, et ici c'est nécessaire, et c'est une pensée très élégante, mais en même temps elle répond à l'enthousiasme des questions que nous avons eues, une réponse profonde et concise que tout a sa fin. &quot;
-
-La question, M. Zimund, est que ce monde est éternel, socrates disent que vous ne descendez pas deux fois, parce que la nature de la rivière libre est toujours renouvelée et vous pensez que quand il descend ou boit de lui, c'est la même rivière, la même eau et le fait que sinon, la taille minimale du temps, et si sa taille est vanité, le minimum se termine avec le temps. &quot;
-
-Il a dit: &quot; Certainement si le mot est correct &quot; .
-
-J'ai dit, &quot; Ce qui la ment, mais dire que le temps est mort est mis en évidence &quot; .
-
-Il a dit: &quot; Comment &quot; .
-
-J'ai dit: &quot; Le temps est un mouvement et le mouvement doit être fait de Skon, et le rôle et le séquençage est à aucune fin. Ceci est contraire à l'esprit. Chaque mouvement qui doit être maintenu en vie et la sévérité du temps est la preuve de la proximité des silos &quot; .
-
-Comme je l'ai dit, monsieur, le temps est né du mouvement astronomique, et il doit être fini.
-
-Regarde-moi.
-
-Il a dit: &quot; Smile Je conduis maintenant la voiture et le marché de Dieu temps &quot; .
-
-J'ai dit: La sécurité de &quot; doit être prise dans les deux &quot; .
-
-Il sourit et dit: &quot; Soit le moyen de sécurité pour la voiture est la ceinture de sécurité et l'attention pour la route, et je n'aime pas ce que vous me faites. &quot;
-
-Et rire.
-
-Il a ensuite dit: &quot; Quel moyen de sécurité de temps &quot; .
-
-J'ai souri et j'ai dit : &quot; Soit ma conversation vous rend insensé, je dois arrêter &quot; .
-
-Rire.
-
-Il a dit: &quot; Il suffit de me dire les moyens de sécurité du temps &quot; .
-
-J'ai dit: &quot; La foi et l'extradition sont les moyens de sécurité du temps &quot; .
-
-Il a dit: &quot; Quelle foi est devoir, mais qu'est-ce que l'extradition &quot; .
-
-J'ai dit: &quot; Donnez à Dieu que le temps vient à vous ou à votre prochain, le pouvoir judiciaire et le destin, M. Zimund, la foi en Dieu, qui a besoin de savoir ce que Dieu veut, et de tenir sa loi, faire ce qui est fait, laisser ce qui est fait, ce qui est si dur, ce qui est la nécessité et ce qui est si possible dans la capacité des esclaves, puis de livrer et conduire à l'université &quot; .
-
-Il a dit: &quot; Qu'est-ce que la foi dans le Coran &quot; .
-
-J'ai dit: &quot; La foi en Dieu est celui qui n'a pas de partenaire, personne, personne, aucun fils, aucun homologue, la foi en ses anges, livres et ses mess, la foi en l'autre jour, la foi, la bonté, la douceur et l'amertume, c'est-à-dire notre foi, et nous sommes toutes nos fois, et notre foi diminue et nous m'avons déjà posé une question:
-
-Nous avons besoin de Ximend et il a dit: &quot; Nous devons discuter de ces concepts, mais nous approchons, nous parlons et nous complétons après nous sit &quot; .
-
-Il se tenait devant un endroit où il regardait le pied, et dès qu'il se tenait, trois hommes rapides, dont un homme qui approchait de l'âge de M. Zimond, m'ouvraient la porte, l'autre pour M. Zimund, mais le vieil homme se tenait devant la porte de M. Zimond.
-
-Je suis sorti de la voiture et je me suis arrêté, les deux vieux se sont serré les coudes, et ma théorie de parler entre eux était en hébreu, et mon but était de mettre l'homme entre les mains de Zemend, et ensuite mettre l'autre sur sa tête comme il suivait quelque chose.
-
-Il a dit: &quot; Un homme attend et Nadi Ali; Ahmad fait des progrès &quot; .
-
-Ahmed a dit: &quot; Mon invité d'Egypte &quot; .
-
-Il m'a ensuite dit: &quot; Ce Rabbi Esdras est un ami d'enfance &quot; .
-
-Souriez et sa vie s'étendit à sa main et me secoua.
-
-Il a dit: &quot; Hila Pak &quot; .
-
-Alors Ezra a regardé surpris M. Zimund comme lui dire, votre invité ?
-
-On est entrés ensemble, on dirait que c'est un restaurant, il y a des lumières, un vieux désastre calme.
-
-Tout autour de nous, il y a quelqu'un d'autre qui est venu accueillir l'épée, et tous embrassent la main de M. Zimond...
-
-J'ai senti que Zimund se retrouve ici, se retrouve avec ces gens, tout le monde admet ce qu'ils semblent être en présence de leur père spirituel, et du représentant de leur peuple...
-
-Rompez tout le monde, le puzzle et les conspirations sur le seul visage qui n'est pas parti.
-
-Il me regarde avec toute la glorieuse, passionnée, et l'anticipation, et il veut poser des questions à Zimund sur moi, l'a laissé de l'espace et l'a supplié d'aller aux toilettes, a pris ma veste, et un petit oiseau à une jeune fille qui m'a emmené aux toilettes...
-
-Je laisse Azra satisfaire sa curiosité, et il peut guérir sa maîtresse, je m'en fous maintenant que j'ai oublié pourquoi je suis ici et quelles sont les raisons de la vraie interview du Zimbabwe, qui est comme ça...
-
-Je me tenais devant la femme, me regardant, le zèle des musulmans de l'Est, la tristesse de l'Est, l'Escouade de l'Est, sans la Lune de l'Est, pour éclairer ses lignes sombres, ici, assis avec l'un des planificateurs du monde!
-
-Il a dit, &quot; je cloue ces Juifs, que fais-je ici?
-
-J'ai ri, lavé ma main, ajusté ma chemise, et ma carte est sortie sur la table, mais les expressions d'un seul visage ont changé, s'est arrêtée quand je suis arrivé, et m'a encore accueilli...
-
-Il a dit: « &quot; Je sais ce que M. Zimund mange. Puis-je dire ce qu'elle mange &quot; .
-
-J'ai dit: &quot; Je sens le poisson &quot; .
-
-Il a dit: &quot; Oui, ce restaurant offre seulement poisson &quot; .
-
-J'ai dit : "Bien si c'est du poisson, je te le laisse."
-
-Il a ri et dit: &quot; complet &quot; .
-
-"Le plus important, c'est d'être un poisson innocent qui n'est pas sorti samedi."
-
-M. Zimund s'est moqué d'Ezra, a mis sa main sur mon épaule et a recommandé notre nourriture...
-
-Un homme est venu avec une assiette de fruits, deux bouteilles d'eau, deux tasses et a commencé à diriger la table.
-
-Zimund a dit: &quot; Vous savez, j'ai commencé cet endroit il y a 50 ans &quot; .
-
-Je lui ai souri, et je suis passionnée d'entendre parler de moi et de tant d'inconnus.
-
-Il a dit, "Oui, j'ai beaucoup souffert et j'ai beaucoup travaillé jusqu'ici, et malheureusement je travaille encore...
-
-J'ai dit, "Tu ne peux pas arrêter."
-
-Rire.
-
-Il a dit: &quot; Oui, j'ai un message à faire &quot; .
-
-Je ne lui ai pas demandé la nature du message et comment elle l'a fait.
-
-Alors continue.
-
-&quot; Mais quand nous avons commencé la discussion ensemble, je n'ai pas prêté beaucoup d'attention au temps, mes moments préférés sont surtout de venir ici, ou aller dans ma cellule avec un livre dans la station ou d'autres stations, ces choses que je fais pour moi-même &quot; et rire.
-
-Il a ensuite dit: &quot; J'ai une règle: le débat qui oublie le temps, et il ne me fait pas penser à une date de travail ou une entrevue je ne pars pas, ou les autres choses que je ne sais pas qui faire et pourquoi. &quot;
-
-Il a ensuite dit: &quot; Un cas pour qui et pourquoi un grand cas, dans lequel seuls les intellectuels et les médias sont intéressés par elle &quot; .
-
-J'ai dit: &quot; J'ai préparé mon esprit dans votre connaissance avant que vous vous rencontriez et cherchiez pour vous, mais j'ai trouvé que c'était vous qui cherchiez pour vous-même. &quot;
-
-Il a dit: &quot; Mais je sais tout sur vous &quot; .
-
-Souris.
-
-Il a dit, &quot; Mais pas tout, vous m'avez surpris, sachant tout ce qui signifie d'où et de quel département et ville je connais, votre père et vos frères, votre présence en Arabie Saoudite, et l'employeur en Egypte, tout ce que je connais &quot; .
-
-Et rire.
-
-Puis il a dit: &quot; Quand nous avons parlé, j'ai réalisé que vous n'étiez même pas intéressé par le pesnis ou dans une industrie de promotion, vous vous êtes trouvé avec moi, comme je me suis trouvé avec vous &quot; .
-
-J'ai dit: &quot; Malgré le travail acharné du Secrétariat, je n'aime pas le faire aussi avide, autant que j'aime la liberté et l'honnêteté, et je l'aime, et la poursuite est nécessaire, mais de mes mains et de mon esprit, pas de mon cœur, vivant avec M. Zimund, je crois en elle, et aussi longtemps que la recherche est débridée, non faussée, débridée, insouciante, implacable, et déplaisante, ma mère, insouciante, maladroite et maladroite, et ma vie volontairement remplie, et ma vie volonté, et ma passion pour les jours précédents.
-
-Bien qu'il nous révèle, nous essayons d'en échapper, comme notre père ou notre père, volontairement ou autrement, pour sourire à Zemind et il a dit: &quot; La vérité est une voie différente, mais elle reste vraie que nous en soyons convaincus ou non, la vérité fait partie intégrante de la réalité remplie de saignement et d'évasion &quot; .
-
-J'ai laissé Ximond prendre son temps dans les insignes, moi aussi, et après un temps que je ne réalise pas, j'ai entendu une secousse sortir de la profondeur de M. Zimund.
-
-Il a dit: &quot; Truth one &quot; .
-
-Il m'a regardé.
-
-Ahmad a dit: &quot; Est-ce que tout le monde est tenu de connaître la vérité &quot; .
-
-J'ai dit, &quot; Non, ou si le messager est envoyé, Dieu connaît la nature de sa création et la disparité de leurs esprits, envoie le messager avec eux, parce que peu importe la difficulté, il peut atteindre une partie de la droite.
-
-Dieu sait que sa création ne sera facilement garantie que par le fait que leurs esprits et leurs gains sont compatibles, et ces messagers ont soutenu des miracles, afin d'attirer l'humain à son club, ou quelqu'un qui croyait en Moïse s'ils avaient vu ces neuf miracles devant Pharaon, mais il y avait un doute, puis de couper la mer et de les nourrir de nous et de descendants.
-
-Et riez de moi.
-
-J'ai dit: &quot; Malgré la multitude de miracles devant leurs yeux, Moïse est parti depuis un certain temps, sucer Dieu et adorer le veau &quot; .
-
-Souriez Zemend et dit: &quot; Oui &quot; .
-
-Dans ses yeux, pourquoi Moïse comme exemple, je l'ai lu dans ses yeux.
-
-J'ai dit: &quot; Par Musa Ol n'était pas Noé et le navire, Ibrahim et Al-Nar, et puis par Ermiya, Issa et Mohammed, ils sont tous des signes de droit et des voies de vérité &quot; .
-
-Il m'a regardé différemment.
-
-Il a dit: &quot; Vous êtes intelligent, M. Medcore &quot; .
-
-Lorsque M. Medcour a dit: &quot; j'ai vérifié qu'il n'aime pas mes mots &quot; .
+Elle a dit : « Le Seigneur Christ dit : Je suis la vérité, le chemin et la vie. »
 
 J'ai souri.
 
-J'ai dit: &quot; Mon point est de le prendre ou de le laisser &quot; .
+J'ai dit : « Ici, nous entrerions sur un autre champ de bataille, qui peut me paraître contradictoire, entre le chemin, celui qui est sur le chemin et celui qui a quitté le chemin. » Elle a ri.
 
-Elle sourit et dit oui: &quot; L'importance du messager est qu'ils sont les moyens entre le créateur et la créature &quot; .
+Elle a dit : « La foi dans le Seigneur Christ vous donne le chemin, le bienfait du chemin et la fin du chemin. »
 
-J'ai dit : « Oui, et parfois, Dieu envoie Rasola de nouveau quand les gens l'oublient, ou le déforment, pour amener l'humanité de l'ignorance au royaume du royaume, de sorte que les gens n'auront pas de dispute après les messagers, que la foi de l'unification a été tellement déformée tout au long de l'histoire, que la vérité s'est transformée en légendes dans toutes les civilisations, qu'il y a des fils de Dieu, ou qui ne sont pas des dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de dieux, pas de cultes, pas de dieux, pas de prières, et ces prières, et ces prières, et prières, et prières, et prières, et prières, et prières, et prières.
+J'ai dit : « Oui, c'est vrai. Mais si nous méditons ses paroles, tissées au bord du chemin comme un signe qui guide, nous comprenons par elles ce qu'est la vérité, et nous marchons sur le chemin en cherchant à tâtons la vie éternelle. »
 
-C'est là que M. Zimond sourit et parle.
+Elle a regardé Frederick avec un sourire plein du désir d'en entendre davantage et a dit : « Les paroles du Christ sont claires pour le chemin, plus claires encore pour la vérité et plus complètes pour la vie. » Avec un sourire, j'ai dit : « Votre explication reste à la surface, et le sens est beau et vrai. »
 
-Il a dit: &quot; La loi de Moïse &quot; .
+Elle a dit : « Comment ? »
 
-J'ai dit: «Non Moïse, pas la charia, la différence entre la charia et la doctrine, que la foi Musa est la doctrine d'Abraham, Isaac, Yaqoub, Yusuf, Musa, Amazah, Mehmet et, surtout, Adam, Noé et Idris sont la solitude de Dieu, M. Zemend, et aucun partenaire, il ne change et ne change pas depuis Adam et avant la charia, c'est une charia, mais c'est un endroit où c'est une charia.
+J'ai dit : « Il ne voulait pas dire que l'on s'appuie sur ce monde, que l'on s'y établisse, que l'on s'y sente en sécurité ou que l'on reste sur le chemin. »
 
-Il a dit: &quot; Mm-hmm, comme quoi &quot; .
+« Il est un chemin incarné vers la vérité, pour que les gens marchent derrière lui. Il est le flambeau de ce chemin pour qui veut la lumière éternelle. Mais à sa mort, le flambeau s'est éteint, les chemins ont changé, les gens ont modifié les paroles qu'il avait prononcées, et le sens s'en est trouvé changé. Et pourtant, son chemin est la vie, si nous connaissions le chemin !? »
 
-J'ai dit: &quot; Pourquoi s'est-il passé la crête après la sortie et la mort et moses &quot; .
+« Mais, hélas, beaucoup ont quitté le chemin du Christ et ont inventé des chemins et des sentiers divers. Il disait même entre les lignes : Tu es sur un chemin qui finira. Il l'a montré clairement en disant que le Fils de l'homme n'a pas où reposer sa tête, et il nous a ainsi montré la vérité du chemin. Puis il a dit : Mon royaume n'est pas de ce monde, c'est-à-dire que ce monde n'est qu'un chemin vers son royaume. Ne vous occupez donc pas de planter votre royaume sur ce chemin… »
 
-Il a dit: &quot; Pour nous désobéir Dieu ne pas entrer en Terre Sainte &quot; .
+Un regard d'admiration de Helen.
 
-J'ai dit: «Quota; Dieu vous interdit d'entrer 40 ans, ce qui est permis. &quot;
+Elle a dit : « Le Seigneur Christ. »
 
-Rire.
+J'ai dit : « Oui. »
 
-Il a ensuite dit: &quot; Après la nourriture, les individus sont venus avec des plats de poissons et d'espèces &quot; .
+« N'a-t-il pas dit, madame : Mon royaume n'est pas de ce monde, ou n'est pas dans ce monde ? »
 
-M. Zimund n'a été placé devant qu'une seule section avec une scuza et quelques crevettes, et je suis devant la crevette, la tache, la barbe de mer et d'autres que je ne connais pas. J'ai regardé M. Ezra de loin.
+Helen s'est tue longuement, jusqu'à ce que
 
-J'ai dit: &quot; Tout cela est trop &quot; .
+Frederick dise : « Ne vous l'avais-je pas dit ? »
 
-Il a ri: &quot; Nous ne sommes pas juifs &quot; .
+Elle a dit : « Oui, oui, il faut que nous nous asseyions longuement ensemble. » Et elle a souri.
 
-Zemend a ri et ri et a continué à rire jusqu'à ce que le blé et le doute et même les soucis dans les seins soient terminés de nous tous.
+Puis elle a dit : « Vous devez vous reposer. Monsieur Zemand arrivera bientôt, et il ne sera avec vous que quelques minutes. Ensuite, il n'y aura plus que moi et le chemin. » Et elle a ri…
 
-Zimend m'a dit: &quot; Quel genre de cigare &quot; .
+Puis elle a dit à Frederick : « J'accompagne monsieur Madkour à sa villa. »
 
-J'ai dit: &quot; Marlboro Red, Gab Azra Barah et est revenu avec un can &quot; .
+Elle m'a accompagné à l'une des villas du grand complexe,
 
-J'ai dit: &quot; En moi-même, je n'ai pas fumé depuis des heures, j'ai plus de 9 heures. &quot;
+en disant : « Je vous laisse vous reposer, mais avec la promesse de prendre le café ensemble demain, si vous le voulez. »
 
-Zemind de devant moi a lavé sa main, allumé ma cigarette, comme après un poisson, il a déplacé le cerveau hors de sa place, a commencé le paresseux, m'a cassé dedans, et le sommeil m'a hanté, et Ezra est venu après moi.
+J'ai dit : « Oui, pourquoi pas ? Nous avons un jour et une nuit avant de rencontrer monsieur. »
 
-Il a dit: &quot; Je sais que cette habitude des Egyptiens est à moi aussi. Je le remercie. J'ai porté un balcon comme j'ai pris toute une drogue, poisson, cigarettes, et une tasse de thé est venue à Zemend et m'a regardé: &quot; C'est un épuisement de l'or &quot; .
+Elle a dit : « Oui, il arrive après-demain matin… »
+
+J'ai souri et j'ai hoché la tête. Helen est sortie. Je suis allé à la salle de bains, puis à la prière, puis au sommeil.
+
+Le lendemain matin, et pendant toute une journée, j'ai fait la connaissance de beaucoup de ceux qui travaillaient dans le complexe, comme j'en ai l'habitude, car j'aime cela. Je me suis lié avec nombre d'entre eux, des agents de sécurité, des agents d'entretien, des jardiniers et certains de ceux qui travaillaient à la cuisine, parmi lesquels Khaled, ce Palestinien de Jordanie,
+
+beau et pratiquant, chef de cuisine orientale du complexe. Nous avons beaucoup parlé, et je ne m'y attarderai pas ici, car cela se trouve dans mon livre Les Aventures d'un vendeur d'histoire. Je me suis assis quelques heures avec Helen, et nous avons parlé de philosophie, de religion, de civilisation, de l'Orient et de l'Occident. Je ne veux pas énumérer les sujets, car certains sont à venir…
+
+### Le jour de la rencontre
+
+Il était bientôt trois heures de l'après-midi. J'ai mis mes vêtements, et à chaque pièce j'essayais de faire venir monsieur Zemand à mon imagination. J'avais interrogé tous les employés à son sujet, et ils ne savaient rien de lui. Ses visites étaient rares. Il pouvait passer une année sans venir, et, même lorsqu'il était là, ce n'était que pour quelques jours. Il ne se mêlait à personne et ne parlait à personne. Même Roger, qui travaillait à la sécurité depuis plus de dix ans, ne lui avait pas parlé une seule fois. J'ai pris la sacoche avec les papiers de l'affaire, je suis sorti et j'ai trouvé une voiturette de golf électrique qui attendait. J'étais silencieux, et rien en moi ne bougeait, sinon les millions de cellules de mon esprit qui tournaient autour de cette première rencontre…
+
+Roger, le responsable de la sécurité, a remarqué ma tension en conduisant la voiturette.
+
+Il a dit : « Tout ira bien. »
+
+J'ai dit : « Oui, si Dieu le veut. »
+
+Nous sommes arrivés devant un bâtiment entièrement en verre bleu, peu élevé, de deux ou trois étages peut-être, avec un grand escalier menant à l'entrée. À la porte, dehors, j'ai trouvé Helen et Frederick qui attendaient.
+
+Je suis monté et je les ai salués d'un sourire. Ils m'ont répondu ensemble, et Fred m'a fait signe d'entrer. À ma droite, il y avait un escalier de bois. Helen est montée devant moi, vite malgré son âge. J'ai gravi l'escalier et je me suis retrouvé dans un grand hall.
+
+Helen a dit : « Je vous en prie. »
+
+Le hall était un grand bureau de verre, et devant la table il y avait deux chaises de métal garnies de cuir bleu. Helen m'a fait signe de m'asseoir sur l'une d'elles. Le bureau formait la façade du bâtiment de verre, d'où l'on voyait tout ce qui nous entourait. Je me suis assis et mes yeux ont parcouru la table : un écran d'ordinateur, à côté une pile de papiers, et une tasse de terre cuite blanche où était peinte en bleu une jeune fille tenant une plume…
+
+Helen m'a laissé, puis elle est revenue.
+
+Elle a dit : « Je vous en prie. »
+
+Avant de partir,
+
+je lui ai dit : « C'est votre bureau ? »
+
+Elle a dit : « Oui. »
+
+Je me suis levé et j'ai marché avec Helen dans un couloir qui semblait grand, jusqu'à ce qu'elle s'arrête devant une gigantesque porte de bois, pareille à un tronc d'arbre qui aurait éclaté à force d'être contenu et livré ce que son cœur cachait. Helen a frappé à la porte.
+
+Elle a dit : « Je vous en prie. »
+
+Je suis entré dans un bureau beaucoup plus grand que le premier. Devant moi se tenait un homme proche des quatre-vingt-dix ans, mince, le corps droit. Quand il s'est levé pour m'accueillir, il paraissait plein d'énergie malgré son âge. Il portait une chemise bleu ciel et un pantalon brun foncé, des vêtements simples, sans marque internationale ni autre. Si vous le voyiez dans la rue, vous penseriez que c'est l'un des employés d'une agence internationale de secours. Malgré l'argent et les biens qu'il possédait dans le monde entier, on voyait en lui la passion des livres et des idées qu'ils portent. Cela se voyait clairement à l'aménagement du bureau. Le meuble était d'un bois sombre qui semblait rouge tirant sur le brun. La pièce était très grande, et ses trois côtés, y compris celui de la porte, formaient une grande bibliothèque semblable aux vieux bureaux d'Oxford, chargée de nombreux livres anciens, au point que l'on respirait presque le parfum de l'histoire entre ses rayons. Juste en face se trouvait la façade de verre du bâtiment, couverte d'un rideau de soie blanche. Le plafond était très haut et entièrement peint, avec un soin extrême, de La Fiancée juive du peintre Rembrandt.
+
+Il a dit : « Bonjour, soyez le bienvenu, monsieur Madkour. Enfin, nous nous rencontrons. »
+
+Il m'a fait signe de m'asseoir sur la chaise où il était assis, et il est allé à son fauteuil derrière le bureau…
+
+Helen était toujours debout. Puis monsieur Frederick est entré et a salué monsieur Zemand. Ils ont parlé tous deux à voix basse, il a posé une feuille et il est sorti. Monsieur Zemand a regardé Helen par-dessous ses lunettes…
+
+Elle m'a demandé : « Que voulez-vous boire ? »
+
+J'ai dit : « Un café turc. » Elle a souri.
+
+Puis monsieur lui a dit : « Et mon café. Et fermez la porte, je vous prie. »
+
+Helen est sortie et monsieur Zemand a ôté ses lunettes, après avoir lu la feuille que Frederick avait posée devant lui. Il ressemble beaucoup aux gens de l'Orient : la peau couleur de blé, des cheveux courts que le gris n'a pas encore entièrement gagnés, le visage rasé, sans moustache ni barbe. L'effet du temps ne se voyait pas beaucoup sur lui. Pendant qu'il lisait la feuille que Frederick avait posée devant lui, mes yeux parcouraient la pièce. Le bureau semblait une œuvre d'art remarquable, portant beaucoup de patrimoine et de pièces d'art historiques de toutes les civilisations de l'humanité. Au sol, de même, il y avait un tapis persan ancien. Et bien qu'il y eût un coin qui semblait moderne, un canapé américain près de la fenêtre, il était d'un cuir brodé avec soin où se voyait l'effet du temps.
+
+Même la table de réunion était du même bois que son bureau. J'étais dans un lieu où j'aurais aimé examiner chaque pièce et lire chaque livre…
+
+Zemand m'a regardé par-dessus ses lunettes, après m'avoir trouvé perdu dans son ermitage, et a dit : « J'espère et je souhaite que vous soyez heureux ici avec nous, monsieur Madkour. Vos demandes seront satisfaites. »
+
+J'ai dit : « Oui. Personne n'y a manqué, bien au contraire. »
+
+Monsieur Zemand s'est redressé dans son fauteuil, a ouvert une boîte de bois et m'a invité à prendre un cigare. J'ai souri et j'ai dit : « Je ne vous incommoderai pas en fumant. Je sais que vous n'aimez pas la fumée. »
+
+Il a eu un sourire où ses dents du fond ne se sont pas montrées.
+
+Il a dit : « Ce n'est rien. Si vous le voulez, il est à vous. »
+
+Il m'a donné le cigare et je l'ai remercié.
+
+Il a dit : « Comment s'est passé votre voyage ? »
+
+J'ai dit : « Bien, tout va pour le mieux. »
+
+Puis il a enchaîné par une question étrange : « Comment va l'Orient ? »
+
+J'ai souri et j'ai dit : « L'esprit de Dieu est toujours en Orient. »
+
+Là, il a souri jusqu'à montrer ses dents du fond.
+
+Il a dit : « L'esprit de Dieu ne sera jamais absent du monde entier, et de l'Orient en particulier. »
+
+J'ai dit : « Oui. Dieu S'est révélé en Orient, la lumière de Dieu est en Orient et la parole de Dieu est en Orient. »
+
+Le regard de monsieur Zemand était plein de questions.
+
+Il a dit : « Oui, vous avez raison. Je sais que vous travaillez dans le royaume des Al Saoud. Y êtes-vous à l'aise ? »
+
+J'ai dit : « Oui, même si je n'aime pas la rigidité des esprits dans la péninsule Arabique et les vieilles idées monarchiques. »
+
+Il a dit : « Dans la Péninsule seulement ? »
+
+J'ai dit : « Dans tout l'Orient. »
+
+Il a ri et a dit : « Même parmi les juifs, beaucoup ont la mentalité du désert. »
+
+J'ai ri.
+
+J'ai dit spontanément, sans intention : « Nous sommes tous devenus un peuple à la nuque raide. »
+
+Il a regardé par-dessous ses lunettes, avec un sourire en alerte, en penchant le cou vers le bas,
+
+et a dit : « Chaque époque a sa direction, monsieur Madkour. »
+
+J'ai dit, en me reprenant pour qu'il comprenne mon point de vue : « L'humanité tout entière, monsieur Zemand, porte toutes sortes d'obstination, de moi et d'égocentrisme, et aussi beaucoup d'illusions. Rares sont les croyants. »
+
+Il a dit : « Êtes-vous croyant, monsieur Madkour ? »
+
+J'ai dit : « Je m'efforce, je m'applique et je ne ménage pas ma peine. »
+
+Il a dit : « La rigidité et l'obstination se trouvent dans toutes les religions, sous tous les climats, dans toutes les couleurs et toutes les langues. Tel est l'homme. »
+
+J'ai dit : « Et ils ne cessent de différer. »
+
+On a frappé à la porte. Helen est entrée avec une dame qui portait un plateau de bois avec les boissons. Elle a posé le café devant moi, puis celui de monsieur Zemand et deux verres d'eau, et elle est sortie. Helen était toujours debout.
+
+Monsieur Zemand lui a dit : « Avez-vous parlé avec monsieur Madkour ? »
+
+Elle a dit, avec un large sourire : « Oui, oui, une conversation qui m'a semblé très courte, bien qu'elle ait duré deux heures ou plus et qu'elle ait porté beaucoup de choses. » Elle le disait comme si elle disait à Zemand : c'est vous qui parlez avec lui maintenant, laissez-moi écouter !
+
+Monsieur a souri, mais il lui a fait signe et elle est sortie.
+
+Il a dit : « Vous faites l'admiration des gens ici. »
+
+J'ai dit : « Le cœur ouvert brise les barrières. »
+
+« Et faire connaissance sans but ni intérêt, simplement pour faire connaissance, est un bel acte humain. »
+
+Il a dit : « Oui, vous avez raison. »
+
+Il a dit : « Je vous en prie, votre café. »
+
+Il a pris son café.
+
+Il a dit : « Pensez-vous que les rapports avec les hommes se font par le cœur ou par la raison ? »
+
+J'ai dit : « Selon la nature du rapport. »
+
+« Je voudrais qu'ils soient tous du cœur, limpides et purs, mais ce n'est pas dans la nature humaine. Il y a une différence entre l'inné et l'acquis. Les messagers ont tous parlé aux gens avec leur cœur, avec leur crainte pour eux et leur amour pour eux. Même la raison, en cela, passait par la raison du cœur, qui est plus sincère, plus lumineuse et d'une loyauté plus parfaite. Cela est clair et manifeste dans les récits de tous les prophètes. »
+
+Il a souri et a dit : « Chez nous ou chez vous ? »
+
+J'ai dit : « Il n'y a absolument aucun désaccord sur l'essence du récit. Le livre de la Genèse raconte l'histoire comme si elle était la nôtre, à part quelques détails qui ne s'éloignent pas du but du récit. »
+
+Il a dit : « Vous avez lu la Genèse ? »
+
+J'ai souri.
+
+J'ai dit : « Oui, monsieur. J'ai lu tous les livres, et j'ai beaucoup voyagé avec eux, selon la volonté de Dieu et non selon l'appartenance. » Et j'ai ri.
+
+Il a dit : « Je sais que votre spécialité est la philosophie et non la théologie. »
+
+J'ai dit : « La philosophie sans théologie ne compte pas comme philosophie, car le plus important de ses sujets est la question éternelle : d'où, et vers où ? »
+
+« Et vous n'y trouverez de réponse claire et manifeste que par la voie royale, celle des messagers de Dieu. Le sujet le plus important de la philosophie est l'étude de l'ontologie, qui est liée à la preuve rationnelle de l'existence de Dieu. Et comme je l'ai dit, sans cette étude, rien ne mérite le nom de philosophie. Comme on dit chez nous : fixe d'abord le trône, puis grave-le. »
+
+Zemand a eu un sourire limpide,
+
+en disant : « Que veut dire : fixe d'abord le trône, puis grave-le !? »
+
+J'ai dit : « C'est exactement ce qu'a fait Descartes dans son édifice philosophique, quand il a voulu sortir de l'état de doute où il vivait, sortir de ce que son doute avait d'imaginé et d'illusoire : il a prouvé l'existence de Dieu, afin que Dieu lui garantisse ensuite tout ce qu'il voulait prouver et le préserve du malin génie qui l'avait mené à sa perte. Voilà le sens de : fixe d'abord le trône, puis grave-le… »
+
+Monsieur Zemand a souri,
+
+en disant : « Votre façon de relier les choses est différente, monsieur Madkour, et je veux dire par là qu'elle est magnifique. » Le sourire était toujours dessiné sur son visage…
+
+Puis il a dit : « Y a-t-il une différence entre les récits chez nous et chez vous ? »
+
+J'ai dit : « La différence est seulement dans les mots, et non dans l'essence, le but ou la sagesse. »
+
+Puis j'ai dit : « Y a-t-il, de votre point de vue, un désaccord entre ce que nous avons et ce que vous avez !? »
+
+Il a dit : « Je crois qu'il n'y en a pas. J'ai lu les versets du Coran sur certains récits des prophètes des fils d'Israël, comme l'histoire de Joseph. Il n'y a de différences que minimes, et des événements sans conséquence. Et pourtant, en toute franchise, je trouve que les versets du Coran sur la création s'accordent entièrement avec la raison moderne, plus que le récit de la Torah. »
+
+Il a ri et a poursuivi : « La description de la création, et même de Dieu, dans la Torah ne parle pas à la raison. Dire que ceci est sur un doigt et cela sur un autre doigt est très loin de la notion de puissance divine dans la création telle que la dépeint le Coran… »
+
+J'ai souri et j'ai dit : « Nous avons aussi des gens qui le disent, monsieur Zemand. Ils ont même été très influencés par la Torah, comme la Torah l'a été par les civilisations anciennes et par diverses idées matérielles et gnostiques, jusque dans leur conception de l'essence divine et des attributs divins. Ils n'ont pas estimé Dieu à Sa juste mesure. »
+
+Il a dit : « Comme dans le récit de la création de l'univers et de son ordonnancement… »
+
+J'ai dit : « Oui. »
+
+« Ils ressemblent tout à fait au matérialisme classique. Leur mesure est le raisonnement de ce qui est présent à ce qui est absent : ils mesurent le Seigneur sur l'homme. »
+
+Il a dit : « Et vous, que dites-vous ? »
+
+J'ai dit : « La description de Dieu dans la Torah, et chez ce groupe en islam, est une description matérielle. Dans la Torah, vous trouvez le doigt, et vous Le trouvez comme une colonne de feu !? Chez eux, de même, vous trouvez aussi le doigt, vous trouvez le jeune homme imberbe, et l'incarnation, la longueur et la largeur, et le contact avec le trône. Prenez tout cela ensemble, et il n'y a pas de différence entre eux et ceux de chez vous. »
+
+J'ai dit : « Mais ces descriptions de l'essence divine sont-elles des choses, monsieur Zemand !? »
+
+Il a dit : « Oui, ce sont des choses. »
+
+J'ai dit : « Pour moi, puisque vous le demandez, je dis comme a dit le Très-Haut dans Son Livre : Il est le Créateur de ces choses et rien ne Lui ressemble. Tout ce qui passe dans votre raison ou votre imagination, Dieu est autre que cela… »
+
+Il a ri en disant : « Lequel de vos groupes dit une chose pareille ? »
+
+J'ai dit : « Le groupe des Al Saoud. » Et j'ai ri.
+
+Il a dit en riant : « Nouveau, ce groupe, et nouveau, ce nom. »
+
+J'ai dit : « C'est le groupe qu'ont adopté les Al Saoud, un groupe appelé salafisme. Toutes les descriptions et tous les attributs de Dieu dont parlent les théologiens juifs, ils les reprennent. Les écoles religieuses ne diffèrent pas d'une religion à l'autre, entre celui qui maudit la raison et celui qui la glorifie, entre celui qui applique la raison au texte et celui qui prend le texte tel quel. Dans chaque confession, vous trouvez les pharisiens, les sadducéens et les karaïtes, aucune différence !? »
+
+Monsieur a souri, radieux, puis a hoché la tête en signe d'accord.
+
+Il a dit : « Vous vivez avec ces gens-là. »
+
+J'ai ri et j'ai dit : « Oui. Nous essayons de faire évoluer cette pensée absurde en faisant évoluer l'enseignement. »
+
+Il a dit : « Mais cette évolution, ce sont des instructions données aux Al Saoud !? »
+
+Je me suis tu longuement, puis j'ai dit : « Comment !? »
+
+Il m'a regardé droit dans les yeux et a dit : « La pensée wahhabite est une pensée qui porte le meurtre et la haine de l'humanité. Elle doit changer. »
+
+Je me suis dit : un wahhabite !?
+
+Puis je l'ai écouté. Il disait : « Cette pensée avait un rôle politique dont nous n'avons plus besoin aujourd'hui. Depuis sa fondation, elle a servi à faire tomber ceux que nous voulions faire tomber, et même à faire tomber de grandes notions chez vous, de la notion de califat à celle de rassemblement et d'unité. C'est notre pensée, comme je l'ai dit. »
+
+« Et laissez-moi vous dire franchement que cette pensée ne vous rassemblera pas de nouveau autour d'une même parole. Et plus franchement encore : c'est cette pensée qui sert à vous diviser, à vous faire combattre les uns contre les autres et à déchirer l'unité dont vous rêvez !? »
+
+Je l'ai regardé avec étonnement,
+
+en disant : « Il n'y a pas de doute, monsieur Zemand, que vous êtes très bien informé sur les groupes et les sectes islamiques. »
+
+« Et je ne doute pas que vous soyez très franc et sincère, et que vos questions ne soient qu'une façon de me tâter le pouls, ou de faire apparaître ce qui est caché de ma croyance et les groupes auxquels j'appartiens. »
+
+Il a dit : « Et appartenez-vous à un groupe, monsieur Madkour ? »
+
+J'ai dit : « J'appartiens aux groupes de la nature première. Les groupes, avec leurs diverses idéologies, portent du vrai et du faux. Je prends ce qu'ils ont de vrai et je laisse ce qu'ils ont de faux. J'appartiens à l'idée, monsieur Zemand. J'appartiens à l'homme… »
+
+Il a dit : « Nous, monsieur Madkour, nous ne jouons pas avec la pensée. Nous faisons de l'idée un outil, puis une servante d'un projet auquel nous travaillons avec ardeur. Nous avons réussi dans bien des choses, et il en reste peu. »
+
+J'ai souri et j'ai dit : « Cette pensée est donc la vôtre !? »
+
+« Une croyance qui donne un corps à Dieu, et une politique du jihad. »
+
+Monsieur Zemand a ri.
+
+J'ai dit : « C'est cette pensée qui a fait tomber la Russie et la Yougoslavie communistes. Elle a servi, depuis les années quatre-vingt, l'intérêt de la politique américaine, qui est nécessairement votre politique. »
+
+Zemand a souri et a dit : « Le monde, dans sa religion et dans ses affaires, sert une seule direction, monsieur Madkour. »
+
+J'ai dit, en feignant l'ignorance : « Et à qui est la direction ? »
+
+Il a ri et a dit : « À nous. »
+
+J'ai dit : « À vous en tant qu'Américains, ou par votre croyance, en tant que juifs ! »
+
+Ici, Zemand s'est tu longuement.
+
+Il a dit : « Je vais vous dire la vérité. Nous et les Américains ne faisons qu'un. »
+
+Puis il a beaucoup ri.
+
+J'ai dit : « Comme la parole des chrétiens sur le Christ : Moi et le Père nous sommes un. »
+
+Et j'ai souri.
+
+Zemand a ri et s'est levé de son fauteuil, en riant toujours.
+
+Puis il a dit : « Nous sommes aussi les auteurs de cette parole. » Il a poursuivi en riant : « Saul n'est qu'une de nos idées. »
+
+J'ai dit : « Oui, l'apôtre Paul. Que de faux prophètes il y a, et ils sont nombreux. »
+
+Il a dit : « Préserver l'identité et la particularité, monsieur Madkour, est le travail de toute civilisation et de tout État. Dois-je démolir votre particularité et ce qui vous distingue, ou le déformer, pour que vous n'atteigniez pas ma particularité !? »
+
+« J'élève davantage ma particularité et ma valeur, jusqu'à être unique en ce monde. Et si je ne le peux pas, je jette le doute sur votre particularité, votre identité et votre croyance, jusqu'à ce que vous les perdiez. Je m'attribue aussi des positions et un rôle dans votre civilisation et votre culture, jusque dans les plats que vous mangez. »
+
+J'ai dit : « Vous êtes très franc, monsieur Zemand. »
+
+Il a dit : « Et la franchise vous plaît-elle ? »
+
+J'ai dit : « Il n'est pas de valeur meilleure que la sincérité, ni de chemin qui raccourcisse les distances au-dessus de la vérité. »
+
+Il a dit : « Avant longtemps, vous saisirez la force, la grandeur et la hauteur de ce que nous faisons de ce monde. »
+
+J'ai dit : « Je ne l'exclus pas. Les articulations du monde tournent entre vos mains et selon vos idées. Mais, monsieur Zemand, me permettez-vous une question ? »
+
+Il a dit : « Je vous en prie. »
+
+J'ai dit : « Quel est le rôle de Dieu dans ces articulations, dans le mouvement de l'univers et de l'histoire ? Dieu a-t-Il une œuvre qu'Il accomplit ? A-t-Il un ordre et une force pour approuver ou contredire ce que vous faites ? »
+
+Il a dit : « Dieu a décrété les causes, et celui qui les saisit fait, détermine et contrôle. »
+
+J'ai dit : « Alors vous et Dieu ne faites qu'un. »
+
+Il a ri et a dit : « Oui !? »
+
+« Il est notre Dieu et nous sommes Son peuple. »
+
+J'ai dit : « Avant d'en venir à ce point, qu'Il est votre Dieu et que vous êtes Son peuple : vous avez limité Dieu, exactement comme vos théologiens l'ont fait de Ses attributs, qu'ils ont restreints à des attributs matériels limités, avec une longueur, une largeur et une profondeur. Et vous, vous réservez Dieu Lui-même à vous seuls… »
+
+J'ai souri et j'ai dit : « J'ai une question, monsieur Zemand, en laissant de côté le fait qu'Il soit seulement votre Dieu. Dieu peut-Il rompre ces causes que vous saisissez ? Dieu a-t-Il la volonté de rompre des causes et des lois dont vous pensez que celui qui les possède gouverne et domine, et prétend aussi être Son peuple ! »
+
+Monsieur Zemand s'est tu un peu…
+
+Il a dit : « Que voulez-vous dire ? Un miracle ? »
+
+J'ai dit : « Soit. Ces lois et ces causes peuvent-elles être rompues ? »
+
+Il a dit : « Le temps des miracles est fini, monsieur Madkour. »
+
+J'ai dit : « Votre Dieu ne travaille donc pas. Pouvez-vous Lui trouver un emploi !? »
+
+Zemand a souri et a dit : « Nous sommes les emplois de Dieu sur la terre. »
+
+J'ai dit : « Alors, travaillez-vous avec ou sans salaire ? »
+
+Il a dit : « Oui, nous travaillons avec un salaire. »
+
+J'ai dit : « Quel est votre salaire ? »
+
+Il a dit : « Mon salaire, c'est qu'Il me donne le royaume du Seigneur. »
+
+J'ai dit : « Ces emplois que vous exercez sont donc des emplois sacrés. »
+
+Il a dit : « Oui. Nous faisons ce que Dieu veut. »
+
+J'ai dit : « Et d'où savez-vous que vous faites ce que Dieu veut sur la terre ? »
+
+Il a dit : « De la loi de Moïse, car elle est la parole de Dieu et ce que Dieu veut pour nous. »
+
+J'ai dit : « Et qu'entendez-vous par le mot loi ? »
+
+Il a dit : « La loi, ce sont les règles et les jugements que Dieu a fait descendre pour que nous gouvernions la terre par eux. C'est une loi immortelle et éternelle. »
+
+J'ai dit : « Et son éternité réside-t-elle dans le fait de s'y tenir ou de la délaisser ? »
+
+Il a dit : « Dans le fait de s'y tenir. »
+
+J'ai dit : « Vous vous servez de la règle selon laquelle la fin justifie les moyens, et cela n'est pas dans la notion de la loi de la Torah. »
+
+Il a dit : « Au contraire, c'est le cœur même de la loi de Moïse. »
+
+J'ai dit : « Alors, si la fin contredit la loi, la retenons-nous ou non ? »
+
+Il a dit : « Il n'y a pas de fins qui contredisent la loi. La fin est de réaliser le royaume du Seigneur, et tout chemin où nous marchons pour réaliser le royaume du Seigneur est l'essentiel de la loi. »
+
+J'ai dit : « Vous suivez Machiavel, et non le Seigneur votre Dieu. »
+
+Il a ri.
+
+Il a dit : « Si le but est noble, le moyen, quels que soient sa nature ou son statut, est noble. »
+
+J'ai dit : « Il n'y a pas de noblesse dans la fin si le moyen n'est pas noble. Ce qui est bâti sur le faux est faux. »
+
+Puis j'ai dit : « Les Dix Commandements sont généraux et rien dans la loi n'y fait exception : tu ne tueras pas, tu ne commettras pas l'adultère, tu ne mentiras pas, tu ne, tu ne, tu ne. Si donc vous prenez ce qui est interdit et le faites comme moyen de réaliser la loi, vous avez détruit la loi et désobéi à Celui qui l'a fait descendre. »
+
+« Un exemple : les rabbins et les penseurs juifs se sont disputés au sujet du livre d'Esther, »
+
+« où le mot Seigneur n'est mentionné nulle part. Malgré les situations et les actes qu'il contient, incompatibles avec l'essence de la loi de Moïse, dont la trahison et l'adultère, c'est un livre sacré auquel vous croyez. Croyez-vous au livre d'Esther, monsieur Zemand !? »
+
+Monsieur Zemand s'est tu un peu.
+
+Il a dit : « Oui. L'autre fait ce que nous faisons. »
+
+J'ai dit : « Même si l'autre le fait, et vous entendez par là les musulmans, les chrétiens ou d'autres, ce n'est ni un argument ni une justification pour accomplir un acte que le Seigneur a interdit et prétendre que c'est dans la voie du Seigneur !? Que l'autre soit voleur ne veut pas dire que vous soyez voleur, et qu'il soit menteur ne veut pas dire que vous soyez menteur. C'est de là qu'est venue la corruption dans les lois religieuses, sous prétexte de servir le Temple ou d'accomplir la parole du Seigneur. »
+
+Monsieur Zemand a souri.
+
+Il a dit : « Quelle est cette corruption dans les lois religieuses !? Si vous voulez dire que les uns sont repoussés par les autres, c'est l'œuvre de Dieu. »
+
+J'ai dit : « Non, monsieur, ce n'est pas l'œuvre de Dieu. Comme je l'ai dit, vous avez fait du faux un moyen, en prétendant à tort que vous réalisez ce que Dieu veut. »
+
+Puis je lui ai dit : « Et Dieu veut-Il le mal, monsieur ? »
+
+« Dieu repousse le corrupteur par le réformateur et repousse le tyran par le juste. Voilà la notion de repousser, si vous parlez de la poussée divine, et non de ce que l'on pousse sous la table. » Et j'ai ri.
+
+Il a dit : « La chose est en elle-même un bien, et beaucoup est permis pour accomplir la parole du Seigneur, même si c'est un mal. »
+
+J'ai dit : « Nous prêtons à Dieu ce qu'Il n'a pas dit… »
+
+« Allons, revenons à l'histoire d'Adam dans le livre de la Genèse, ou dans le Coran. Une question, monsieur Zemand !? »
+
+« Quel a été l'avertissement divin à Adam quand il est entré au Paradis ? »
+
+Il a dit : « Dieu a dit à Adam : Ne mange pas de l'arbre. »
+
+J'ai dit : « Et quelle était la nature de l'arbre ? »
+
+Il a dit : « Ce n'est pas important. L'important, c'est l'avertissement. »
+
+J'ai dit : « Oui, ni l'arbre ni son fruit ne sont importants, l'important est l'avertissement. Et malgré cet avertissement, Adam a mangé. L'acte d'Adam était-il un mal ou un bien ? »
+
+Il a dit : « Oui, un mal. »
+
+J'ai dit : « Et Dieu l'avait-Il ordonné ? »
+
+Il a dit : « Non, Il l'avait mis en garde. »
+
+J'ai dit : « Et quel était l'argument d'Adam pour manger de l'arbre ? »
+
+Il a dit : « Des désirs que Satan avait mis en lui, qu'il ne mourrait pas. »
+
+J'ai dit : « L'âme d'Adam, avide d'éternité, s'est accordée avec ce que Satan lui faisait désirer. »
+
+Il a dit : « Oui. »
+
+J'ai dit : « L'éternité, pour Adam, était-elle un mal ou un bien ? »
+
+Il a dit : « Un bien. »
+
+J'ai dit : « Et le moyen de l'éternité était la désobéissance à Dieu. »
+
+Il a dit : « Oui. »
+
+J'ai dit : « Et le moyen où résidait le but était faux, à savoir la désobéissance. »
+
+Il a dit : « Oui. »
+
+J'ai dit : « Et le but n'existait pas, aux yeux de Dieu comme aux yeux de Satan. »
+
+Il a dit : « Oui, tous deux le savaient. Il n'y a pas d'éternité dans le fait de manger ; toute la douleur, au contraire, est dans la désobéissance. »
+
+J'ai dit : « Et qui est tombé dans l'interdit par la désobéissance ? »
+
+Il a dit : « Adam. »
+
+J'ai dit : « C'est ici que réside la sagesse. Si le but d'Adam était l'éternité, qui est un bien, et son moyen la désobéissance, qui est un mal, quelle fin justifie donc les moyens !? »
+
+Monsieur Zemand s'est tu, mais dans son silence
+
+il a souri, puis il est allé s'asseoir au bureau et a décroché le téléphone,
+
+en disant : « Quelques minutes ne suffisent jamais avec monsieur Madkour. Un autre jour, Helen, arrangez les choses… »
+
+Puis il m'a regardé et a dit : « Continuez, monsieur Madkour. J'aimerais en savoir davantage sur votre point de vue. »
+
+J'ai dit : « L'idée que la fin justifie les moyens s'oppose entièrement à la loi de Moïse et à ses textes clairs, si nous considérons que l'idée du royaume du Seigneur, telle que vous y croyez, est une vérité ! »
+
+« Car le moyen d'y parvenir ne sera jamais de désobéir au Maître du royaume et de faire ce qu'Il déteste pour bâtir Son royaume. Comment serait-ce alors Son royaume, et comment pouvez-vous le Lui attribuer ? C'est une forme de tromperie envers le Seigneur et envers les gens. »
+
+« Si nous supposons qu'il y a du bien dans le royaume du Seigneur, le bien ne se fonde pas sur le mal ni par le mal. L'idée d'éternité chez Adam est exactement l'idée du royaume du Seigneur. Dans les deux cas, Dieu sait et Satan sait que ce n'est ni le royaume du Seigneur ni l'ordre du Seigneur. Le royaume du Seigneur ne sera pas dans un royaume terrestre imaginaire, même si les gens pensent que son chef est envoyé par le Seigneur. Le royaume du Seigneur ne se fait pas en désobéissant au Seigneur tout en pensant que c'est le royaume du Seigneur. Ce que vous critiquez chez les chrétiens est exactement ce à quoi vous travaillez… »
+
+Il a dit : « Comment nous mettez-vous, nous et les chrétiens, dans le même plateau !? »
+
+J'ai dit : « Si les chrétiens disent que le Christ est le fils de Dieu, ce qui est un blasphème envers Dieu, vous dites que vous êtes les fils de Dieu et Son peuple élu, au-dessus de tous les peuples, comme le Christ est fils de Dieu au-dessus de tous Ses prophètes et messagers. Et le royaume céleste du Seigneur, vous dites qu'il est de ce monde, ce qui est aussi un blasphème envers le Seigneur. Les deux sont même une désobéissance au Seigneur, monsieur Zemand. Comment Adam retournera-t-il au Paradis !? »
+
+« Et comment vos ancêtres y retourneront-ils, puisque vous cherchez à l'établir, ou l'avez-vous établi !? Même si nous disions que la Torah est aussi loin que possible de toute altération, la Torah, par ses nombreux textes, contredit votre voie, contredit votre royaume et ce que vous croyez être l'ordre du Seigneur et Sa volonté… »
+
+« Le texte qui parle de faire le bien, de l'accomplir, de le rechercher et de suivre la parole de Dieu est la mesure de la loi. Quel bien y a-t-il donc, quand vous justifiez des moyens mauvais aux yeux du Seigneur pour votre fin, que vous prétendez être pour le Seigneur ? Vous prétendez qu'elle est juste, puis vous l'attribuez au Seigneur ? »
+
+« Isaïe dit : »
+
+« (Apprenez à faire le bien, recherchez la justice, sauvez l'opprimé, défendez l'orphelin, secourez la veuve.) Et dans les Psaumes, il est dit : (Détourne-toi du mal et fais le bien ; cherche la paix et poursuis-la.) » Ici, Zemand a souri et a dit : « Croyez-vous que la Torah a été altérée ? »
+
+J'ai dit : « Je tire maintenant mes preuves de la Torah, et ce que je crois n'est pas utile à la discussion. »
+
+J'ai souri et j'ai dit : « Connaissez-vous le testament de David à Salomon au moment de sa mort ? »
+
+Il a ri et a dit : « Vous le connaissez mieux que moi. »
+
+J'ai ri et j'ai dit : « C'est dans le Premier Livre des Rois. »
+
+« Il lui a dit : (Je m'en vais par le chemin de toute la terre ; sois donc fort et sois un homme. Observe les commandements du Seigneur ton Dieu, en marchant dans Ses voies et en gardant Ses préceptes, Ses commandements, Ses jugements et Ses témoignages, comme il est écrit dans la loi de Moïse, afin que tu réussisses.) »
+
+« Quel chemin du Seigneur Salomon a-t-il donc suivi ? A-t-il épousé une païenne et adoré les idoles, comme le dit votre Torah !? N'est-ce pas là le royaume du Seigneur dont vous rêvez, tel qu'il était sous Salomon !? »
+
+« Monsieur Zemand, voulez-vous imiter le royaume du Seigneur dont David et Salomon furent les rois ? »
+
+Il m'a regardé et n'a pas répondu, puis a commenté,
+
+en disant : « Poursuivez, je suis avec vous. »
+
+J'ai dit : « Quel modèle plus clair du gouvernement de la terre que le royaume de Salomon !? celui que vous voulez réaliser par le texte de la Torah ? Vous dites que Salomon a désobéi au Seigneur : son royaume est-il donc le royaume du Seigneur ? Cela, si nous supposons que la Torah est vraie, et que son attaque contre Salomon est vraie, comme elle a attaqué son père avant lui !? Est-ce là le royaume de la Torah !? »
+
+« Le royaume de Dieu a-t-il été anéanti après lui à cause de sa désobéissance !? Pourquoi ne l'a-t-il pas été de son vivant, cela encore si nous supposons vrai ce que rapporte la Torah ? »
+
+« Beaucoup de questions, monsieur Zemand !? »
+
+« Et avec ces questions, il y en a d'autres. »
+
+« Quand la Torah est-elle descendue, monsieur Zemand, quand a-t-elle été perdue, et quand a-t-elle été écrite de nouveau ? Nous parlons de centaines d'années. »
+
+Il a dit : « Je n'aurais jamais pensé, monsieur Madkour, que nous arriverions à ce point de la discussion. »
+
+Et il a ri.
+
+Puis il a dit : « J'étais ici pour vous rencontrer dix minutes. »
+
+« J'avais dit à Helen : si cela dépasse dix minutes, venez, pour que je me dérobe à la réunion et que je sorte. Mais maintenant, c'est à Helen que je me dérobe, pour qu'elle ne vienne pas, et c'est pour cela que je lui ai parlé au téléphone. »
+
+Puis il a dit : « Vous m'avez donné de l'histoire d'Adam une compréhension que je n'avais pas remarquée, alors que je pensais bien la connaître. Vous m'avez donné une compréhension plus large et plus complète de David et de Salomon, et les questions que vous avez posées, en toute franchise, demandent davantage de réflexion et de lecture. Mais, je vous prie, monsieur Madkour, quel est le but de l'histoire d'Adam, et même du grand nombre de récits de la Torah, qui est une histoire humaine des juifs depuis la création jusqu'à l'attente du roi sauveur et jusqu'à maintenant ? »
+
+J'ai dit : « Les récits de la Torah n'appartiennent pas aux juifs, monsieur Zemand. Ils appartiennent à l'humanité. »
+
+« Votre monopole du sacré ne diffère pas beaucoup du monopole des prédicateurs des Al Saoud sur les deux lieux saints !? » J'ai souri.
+
+Puis j'ai dit : « Revenons à l'histoire et à la Bible, monsieur. Le nom de juifs, comme appellation qui vous est réservée, n'a été connu que bien après Moïse, monsieur Zemand, lors de la division du royaume de Salomon après sa mort !? »
+
+« Le livre de la Genèse concerne l'humanité tout entière, non les juifs. Le récit de la création, l'histoire d'Adam et de sa descendance sont pour toute l'humanité et non pour les juifs. Même l'histoire de Noé et d'Abraham est une histoire pour l'humanité, non pour les juifs !? »
+
+« Et je vous réponds que le grand nombre des récits est là pour l'exhortation et la leçon, monsieur Zemand. Quand Dieu a raconté l'histoire de la création dans la Torah et le Coran, Il l'a racontée comme exhortation et comme leçon, pour la réflexion et la méditation, et pour prouver Son existence et qu'Il soutient toute chose. En doutez-vous, monsieur Zemand… »
+
+Il a dit : « Non. »
+
+J'ai dit : « Dieu a raconté l'histoire d'Adam et d'autres prophètes de Dieu pour que nous connaissions la vérité de notre présence sur la terre, et que cette petite planète n'est qu'un voyage, un chemin dont notre destin est la fin, puis la sortie, quel que soit le nombre d'heures que nous vivons à son bord, ou de courses que nous y courons, ou même l'ampleur de ce que nous y bâtissons ou y corrompons. Tout le but est dans l'histoire d'Adam : ne mange pas, et il a mangé. Puis cela a été suivi, en détail et en explications, dans Ses commandements : tu ne voleras pas, tu ne commettras pas l'adultère, tu ne boiras pas, tu ne, tu ne, jusqu'au dernier des ordres divins. Vous avez donc ici le choix entre l'interdit et l'acte. Si vous l'accomplissez, votre destin est celui d'Adam, qui a oublié et que Satan a séduit, alors qu'il avait été mis en garde contre Satan et contre le fait de manger. Puis Satan a pris la forme d'un serpent, ou le rôle du conseiller, de l'homme de confiance, comme il est écrit chez vous, et c'est ce qui a fait tomber Adam dans la séduction. »
+
+« La fin, monsieur, qu'Adam croyait bonne l'a fait tomber du Paradis. Tout conseiller n'est pas digne de confiance. Comment serait-il un conseiller, alors qu'il va contre ce que le Seigneur a ordonné, et comment l'homme raisonnable ferait-il ce qui lui a été interdit ? Il n'y a pas de confusion en présence d'un texte clair : ne mange pas. Et malgré le pardon et la miséricorde de Dieu envers lui, le châtiment fut qu'il fut sorti du Paradis et que nous sommes descendus sur cette terre, pour peiner, être malheureux, avoir soif et brûler au soleil, puis mourir. Depuis que nous sommes descendus, et avec ce à quoi nous sommes arrivés, au lieu d'une seule interdiction, ne pas manger de l'arbre, nous avons des ordres et des interdictions dont sont pleins les livres de l'Ancien et du Nouveau Testament et le Coran. Dieu a pardonné à Adam, et pourtant nous mangeons beaucoup de ce que Dieu a interdit… »
+
+« Ajoutez-y l'âme qui incite au mal : l'âme d'Adam dans son désir d'éternité, et nos âmes dans leurs passions, leurs désirs et leur dépravation, dont le désir de réaliser le royaume du Seigneur !? Puis Satan, acharné contre nous par ses clins d'œil, ses insinuations, ses murmures, ses ruses et ses désirs, jusqu'à nous faire imaginer que faire le mal est un ordre divin, et que par le mal nous faisons le bien et bâtissons le royaume immortel de Dieu, comme Adam s'est imaginé que son éternité était dans la désobéissance et dans le fait de manger de l'arbre. »
+
+« Si vous n'avez pas de désirs, il est difficile à Satan de travailler avec vous. Et s'il n'en trouve pas en vous, il s'efforce de vous en fabriquer un pour s'infiltrer par là. Ce sont les lois véridiques qui vous protègent d'une nouvelle chute, non plus du Paradis, mais dans les profondeurs de l'enfer. Et si vous vous abstenez et vous conformez, votre destin est que Satan se prosterne devant vous et que vous entriez dans un Paradis dont notre père fut chassé, mais cette fois sans avertissements, sans ordres ni interdictions, sans Satan… »
+
+« Et le but du récit est aussi au-delà de la question de savoir si Dieu a créé la création ou si les tenants de la théorie de l'évolution ont raison, au-delà des avis philosophiques et religieux sur la nature de la création et ses causes, et au-delà aussi de l'accord entre musulmans et juifs sur l'unicité de Dieu, et de ce à quoi sont arrivés les chrétiens dans la question de la filiation, de la crucifixion et de l'expiation. »
+
+« Il y a un point commun entre la pensée philosophique et la pensée religieuse, et même un point commun à tous les enfants d'Adam : ils sont des êtres humains, l'humanité doit être respectée, l'amour doit l'emporter et la construction doit se répandre. Si nous écartons les avis de ceux qui ne croient pas à l'existence de Dieu, des corrupteurs de la terre et de ceux qui sèment l'alarme dans les villes, les éléments communs, dans la question de la création, de l'existence et de l'essence, de Satan, de la désobéissance, du châtiment et de la récompense, se ramènent à la question d'être un homme… »
+
+Zemand s'est levé, a tourné autour de moi et m'a regardé.
+
+Il a dit : « Voulez-vous porter votre café et me suivre ? »
+
+J'ai souri.
+
+J'ai dit : « Porte ta croix et suis-moi. »
+
+« Que d'erreurs dans les interprétations que les gens ont données de cette belle idée libre ! Le Christ a voulu que nous supportions tout ce qui est rude et pénible pour Dieu, pour la vérité et la sincérité, et l'on en a fait une croix, et on l'a porté sur le tapis de la divinité !? »
+
+Monsieur Zemand a ri.
+
+Il a dit : « Ne vous ai-je pas dit que vous aviez la capacité de relier vite les choses ? Moi, »
+
+« j'ai dit : Portez votre café et suivez-moi, et voilà que vous faites d'une parole spontanée une grande question. Vous allez amener les chrétiens à nous haïr. » Et il a poursuivi en riant : « Portez donc votre café et suivez-moi ! »
+
+J'ai dit : « Oui. » Zemand a porté sa tasse et s'est dirigé vers le coin réservé au repos, près de la fenêtre, et je l'ai suivi.
+
+Il a dit : « Je crois que c'est mieux ici, car on n'est pas à l'aise assis au bureau. »
+
+J'ai souri et j'ai dit : « Merci. Je n'aime pas être tenu par les formalités. »
+
+Zemand m'a regardé. Il voulait dire quelque chose, et je ne sais ce qui l'en a empêché, mais il y est revenu et a dit : « Le Paradis et l'enfer. » Il l'a répété deux fois, mais sans me regarder.
+
+Puis il s'est tourné vers moi et a dit : « Y a-t-il un Paradis et un enfer, ou bien le destin de tous est-il l'Abîme ? »
+
+J'ai dit : « Dans la Torah, il n'y a ni jugement, ni Paradis, ni enfer. Tous, le croyant et le mécréant, vont à l'Abîme. »
+
+J'ai souri, puis j'ai dit : « Le mot est venu tel quel dans le Coran. Oui, l'Abîme, mais pour celui dont la balance est légère : sa mère sera l'Abîme. Et l'Abîme, chez nous, c'est le Feu. Croyez-vous, monsieur Zemand, que Moïse connaisse le même sort que Pharaon !? »
+
+Il m'a regardé et a dit : « Il n'est pas juste qu'ils soient égaux. »
+
+J'ai dit : « Et parmi les plus beaux noms de Dieu, il y a le Juste. Quel est donc ce royaume dont jouissent les vivants, tandis que tous les morts sont dans l'Abîme, justes et corrupteurs au même rang ? Ils ne sont pas égaux, et l'on ne peut mettre celui que Dieu a façonné sous Son regard, qu'Il a choisi pour Lui-même et à qui Il a parlé, à égalité avec Pharaon le tyran, avec les désobéissants, avec celui qui prétendait à la seigneurie, avec ceux qui nient Dieu et ceux qui adorent les idoles et les veaux. N'est-ce pas là un partage inique ? »
+
+Monsieur s'est tu, et il est resté longtemps silencieux,
+
+puis il a dit : « Ils reviendront certainement. Comment Moïse serait-il fini et mort, sans jamais revenir !? »
+
+J'ai dit : « Il reviendra certainement, sinon nous ne saisirions pas la vérité de l'existence et de l'essence. Les anciens Égyptiens croyaient à la résurrection bien avant Moïse, ils croyaient au jugement, et s'y préparaient même par la pureté de leurs biens et de leurs cœurs. Ils avaient l'équivalent des Dix Commandements, sinon davantage. On a trouvé dans les Textes des Pyramides des sentences qui sont venues dans les Psaumes de David, des commandements qu'a apportés la loi de Moïse, et des sagesses et une morale »
+
+« qu'a dites Luqman le Sage. C'est une preuve historique de l'existence de Dieu et du message. »
+
+Ici, Zemand a souri.
+
+Il a dit : « Donnez-moi un exemple, monsieur Madkour. »
+
+J'ai dit : « Les Textes consacrent l'idée que la mort n'est pas une fin absolue, mais un passage vers une vie éternelle pour celui qui possède la pureté et les bonnes œuvres. Parmi leurs expressions immortelles les plus célèbres : Que la paix soit sur toi, ô Dieu très grand, Dieu de la vérité. Je suis venu à toi, mon Dieu, soumis, pour contempler ta majesté. Je suis venu à toi, mon Dieu, paré de la vérité, ayant renoncé au mensonge. Je n'ai été injuste envers personne, ni n'ai suivi la voie des égarés. Je n'ai pas violé de serment, et le désir ne m'a pas égaré au point que mon œil se porte sur l'épouse d'un de mes proches, ni que ma main se tende vers le bien d'autrui. Je n'ai pas été menteur ni désobéissant envers toi, et je n'ai pas cherché à perdre un serviteur auprès de son maître. Je n'ai (ô mon Dieu) affamé personne ni fait pleurer personne. Je n'ai pas tué ni trahi, et je n'ai pas même incité au meurtre. Je n'ai pas volé aux temples leur pain, ni commis la turpitude, ni souillé quoi que ce soit de sacré, ni usurpé un bien illicite, ni violé le respect dû aux morts. Je n'ai pas vendu le blé à un prix excessif, ni fraudé sur la mesure. Je suis pur, je suis pur, je suis pur. Et puisque je suis innocent du péché, mets-moi, ô mon Dieu, parmi ceux qui triomphent. »
+
+« Voyez, monsieur Zemand, le début de ce texte, au jour du jugement. Voilà ce que veut le Seigneur. Ce texte existait avant Moïse, Jésus et Mahomet… et il est consigné dans le Livre des morts. » Et avec un sourire,
+
+j'ai dit : « Je sais que vous avez lu ce livre, et que vous avez suivi bien des discussions, celles qui dialoguent en profondeur et celles qui glissent doucement sur les murs des tombeaux, des temples et des palais… »
+
+Monsieur Zemand a regardé son plafond et son tableau peint avec soin, rêveur, en disant : « Quels textes ! Quel battement dans la pierre depuis des milliers d'années ! Même après tous ces milliers d'années, on la trouve qui bat de sagesse, qui fend les cœurs et fait sourire les esprits. »
+
+Il a regardé avec un sourire un morceau de pierre ancienne posé sur l'un des profonds rayons de sa bibliothèque, puis il m'a regardé, souriant et affable,
+
+en disant : « Continuez, monsieur Madkour. Je ne veux pas vous faire perdre le fil… »
+
+J'ai dit : « La Torah, l'Évangile et le Coran sont pleins de telles notions et de tels textes, venus sur la langue de tous les messagers. Nous sommes ici dans une épreuve, nous sommes ici sur un chemin qui finit, nous sommes ici vivants pour mourir, et nous mourons pour vivre la vie éternelle, là où est le vrai royaume de Dieu. »
+
+« Dans la Torah, dans le livre d'Isaïe, il est dit : »
+
+« (Le Seigneur est debout pour juger les peuples, et Il jugera la terre habitée avec justice.) Et il est dit aussi : »
+
+« (Malheur, car le jour du Seigneur est proche.) Et il est dit : »
+
+« (Le jour du Seigneur est grand et très redoutable.) Et le mot jugement est un mot dont l'Ancien Testament est plein, et qui, en hébreu, ne signifie rien d'autre que le compte à rendre. »
+
+« Dans le livre de l'Ecclésiaste, il est dit : »
+
+« (Dieu amènera toute œuvre en jugement, pour tout ce qui est caché, soit bien, soit mal.) Et dans le livre des Psaumes, il est dit : »
+
+« (Le Seigneur a dressé Son trône pour le jugement ; Il juge la terre habitée avec justice et juge les peuples avec droiture.) Amos et Sophonie ont aussi parlé de ce jour comme »
+
+« (du jour du Seigneur, pour l'examen divin et le châtiment du mal). Tous ces versets décrivent le Jour du jugement et l'accomplissement de la justice divine. »
+
+« Et comme le dit Isaïe : »
+
+« (Tes morts revivront, les cadavres se lèveront.) Et Daniel dit dans son livre : »
+
+« (Et beaucoup de ceux qui dorment dans la poussière de la terre se réveilleront, les uns pour la vie éternelle, les autres pour l'opprobre éternel.) La jugera-t-Il donc par vous, ou par monsieur Netanyahou !? Qu'en comprenez-vous, monsieur Zemand ? Comprenez-vous que la terre habitée, ce sont les vivants seulement, ou que la terre habitée est le royaume du Seigneur… »
+
+Ici, Zemand s'est levé et s'est mis à marcher dans son grand bureau, une main derrière le dos et l'autre sur la joue, de nouveau perdu dans ses pensées.
+
+Puis il a dit : « Ce sont des questions devant lesquelles il faut s'arrêter longuement, car elles ont porté quantité de messages par lesquels la pensée peut atteindre une vérité qui semble absente mais qui est présente et claire : il y a un but et une fin à la nature de la création et de l'homme. »
+
+J'ai dit : « Oui, vraiment. »
+
+Il a dit : « L'idée du but de la création semble difficile à saisir pour la raison, mais la fin de la création facilite les choses… »
+
+« Mais il y a une difficulté, monsieur Madkour. Pourquoi une discussion comme celle-ci n'a-t-elle pas lieu sans but, seulement dans la vérité et pour la vérité ? Pourquoi essayons-nous de vaincre dans la défaite, et nous obstinons-nous devant ce qui est clair ? Pourquoi ne nous rencontrons-nous pas ainsi, vous et moi, pour parler, discuter, passer en revue le texte et l'histoire, et nous arrêter à méditer sur la création de Dieu et sur ce qu'Il veut !? »
+
+J'ai dit : « Le problème réside dans l'idée de victoire et de défaite. L'idée de l'amertume de la défaite ou de l'ivresse de la victoire est l'un des obstacles qui empêchent le cœur de suivre le vrai, ou même de le vouloir. Elle fait de la raison une créature fanatique, soumise à la passion, et l'empêche de saisir le fond de la vérité, qui est le cœur de la vérité de son existence. Le Coran a décrit la raison pure de toute souillure comme le noyau, et le noyau, monsieur, est la quintessence de la quintessence, ou, si vous voulez, la nature première, sans acquis dilués, sans sciences agressives ni pensée autoritaire et têtue… »
+
+« Notre discussion est venue par le destin, sans être préparée, sans même que l'on ait réfléchi à sa nature. Elle n'avait ni programme, ni points, ni sujet, sans guet ni même filature. Je n'aurais jamais imaginé rester assis avec vous autant d'heures. Ce que je savais, c'est que notre rencontre durerait quelques minutes et que nous étions là pour affaires… Croyons-nous donc au destin qui nous a arrangé cette rencontre !? »
+
+Zemand a ri et s'est approché en regardant par la fenêtre, puis il est allé à son bureau et a décroché le téléphone.
+
+Il a dit : « Helen. » Et il a raccroché…
+
+Quelques secondes plus tard, Helen était là.
+
+Il lui a dit : « Pouvons-nous aller à mon coin particulier ? »
+
+Elle a dit : « Il ne pleut pas, mais le vent est fort, et je ne trouve pas que cela convienne. »
+
+« Et vous le préférez le matin. » Puis elle m'a jeté un regard étonné et interrogateur.
+
+Elle a dit : « Avez-vous encore du temps !? »
+
+Monsieur Zemand a ri et a dit : « Oui, beaucoup de temps. »
+
+Puis il a dit : « Ce n'est rien. Dites-leur de préparer ma voiture. »
+
+Helen, toujours étonnée, me regardait et regardait monsieur Zemand. Puis elle est sortie. Avec un sourire, Zemand a dit : « Je sais pourquoi Helen est étonnée, mais ne vous en faites pas, monsieur Madkour. Un tour vous dirait-il ? »
+
+J'ai dit : « Oui. » J'imaginais que nous irions nous asseoir dans son endroit préféré.
+
+Il est descendu et je suis descendu avec lui. Dans le hall se trouvaient Frederick, Helen et deux autres hommes…
+
+Il a dit à l'un d'eux : « La clé… » L'homme lui a donné la clé, et il a fait signe à tous de s'en aller.
+
+Je suis sorti avec lui, et voilà une Jaguar, un modèle ancien, mais qui se tenait là fièrement, insensible au temps, comme monsieur Zemand. Elle était de couleur dorée.
+
+Il a dit : « Je vous en prie. »
+
+J'ai dit : « J'ai oublié ma sacoche. »
+
+Il a dit : « Ce n'est rien, vous n'en aurez pas besoin. »
+
+Je suis monté à côté de lui. Helen et les deux hommes étaient sortis, et Frederick avec eux, pour voir ce qui se passait. Les deux hommes regardaient la voiture et regardaient Helen, avec des signes de perplexité et d'étonnement. Zemand a démarré doucement.
+
+Il m'a dit : « J'aimerais partager avec vous un lieu cher à mon cœur. Nous nous y assiérons, nous mangerons quelque chose et nous terminerons notre conversation. »
+
+J'ai regardé ma montre, puis je l'ai regardée de nouveau : il était plus de sept heures. Plus de quatre heures avaient passé avec monsieur Zemand, sans que je le sache, ni qu'il le sache…!?
+
+Dans la voiture, l'homme a commencé une conversation intime.
+
+Il a dit : « Je ne me suis pas assis ainsi et je n'ai pas eu une telle discussion depuis longtemps. Je n'ai même jamais eu dans ma vie un tel dialogue. Cela est peut-être arrivé quelques fois entre moi et moi-même, quand je trouve un texte qui met ma raison en mouvement, qui la fait questionner et chercher. »
+
+Puis il a enchaîné,
+
+en disant : « Mes enfants s'occupent de leur propre vie. Chacun a son travail, et moi aussi, je suis absorbé par le travail et les voyages. »
+
+Il m'a semblé que l'homme se parlait à lui-même…
+
+Puis il a dit : « Savez-vous, monsieur Madkour, que je n'ai pas conduit cette voiture moi-même depuis des années, je ne me rappelle plus combien ? » J'ai compris alors pourquoi les deux hommes nous avaient regardés avec étonnement et perplexité.
+
+Il a dit : « Quand ma main a touché le volant, le temps m'a ramené des années en arrière, comme si mon père m'apprenait à conduire pour la première fois. Le mouvement du temps est étrange, Ahmed. Je remarque que plus j'avance en âge, plus le temps s'accélère. Le temps n'attend personne. Il ne sait pas et ne veut pas savoir vos projets, ce que vous avez fait et ce que vous devez faire. Le temps court en silence, c'est tout. Il ne veut ni vous voir ni vous entendre, et nous, de même, nous ne le regardons pas et n'entendons pas son mouvement. Me permettez-vous de vous appeler Ahmed, sans cérémonie ? »
+
+J'ai dit : « Oui, et cela me fait plaisir. »
+
+Il a dit : « Vous avez l'âge du plus jeune de mes fils, Haïm. C'est un homme d'affaires qui rejoue mon propre scénario, dans sa seule quête d'amasser de l'argent. Il a une société pétrolière, et je ne le vois que par hasard. La différence entre nous est essentielle : à son âge, j'avais beaucoup lu, je lis beaucoup et je m'intéressais aux questions de la loi. Lui ne le fait pas et ne se soucie pas du foyer juif ; il a même épousé une athée qui ne croit pas qu'il y ait un dieu. Et le plus triste, c'est que, lorsqu'il me rend visite, je trouve que mes petits-enfants n'ont d'autre souci que la mode, les voyages et les vanités de ce monde. »
+
+J'ai laissé l'homme prendre son temps.
+
+Puis, avec un rire moqueur, je me suis dit : il conduit sa voiture comme un enfant. Et comme à ma sortie de l'aéroport avec Frederick, je n'ai pas fait attention à la route ni à ses repères. J'écoutais seulement et je me disais : et ensuite ?
+
+Puis il m'a demandé : « Qu'est-ce que le temps ? Qu'est-ce que l'instant ? Est-il créé ? »
+
+J'ai dit : « Est-ce une question pour moi, ou vous parlez-vous à vous-même ? »
+
+Il a ri et a dit : « Les deux, Ahmed. Si le temps est la rotation du mouvement des sphères, alors il n'existait pas avant la création des sphères, comme le dit la science. Le temps lui-même a donc un temps, parce qu'il a un commencement, et ce qui a un commencement a une fin. Le temps meurt. »
+
+J'ai dit : « On a dit que la mort elle-même meurt. On l'amène sous la forme d'un bélier, et Dieu ordonne de l'égorger, là où est l'éternité, et là sera le non-temps. C'est une pensée très élevée, et en même temps elle répond à bien des questions que nous avons traversées, d'une réponse profonde, brève, complète et rigoureuse : toute chose, toute créature, a une fin. »
+
+« Et la question, monsieur Zemand, est de savoir si vous pensez que ce monde est éternel. Socrate dit : on ne descend pas deux fois dans le même fleuve, parce que la nature du fleuve est de couler et que son eau se renouvelle sans cesse. Vous croyez, quand vous y descendez ou que vous en buvez, que c'est le même fleuve et la même eau, mais la vérité est autre. La mesure de ce monde est le temps, et si sa mesure est périssable, il est périssable. Oui, le monde finit avec la fin de son temps. »
+
+Il a dit : « Certainement, si la parole est juste. »
+
+J'ai dit : « Et qu'est-ce qui la dément ? Votre propre parole sur la mort du temps en est la preuve. »
+
+Il a dit : « Comment ? »
+
+J'ai dit : « Le temps est mouvement, et le mouvement doit avoir un repos, sinon il s'ensuivrait un cercle et un enchaînement à l'infini, ce qui contredit la raison. Tout mouvement a besoin d'un repos, et l'intensité du mouvement du temps est une preuve que le repos approche. »
+
+« Et comme vous l'avez dit, monsieur, le temps est né du mouvement de la sphère et finira inévitablement. Il n'y a pas de temps avant le mouvement, et pas de temps après sa fin… »
+
+Il m'a regardé.
+
+Il a dit en souriant : « Moi, en ce moment, je conduis la voiture, et Dieu conduit le temps. »
+
+J'ai dit : « Il faut prendre des mesures de sécurité dans les deux cas. »
+
+Il a souri et a dit : « La mesure de sécurité pour la voiture, c'est la ceinture et l'attention à la route, et ne pas laisser mon esprit s'égarer comme vous me le faites faire. »
+
+Et il a ri.
+
+Puis il a dit : « Quelles sont les mesures de sécurité pour le temps ? »
+
+J'ai souri et j'ai dit : « Si ma conversation vous fait perdre le fil, il faut que je m'arrête. »
+
+Il a ri.
+
+Il a dit : « Dites-moi seulement la mesure de sécurité contre le temps. »
+
+J'ai dit : « La foi et la soumission sont les deux mesures de sécurité contre le temps. »
+
+Il a dit : « La foi est un devoir. Mais qu'est-ce que la soumission ? »
+
+J'ai dit : « La soumission à Dieu, que le temps vienne à vous ou qu'il vous soit injuste : le décret et le destin, monsieur Zemand. La foi en Dieu, dont il découle qu'il faut savoir ce que Dieu veut et s'en tenir à Sa loi : faire ce qu'Il a ordonné et laisser ce qu'Il a interdit. Et ce n'est pas une chose pénible, car Il n'a pas interdit ce qui est nécessaire et n'a ordonné que ce qui est possible. Tout cela est à la portée du serviteur. Puis la soumission et l'obéissance entières à Dieu. »
+
+Il a dit : « Qu'est-ce que la foi dans le Coran ? »
+
+J'ai dit : « La foi en Dieu, qu'Il est Un, sans associé, sans rival, sans fils et sans égal ; la foi en Ses anges, en Ses livres et en tous Ses messagers ; la foi au Jour dernier et au destin, en ce qu'il a de bien et de mal, de doux et d'amer. Voilà les articulations de la foi chez nous. Et chez nous tous, la foi augmente et diminue. Vous m'avez posé tout à l'heure une question : Êtes-vous croyant ? Et j'ai dit : je m'efforce et je m'applique à la professer, et je lutte contre moi-même pour qu'elle soit établie dans mon cœur. »
+
+Zemand a soupiré et a dit : « Il faut que nous discutions de ces notions, mais nous approchons. Nous parlerons et nous continuerons une fois assis. »
+
+Il s'est arrêté devant un établissement qui paraissait ancien. À peine arrêté, trois hommes sont venus en hâte, dont l'un avait presque l'âge de monsieur Zemand. L'un m'a ouvert la porte et l'autre à monsieur Zemand, mais le vieil homme est resté debout, riant, devant la porte de monsieur Zemand.
+
+Je suis descendu de la voiture et je suis resté là. Les deux vieillards se sont embrassés. J'ai remarqué que leur conversation était en hébreu, et que l'homme mettait sa main dans la main de Zemand, puis posait l'autre sur sa tête comme s'il lui récitait quelque chose. Ils sont passés devant moi, et j'ai vu que l'homme portait la calotte juive, que je n'avais pas vue de face, une barbe fournie et un habit noir, la tenue bien connue des juifs ashkénazes. Zemand s'est arrêté quelques pas plus loin.
+
+Il a dit à l'homme : « Attends », et il m'a appelé : « Ahmed, avancez. »
+
+Il lui a dit : « Ahmed, mon invité d'Égypte. »
+
+Puis il m'a dit : « Voici le rabbin Ezra, mon ami d'enfance. »
+
+J'ai souri et je l'ai salué. Il m'a tendu la main et a serré la mienne.
+
+Il a dit : « Soyez le bienvenu. »
+
+Puis Ezra, stupéfait, a regardé monsieur Zemand comme pour lui dire : ton invité !? Ahmed !? Un Égyptien ? Un musulman !?
+
+Nous sommes entrés ensemble. À l'odeur qui s'en dégageait, ce devait être un restaurant. Il avait des lumières tamisées, un vieux lieu traditionnel et calme.
+
+Tout le monde s'est rassemblé autour de nous, et il en est même venu de l'extérieur pour accueillir monsieur, et beaucoup d'entre eux baisaient la main de monsieur Zemand…
+
+J'ai senti que Zemand se retrouve ici, se retrouve avec ces gens. Tous le saluaient d'une façon qui laissait voir qu'ils étaient en présence de leur père spirituel et du représentant de leur peuple…
+
+Tous sont partis, sauf la perplexité et les questions sur le visage d'Ezra, qui ne partaient pas.
+
+Ezra me lançait des regards pleins de perplexité, de curiosité et d'attente. Il voulait interroger Zemand à mon sujet. Je lui ai laissé la place et je me suis excusé pour aller aux toilettes. J'ai ôté ma veste, et Ezra a fait signe à un jeune homme qui est venu m'y accompagner…
+
+J'ai laissé Ezra satisfaire sa curiosité, et peut-être étancher sa soif. Cela m'importait peu à présent. J'avais oublié pourquoi j'étais là et quelles étaient les vraies raisons de ma rencontre avec Zemand, et lui était exactement comme moi…
+
+Je me suis tenu devant le miroir à me regarder : Ahmed le musulman, venu des terres de l'Orient, avec la tristesse de l'Orient et la division de l'Orient, sans sa lune orientale pour éclairer les recoins de son obscurité. Me voici assis avec l'un de ceux qui planifient le mouvement du monde !? Je m'interrogeais,
+
+en disant : « Je passe la soirée à bavarder avec ces juifs. Que fais-je ici !? Mais une chose est sûre : l'homme a été sincère avec moi, d'une franchise que je n'attendais pas, et je prends plaisir à parler avec lui… »
+
+J'ai ri, je me suis lavé les mains, j'ai rajusté ma chemise et ma cravate, je suis sorti et je me suis dirigé vers la table. Mais l'expression du visage d'Ezra avait changé. Il s'est levé à mon arrivée et m'a de nouveau souhaité la bienvenue…
+
+Il a dit : « Je sais ce que mange monsieur Zemand. Me permettez-vous de vous demander ce que vous mangez ? »
+
+J'ai dit : « J'ai senti l'odeur du poisson. »
+
+Il a dit : « Oui, c'est un restaurant qui ne sert que du poisson. »
+
+J'ai dit : « Magnifique. Si c'est du poisson, je m'en remets à vous. »
+
+Il a ri et a dit : « Parfait. »
+
+J'ai dit : « L'important, c'est que ce soit un poisson innocent, qui ne soit pas sorti le jour du sabbat. »
+
+Monsieur Zemand a ri, et Ezra a ri et a posé sa main sur mon épaule. Puis il s'est levé pour commander notre repas…
+
+Un homme a apporté un plat de fruits, deux bouteilles d'eau gazeuse et deux verres, et a commencé à dresser la table.
+
+Zemand a dit : « Savez-vous, Ahmed, que j'ai commencé à partir de ce lieu, il y a cinquante ans ? »
+
+Je lui ai souri, tout au désir d'entendre cet inconnu, pour moi et pour beaucoup, et d'en apprendre sur lui. Je commençais à deviner sa nature et sa pensée…
+
+Il a dit : « Oui, j'ai beaucoup souffert et beaucoup travaillé jusqu'à maintenant, et malheureusement je travaille encore… »
+
+Avec un sourire, j'ai dit : « Vous ne pouvez pas vous arrêter. »
+
+Il a ri.
+
+Il a dit : « Oui. J'ai une mission à accomplir. »
+
+(Je ne l'ai pas interrogé sur la nature de la mission ni sur la façon de l'accomplir. Je ne l'ai pas interrompu.)
+
+Puis il a poursuivi,
+
+en disant : « Mais quand nous avons commencé la discussion, je n'ai pas fait très attention au temps. Mes moments préférés, pour moi-même, c'est de venir ici, ou d'aller dans ma retraite avec un livre, dans ce complexe ou dans les autres. Ce sont des choses que je fais pour moi. » Et il a ri.
+
+Puis il a dit : « Et j'ai une règle : la discussion qui me fait oublier le temps, et qui ne me laisse penser ni à un rendez-vous d'affaires ni à une rencontre, je ne la quitte pas. Quant aux autres choses, je ne sais pas pour qui je les fais ni pourquoi. »
+
+Puis il a dit : « La question du pour qui et du pourquoi est une grande question. Seuls s'y épuisent les gens de pensée et de lecture. »
+
+J'ai dit : « J'avais préparé mon esprit à vous connaître avant de vous rencontrer, et je vous cherchais. Mais j'ai trouvé que c'est vous qui vous cherchez vous-même. »
+
+Il a dit : « Mais moi, je sais tout de vous. »
+
+J'ai souri.
+
+Il a dit : « Mais pas tout. Vous m'avez surpris. Tout savoir veut dire que je sais d'où vous êtes, de quel gouvernorat, votre ville, votre père, vos frères, votre présence en Arabie saoudite et le propriétaire de l'affaire en Égypte. Tout cela, je le sais. »
+
+Et il a ri.
+
+Puis il a dit : « Et quand nous avons dialogué, j'ai compris que vous n'étiez même pas intéressé par les affaires ni par l'idée d'en faire la promotion. Vous vous êtes retrouvé avec moi, comme je me suis retrouvé avec vous. »
+
+J'ai dit : « Même si la confiance reçue dans le travail est lourde, j'aime m'en acquitter, non par avidité, mais parce que ma nature aime la liberté, et que la confiance reçue me pèse et même me ligote. L'effort est demandé, mais il est dans ma main et ma raison, non dans mon cœur. La subsistance est garantie, monsieur Zemand, je le crois. Tant que l'effort ne va pas contre la loi, et qu'il n'y a en lui ni ruse, ni cupidité, ni avidité, il n'y a pas de mal. Et malgré ma perplexité des jours précédents, malgré les questions que je me posais sur celui que j'allais rencontrer, toutes mes questions ont changé quand je me suis retrouvé dans une petite conversation avec Helen, dans un bref entretien avec ma mère, et aujourd'hui avec vous. Telle est la vie que j'aime. La vie, monsieur Zemand, a des vérités, et la plus importante est de vivre selon la nature première. »
+
+« Et bien qu'elles se dévoilent à nous, nous essayons de les fuir, que nous le voulions ou non, de gré ou de force. » Zemand a souri et a dit : « Oui, la vérité est une et les sentiers sont divers, mais elle reste la vérité, que nous en soyons convaincus ou non. La vérité est une part indissociable d'une réalité pleine de faux-semblants et de fuite. »
+
+J'ai laissé Zemand prendre son temps dans ses pensées, et moi aussi. Après un temps que je ne saurais mesurer, j'ai entendu un soupir sortir des profondeurs de monsieur Zemand.
+
+Il a dit : « La vérité est une. »
+
+Il m'a regardé en souriant.
+
+Il a dit : « Ahmed, tout homme est-il tenu de connaître la vérité ? »
+
+J'ai dit : « Non, sinon l'envoi des messagers aurait été vain. Dieu, le Créateur, connaît la nature de Sa création et l'inégalité des esprits, et Il leur a donc envoyé les messagers par bonté pour eux. Car, quel que soit l'effort que l'homme impose à sa raison, il peut arriver à une part de la vérité, et la vérité la plus proche est de saisir que cet univers a un créateur. Beaucoup de philosophes et de penseurs sont arrivés à cette vérité, et même le Bédouin y est arrivé, par la limpidité de sa nature première, et a dit : (La trace indique le passage, et le crottin indique le chameau. Un ciel aux constellations et une terre aux défilés, cela n'indique-t-il pas l'Omniscient, le Parfaitement informé ?) Mais, malgré cette connaissance, il a besoin d'un appui intérieur pour affermir la vérité, et d'un appui extérieur pour compléter les autres parties de la vérité et pour savoir comment se relier à la vérité. En d'autres termes, la raison peut arriver à l'existence de Dieu, mais elle ne peut savoir ce que Dieu veut d'elle, ni quelle est la sagesse de sa création !? ni comment se relier à Lui. Tel fut le rôle des messagers : rappeler des vérités que les fils d'Adam oublient comme leur père a oublié, renouveler pour eux le témoignage dont ils étaient absents, et les remettre sur le chemin dont ils s'étaient écartés. »
+
+« Et Dieu sait que Ses créatures ne croiront pas facilement, sinon par une vérité qui s'accorde avec leur raison et leurs acquis. Il a donc appuyé ces messagers par des miracles, pour que les natures humaines soient attirées par leur appel. Quelqu'un aurait-il cru en Moïse s'ils n'avaient vu ces neuf miracles devant Pharaon ? Et malgré cela, il y avait encore du doute. Puis Il a fendu pour eux la mer et les a nourris de manne et de cailles, et même une foudre a frappé leurs corps quand ils ont voulu la vérité des vérités, la vision de Dieu. »
+
+Et avec un rire,
+
+j'ai dit : « Et malgré les nombreux miracles sous leurs yeux, Moïse s'est absenté un moment, et ils ont désobéi à Dieu et adoré le veau. »
+
+Zemand a souri et a dit : « Oui. »
+
+Mais dans ses yeux : pourquoi Moïse comme exemple ? Je l'ai lu dans ses yeux.
+
+J'ai dit : « Et avant Moïse, n'y eut-il pas Noé et l'arche, Abraham et le feu, et après lui Isaïe, Jérémie, Jésus et Mahomet ? Tous sont des signes du vrai et des chemins vers la vérité. »
+
+Il m'a regardé autrement.
+
+Il a dit : « Vous êtes intelligent, monsieur Madkour. »
+
+Et quand il a dit « monsieur Madkour », j'ai été certain que mes paroles ne lui plaisaient pas.
+
+J'ai souri.
+
+J'ai dit : « C'est mon point de vue. Prenez-le ou laissez-le. »
+
+J'ai ri, et il a souri et a dit : « Oui, l'importance des messagers réside dans le fait qu'ils sont l'intermédiaire entre le Créateur et la créature. »
+
+J'ai dit : « Oui. Et par intervalles, Dieu envoie un messager qui renouvelle l'appel originel quand les gens l'ont oublié ou déformé, pour tirer l'humanité des profondeurs de l'ignorance et de l'inertie vers le monde du Royaume, afin que les gens n'aient pas d'argument après les messagers. La croyance en l'unicité a été beaucoup déformée au cours de l'histoire, et la vérité s'est changée en légendes dans toutes les civilisations. Il y eut même des fils de Dieu, ou des hommes qui étaient des dieux. Ces prétentions et ces légendes, les messagers les réfutaient et se dressaient devant ceux qui les soutenaient. Nous trouvons ainsi Abraham qui entreprend de réfuter les arguments de l'adoration des idoles : comment adorer ce qui n'est ni utile ni nuisible ? Et puis la croyance de Moïse est la croyance d'Abraham, une croyance éternelle. »
+
+Ici, monsieur Zemand a souri et a parlé.
+
+Il a dit : « Vous voulez dire la loi de Moïse. »
+
+J'ai dit : « Non, la croyance de Moïse et non la loi. Il y a une différence entre la loi et la croyance. La croyance de Moïse est celle d'Abraham, d'Isaac, de Jacob, de Joseph, de Moïse, de Jésus et de Mahomet, et avant eux d'Adam, de Noé et d'Idris. C'est l'unicité de Dieu, monsieur Zemand : Dieu est Un, sans aucun doute et sans associé. Elle ne change ni ne se modifie, depuis Adam et avant Adam. Quant à la loi, elle est comme le temps : elle change et se modifie selon le besoin et l'époque. Parmi ce qu'interdit la loi, il y a ce qui était permis mais fut interdit comme châtiment, et il y a l'interdit qui est devenu permis pour alléger. »
+
+Il a dit : « Hmmmmmm, quoi, par exemple ? »
+
+J'ai dit : « Pourquoi l'errance dans le désert a-t-elle eu lieu, après l'Exode, et la mort de Moïse ? »
+
+Il a dit : « Parce que nous avons désobéi à Dieu, l'interdiction d'entrer en Terre sainte. »
+
+J'ai dit : « Dieu vous a donc interdit d'y entrer pendant quarante ans, alors que c'était permis. »
+
+Il a ri.
+
+Puis il a dit : « Nous continuerons après le repas. » Les serveurs sont arrivés, chargés de plats de poissons de toutes sortes.
+
+On a posé devant monsieur Zemand un seul plat, avec un seul homard et quelques crevettes, et devant moi des crevettes, du homard, des moules et d'autres choses que je ne connais pas. J'ai regardé monsieur Ezra, qui arrivait de loin.
+
+J'ai dit : « Tout cela est beaucoup trop. »
+
+Il a ri et a dit : « Nous ne sommes pas des juifs. »
+
+Zemand a ri et j'ai ri, et le rire a duré jusqu'à ce que la perplexité, le doute et même l'inquiétude qui étaient dans nos poitrines à tous se soient vidés. Nous avons mangé, et je me suis rappelé que j'avais oublié mes cigarettes dans ma sacoche, dans le bureau de monsieur Zemand, ainsi que le cigare qu'il m'avait donné. Monsieur Zemand l'a deviné et a fait un signe. Ezra est venu.
+
+Zemand m'a dit : « Quelles cigarettes ? »
+
+J'ai dit : « Des Marlboro rouges. » Ezra s'est absenté un instant et est revenu avec un paquet.
+
+Je me suis dit que je n'avais pas fumé depuis des heures. Il était neuf heures passées.
+
+Zemand s'est levé pour aller se laver les mains. J'ai allumé ma cigarette comme après un jeûne. Mon cerveau a bougé de sa place, la paresse a commencé à m'envahir et le sommeil à me poursuivre. Ezra a apporté du thé.
+
+Il a dit : « Je connais cette habitude des Égyptiens, et c'est aussi la mienne. » Je l'ai remercié. J'en ai bu une gorgée, et c'était comme si j'avais pris une drogue qui terrassait mon corps entier : du poisson, une cigarette et un verre de thé. Zemand est arrivé, m'a regardé et a dit : « C'est de l'épuisement. Allons-nous-en. »
 
 Il a regardé sa montre.
 
-Il a dit: &quot; Le temps passe ensemble pendant près de six heures j'ai regardé l'horloge &quot; .
+Il a dit : « Le temps passe. Nous sommes ensemble depuis près de six heures. » J'ai regardé ma montre.
 
-Il riait et me regardait, moi et l'horloge.
+Il a ri, m'a regardé et a regardé la montre.
 
-Il a dit: &quot; Nous avons l'air de partager beaucoup de choses &quot; .
+Il a dit : « Il semble que nous partagions plusieurs choses. »
 
-J'ai ri et dit: &quot; Physique ou moral &quot; .
+J'ai ri et j'ai dit : « Matérielles ou spirituelles ? »
 
-Il a dit: &quot; les deux, et ces derniers ont besoin de plus de sessions pour les juger &quot; .
+Il a dit : « Les deux, et les secondes demandent davantage de rencontres pour en juger. »
 
-J'ai ri, Ezra est venue et s'est assise avec nous.
+J'ai ri. Ezra est venu s'asseoir avec nous.
 
-Zemind lui a dit: &quot; Nous aimerions beaucoup nous asseoir, M. Ahmad, pour jouer dans mon esprit, et je voudrais partager avec vous certains des sujets que nous parlions de &quot; .
+Zemand lui a dit : « Nous aurions aimé rester longtemps. Monsieur Ahmed a joué avec les réglages de ma raison, et j'aurais voulu partager avec toi certains des sujets dont nous parlions. »
 
-Bassim Ezra dit: &quot; Toutes les oreilles &quot; .
+Ezra a souri en disant : « Je suis tout ouïe. »
 
-Que dites-vous, Ahmad, nous continuons d'être embarrassés et dit, en dépit de mon extrême tourment: &quot; C'est bon, Zimond a examiné sa question un peu. &quot;
+Zemand s'est tourné vers moi : « Qu'en dites-vous, Ahmed, continuons-nous ? » J'ai été gêné et j'ai dit, malgré ma grande fatigue : « Aucun problème. » Zemand a posé sa question à Ezra,
 
-&quot; Pouvez-vous résumer la nature de Dieu dans la Torah &quot; .
+en disant : « Peux-tu nous résumer la nature de Dieu dans la Torah ? »
 
-Il a dit: &quot; Oui &quot; .
+Il a dit : « Oui. »
 
-J'ai dit: &quot; Cette question comporte une erreur linguistique involontaire &quot; .
+J'ai dit : « Cette question porte une faute de langue involontaire. »
 
-Il sourit à Ezra et se demandait ce que le Zimbabwe se demandait.
+Ezra a souri, et Zemand a demandé, étonné : « Laquelle ? »
 
-J'ai dit: &quot; Vous demandez le mot de la nature, j'ai dit: &quot; Vous pouvez nous expliquer la nature de Dieu dans la Torah, comme si vous disiez comme vos grands-parents, nous montrer Dieu comme enfer &quot; .
+J'ai dit : « C'est de questionner avec le mot nature. Vous avez dit : peux-tu nous expliquer la nature de Dieu dans la Torah ? C'est comme si vous disiez, à l'instar de vos ancêtres : Fais-nous voir Dieu clairement. »
 
-Tout le monde riait, je me suis installé entre Dieu et la nature.
+Tout le monde a ri. « Car vous avez mis à égalité Dieu et la nature. »
 
-Ici Azra sourit et dit: &quot; Oui, la nature est une créature, alors comment demandons-nous à la créature au sujet du même créateur, nous pouvons nous demander ce que Dieu est dans la Torah &quot; .
+Ici, Ezra a souri et a dit : « Oui, oui, la nature est créée ; comment donc interroger par le créé sur l'essence du Créateur ? Nous pouvons nous interroger sur les attributs de Dieu dans la Torah. »
 
-Zimund a ri.
+Zemand a ri.
 
-Il a dit: &quot; Je n'ai pas de place ici, même le mot involontaire que vous tenez sur &quot; .
+Il a dit : « Je n'ai pas ma place ici. Vous vous arrêtez même sur un mot involontaire. »
 
-J'ai dit souriant, mais nous parlons du créateur, M. Zimund, et il est logique que nous nous tenons en face de l'opérateur: &quot; Surtout si parler du soi divin est concerné &quot; .
+J'ai dit en souriant : « Mais nous parlons du Créateur, monsieur Zemand, et la logique du dialogue veut que nous nous arrêtions sur ce qui est dit, surtout si la conversation touche à l'essence divine. »
 
-Il a dit: &quot; Oui, répéter la question des qualités du créateur dans la Torah &quot; .
+Il a dit : « Oui, je répète la question. Quels sont les attributs du Créateur dans la Torah ? »
 
-Ezra sourit et dit: &quot; Il est le créateur éternel, qui n'a rien à voir avec lui, et il est gentil et enthousiaste, et ses visions sont saintes et infinies, toutes ses qualités &quot; .
+Ezra a souri et a dit : « Il est le Créateur éternel, avant qui il n'y a rien. Il est miséricordieux, bienfaisant et compatissant. Il est le Saint et l'Éternel. Tous les attributs de la perfection sont à Lui. »
 
-Zimend a dit: &quot; Que dit M. Ahmed &quot; .
+Zemand a dit : « Qu'en dites-vous, monsieur Ahmed ? »
 
-J'ai dit: &quot; Dites comme M. Azra dit: &quot; C'est le créateur de tout et non pas en tant que tel. &quot;
+J'ai dit : « Je dis comme monsieur Ezra : Il est le Créateur de toute chose et rien ne Lui ressemble. »
 
-Puis j'ai dit: &quot; Je vais demander, Dieu est-il le créateur de tout? &quot;
+Puis j'ai dit, en adressant la question à Ezra : « Dieu est-Il le Créateur de toute chose ? »
 
-Il a dit: &quot; Oui &quot; .
+Il a dit : « Oui. »
 
-J'ai dit: &quot; Parmi ces choses, il y a sa création de l'homme &quot; .
+J'ai dit : « Et parmi ces choses, il y a Sa création de l'homme. »
 
-Il a dit, "Oui, j'ai dit qu'il est le dieu de tous les humains."
+Il a dit : « Oui. » J'ai dit : « C'est-à-dire qu'Il est un Dieu pour tous les hommes. »
 
-Il a dit: &quot; Oui, c'est leur créateur &quot; .
+Il a dit : « Oui, Il est leur Créateur. »
 
-J'ai dit: &quot; Quelle est la préférence d'un être humain sur l'autre, quelle est son évaluation de sa création, de sorte qu'une partie de sa création est son peuple, sa couverture, sa propre, et les autres des airs? &quot;
+J'ai dit : « Et qu'est-ce qui fait qu'un homme est préférable à un autre ? Quelle est Son évaluation de Ses créatures, pour qu'Il fasse de certaines d'entre elles Son peuple, Ses intimes et Ses proches, et des autres des goyim ! »
 
-Ils demandent trop bien !
+Ezra a bien compris la question !
 
-Zimund sourit comme s'il disait quelque chose à ta réponse, et il va à l'université à Ezra, attendant de répondre.
+Zemand a souri comme pour dire à Ezra : quelle est ta réponse ? Et il s'est tourné tout entier vers Ezra, attendant sa réponse.
 
-Ezra a dit: &quot; Sa préférence est à qui il croit &quot; .
+Ezra a dit : « La préférence, auprès de Lui, est à celui qui croit en Lui. »
 
-J'ai dit, "Si les non-juifs croient en lui, a-t-il une préférence?"
+J'ai dit : « Si un non-juif croyait en Lui, aurait-il la préférence ! »
 
-Ta gueule.
+Ezra s'est tu un peu.
 
-Il a dit: &quot; La croyance n'est que par son messager, qui sont tous en Israël &quot; .
+Il a dit : « La foi en Lui ne vient que par le messager qu'Il a envoyé, et ces messagers sont tous parmi les fils d'Israël. »
 
-J'ai dit: &quot; Si certains humains croient aux prophètes d'Israël, vous avez une préférence &quot; .
+J'ai dit : « Et si certains hommes croyaient aux prophètes des fils d'Israël, auraient-ils la préférence ? »
 
-Il a dit: &quot; Non, parce que les prophètes d'Israël ont construit un bâtiment israélien &quot; .
+Il a dit : « Non, car les prophètes des fils d'Israël sont pour les fils d'Israël. »
 
-J'ai dit: &quot; Et le reste des humains qu'il a créés, où la justice est en elle, j'ai appelé Dieu justice et justice ici. &quot;
+J'ai dit : « Et le reste des hommes qu'Il a créés ? Où est la justice là-dedans ? Vous avez décrit Dieu comme juste, et il n'y a pas de justice ici. »
 
-Puis j'ai dit: &quot; Israël construit à partir de l'atome de qui? &quot;
+Puis j'ai dit : « Les fils d'Israël sont de la descendance de qui !? »
 
-Il a dit: &quot; Jacob &quot; .
+Il a dit : « De Jacob. »
 
-J'ai dit: &quot; Wyakob &quot; .
+J'ai dit : « Et Jacob ? »
 
-Il a dit: &quot; De Ibrahim &quot; .
+Il a dit : « D'Abraham. »
 
-J'ai dit: &quot; et Ismail d'Ibrahim, puis Ibrahim qui? &quot;
+J'ai dit : « Et Ismaël est d'Abraham. Et Abraham, de qui est-il !? »
 
-Il a dit: &quot; s'étend à Noah &quot; .
+Il a dit : « Il remonte à Noé. »
 
-J'ai dit: &quot; Noah &quot; .
+J'ai dit : « Et Noé ? »
 
-Il a dit: &quot; De Shith fils d'Adam &quot; .
+Il a dit : « De Seth, fils d'Adam. »
 
-J'ai dit: &quot; Wishth de &quot; .
+J'ai dit : « Et Seth, de qui est-il ? »
 
-Il a dit: &quot; De Adam &quot; .
+Il a dit : « D'Adam. »
 
-J'ai dit, "Nous sommes tous d'Adam et Adam de Trap" ?
+J'ai dit : « Nous sommes tous d'Adam, et Adam est de poussière !? »
 
-Il a regardé Ezra.
+Ezra m'a regardé.
 
-Il a dit: &quot; Mais nous sommes les gens des Namas et des Prophètes &quot; .
+Il a dit : « Mais nous sommes le peuple de la Loi et des prophètes. »
 
-J'ai dit: &quot; C'est un hommage à vous ou une excitation. &quot;
+J'ai dit : « Est-ce pour vous un honneur ou un reproche ? »
 
-Il a dit: &quot; Oui, c'est honorable, vertu et privilège exclusif pour la construction d'Israël, nous avons plus de deux catégories, deux cents prophètes et un messager &quot; .
+Il a dit : « C'est un honneur, une vertu et un privilège exclusif des fils d'Israël. Nous avons plus de mille deux cents prophètes et messagers. »
 
-J'ai dit: &quot; La fréquence d'envoi des messagers n'est pas la bienvenue, pas loué, pas de préférence, et pas d'honneur &quot; .
+J'ai dit : « Qu'on ait envoyé tant de messagers n'est pas louable, ce n'est pas un éloge. Il n'y a là ni préférence ni honneur. »
 
-Ezra a dit: &quot; Comment donc, vous avez un collier de diamant précieux dans lequel vous êtes seul, et Dieu hérite un père, et ses pierres sont si vastes et petites, et vous êtes le seul qui le possède, et vous possédez des documents pour sa propriété &quot; .
+Ezra a dit : « Comment cela ? C'est comme si vous aviez un précieux collier de diamants qui n'appartient qu'à vous, par Dieu, transmis de père en fils, aux pierres variées, grandes et petites. Vous êtes le seul à le posséder, comme vous possédez les titres de sa propriété. »
 
-J'ai dit: &quot; Pouvez-vous expliquer comment ce contrat unique est réuni et pourquoi il est rassemblé ici &quot; .
+J'ai dit : « Pouvez-vous expliquer comment s'est assemblé ce collier unique, et pourquoi il s'est assemblé ici ? »
 
-Zimond a ri: &quot; Zeduni &quot; .
+Zemand a ri en disant : « Donnez-m'en davantage ! »
 
-Ezra a dit: &quot; Ce contrat unique est assemblé pour inviter le Père Abraham à nous &quot; .
+Ezra a dit : « Ce collier unique s'est assemblé par la prière de notre père Abraham pour nous. »
 
-J'ai dit: &quot; n'a pas eu une invitation dans Ismail et il va faire de lui une grande nation trop &quot; .
+J'ai dit : « N'a-t-il pas eu aussi une prière pour Ismaël, que sa descendance serait nombreuse et qu'Il ferait aussi de lui une grande nation ? »
 
-Il a dit: &quot; Oui, reçu dans la Torah et promis à Dieu d'être une grande nation &quot; .
+Il a dit : « Oui, il y a dans la Torah la promesse de Dieu à Ismaël qu'il serait une grande nation. »
 
-Mais où est le contrat Ismail comme nous avons...
+« Mais où est le collier d'Ismaël, comme celui que nous avons… »
 
-J'ai dit que la question du contrat n'arriverait pas en hâte mais dites-moi &quot; quelle différence entre les deux promesses, sa promesse aux Jacobs et sa promesse à Jésus &quot; .
+J'ai dit : « Nous en viendrons à l'affaire du collier, ne vous hâtez pas. Mais dites-moi, quelle est la différence entre les deux promesses, Sa promesse aux fils de Jacob et Sa promesse à Ismaël ? »
 
-Il a dit: &quot; La différence est claire nous les auteurs et les messagers &quot; .
+Il a dit : « La différence est claire : nous sommes les gens du Livre et des messagers. »
 
-J'ai dit: &quot; Et comme vous avez gagné ces parents &quot; .
+J'ai dit : « Et par quoi avez-vous mérité cette dignité ? »
 
-Ezra a dit: &quot; Ce que je vous ai dit par lettre et livres &quot; .
+Ezra a dit : « Par ce que je vous ai dit, par les messagers et les livres. »
 
-J'ai dit: &quot; Certainement, M. Azra, que beaucoup de messagers ont une réponse, mais avant cela, laissez-moi vous donner un exemple.
+J'ai dit : « Certainement, monsieur Ezra, le grand nombre des messagers a une seule réponse. Mais avant cela, laissez-moi vous donner un exemple. Un malade souffre de maladies diverses et variées, et les médecins viennent à lui parce qu'il se néglige beaucoup et néglige de prendre ses doses de remède, qu'il change, qu'il mélange et qu'il abandonne même souvent. Les visites répétées des médecins sont-elles la preuve de sa distinction et de sa santé !? ou une preuve de maladie… »
 
-M. Zimund a dit : &quot; Non, c'est une preuve de bonne maladie mentale &quot; .
+Monsieur Zemand a dit : « Non, c'est une preuve de sa maladie, clairement et logiquement. »
 
-J'ai dit: &quot; Chaque médecin qui vient à lui ne prend pas ses conseils, mais des médecins qui l'ont viré et enlevé, qui l'ont battu, qui l'a tué, pensez-vous que c'est son avantage &quot; .
+J'ai dit : « Et chaque médecin qui vient à lui, il ne prend pas son ordonnance et n'applique pas son conseil. Il y a même des médecins qu'il a chassés et mis dehors, d'autres qu'il a frappés, et d'autres qu'il a tués. Pensez-vous que ce soit pour lui un privilège ? »
 
-Ta gueule.
+Silence de tous.
 
-J'ai dit: Messieurs, vous avez dans la Torah et personne, que vous êtes les gens du cou, et avec la dureté de votre cou, il envoie de plus en plus. Avec le grand nombre et la proximité de votre cou, il a été constaté qu'il n'y a pas de solution à sa guérison, pas d'espoir de sa vision, de son esprit et de son ouïe.
+J'ai dit : « Messieurs, il est dit chez vous, dans la Torah, et chez personne d'autre, que vous êtes un peuple à la nuque raide. Et avec la raideur de votre nuque, Il en envoyait toujours davantage, dans l'espoir qu'elle s'assouplisse. Et malgré leur nombre et la raideur de votre nuque, Il a trouvé qu'il n'y avait aucun moyen de la guérir, ni aucun espoir dans son regard, sa raison et son ouïe. Il a donc retiré le privilège, provisoire et conditionné par l'écoute et l'obéissance, de cette préférence. Le grand nombre des messagers est un reproche pour vous, à cause de votre manque de foi. »
 
-Zemind a ri et a dit: &quot; Le copain est pâle, il n'a pas prêté attention au bénéfice de Zimend &quot; .
+Zemand a ri et a dit : « Un ami vous entraîne avec lui. » Ezra n'a pas saisi l'intention de la parole de Zemand.
 
-Ezra a dit: &quot; Immédiatement après avoir pensé que M. Zimond était d'accord avec moi, il n'a pas retiré le privilège, vous pensez qu'il a retiré &quot; .
+Ezra a dit aussitôt, croyant que monsieur Zemand m'approuvait : « Le privilège n'a pas été retiré. Pensez-vous qu'il l'ait été ? »
 
-J'ai dit, "Je ne crois pas" ?
+J'ai dit : « Je ne le pense pas. »
 
-Je suis sûr qu'il a tiré.
+« Je suis certain qu'il a été retiré. »
 
-Il a dit: &quot; Comment et quand &quot; .
+Il a dit : « Comment et quand ? »
 
-J'ai dit: &quot; Le cou dur, qui est la raison d'envoyer plus de messagers, est contenu dans le voyage ethnique que Musa m'a appelé Dieu: &quot; J'ai vu ce peuple et si c'est le peuple dur du cou, les gens plus petits sont irradiés &quot; .
+J'ai dit : « Pour la nuque raide, qui est la cause de l'envoi de messagers toujours plus nombreux, il est écrit dans le livre du Deutéronome. Moïse dit : le Seigneur m'a parlé, disant : (J'ai vu ce peuple, et c'est un peuple à la nuque raide). Et Josué n'a-t-il pas dit : »
 
-(Israël a gelé comme une vache sauvage) ou a retiré le privilège dans le voyage de 18, préserver la santé, parce que c'est un nombre très spécial, mais du livre des chrétiens, les nombres peuvent différer entre vous et eux, mais n'importe qui dit Dieu à Moïse.
+« (Israël s'est emballé comme une vache rétive) ? Quant au retrait du privilège, il est écrit dans le Deutéronome, 18, 18. Je connais par cœur le chapitre et le verset, car c'est un nombre très particulier, mais il vient du livre des chrétiens, et peut-être que les nombres diffèrent entre vous et eux. Le verset, lui, est le même, la parole de Dieu à Moïse : »
 
-&quot; Je jette un prophète du milieu de leurs frères comme vous, fais mes mots dans sa bouche, leur parle tout ce que je recommande &quot; , et puis dans l'ethnicité, il a aussi dit: &quot; Il est venu du Sinaï, les a fait briller de Sahir, rumeur du mont Faran, avec 10 mille phères et a ensuite reçu une bouée &quot; .
+« (Je leur susciterai un prophète du milieu de leurs frères, comme toi, et Je mettrai Mes paroles dans sa bouche, et il leur dira tout ce que Je lui commanderai). Puis, dans le Deutéronome aussi, il a dit : Il est venu du Sinaï, Il s'est levé pour eux de Séir, Il a resplendi du mont Parân, et avec Lui sont venus dix mille saints. Puis ce qui est venu sur la langue d'Isaïe : »
 
-Le messager qui sort de la Chambre de la Mecque a retiré le privilège, monsieur, et pour tous, pouvez-vous, Monsieur Azra, m'expliquer la signification des textes sacrés susmentionnés, et il y en a des centaines. &quot;
+« (Le serviteur, le messager, qui sort des demeures de Qédar.) Le privilège a été retiré, monsieur, et pour toujours. Voulez-vous bien, monsieur Ezra, m'expliquer le sens des textes sacrés que je viens de citer ? Et il y en a des centaines. »
 
-M. Zimund à Ezra Shaqa, avez-vous une copie de la Torah pour vérifier ce discours et ces textes ? Il a dit: &quot; Ce sont des textes de la Torah, mais leur interprétation est différente, pas comme M. Ahmed pense &quot; .
+Monsieur Zemand s'est tourné vers Ezra en riant : « As-tu un exemplaire de la Torah, pour que nous vérifiions ces paroles et ces textes ? » Ezra a ri et a dit : « Ce sont des textes de la Torah, mais leur interprétation est différente. Ce n'est pas comme le pense monsieur Ahmed. »
 
-J'ai dit: &quot; je ne vais pas poser beaucoup de questions sur l'interprétation et les différences de vos scientifiques en elle, mais l'endroit est incontesté.
+J'ai dit : « Je ne vous interrogerai pas beaucoup sur les interprétations et les désaccords de vos savants à leur sujet, mais sur le lieu il n'y a pas de désaccord. Dites-moi seulement, au sujet du pays de Qédar ou des monts de Parân : où sont-ils ? »
 
-Ezra m'a regardé, puis au Zimbabwe.
+Ezra m'a regardé, puis a regardé Zemand.
 
-Il a dit: &quot; Il est le pays de la Mecque, et nous, ou moi comme Azra, croyons que Muhammad Nabi est arabe & quot; .
+Il a dit : « C'est le pays de La Mecque. Et nous, ou moi, Ezra, nous croyons que Mahomet est un prophète pour les Arabes. »
 
-J'ai dit: &quot; C'est autre chose, un autre sujet. &quot;
+J'ai dit : « C'est une autre chose et un autre sujet. »
 
-Mais je dis, &quot; Le prophète ment-il, M. Ezra &quot; .
+« Mais je dis : le prophète ment-il, monsieur Ezra ? »
 
-Il a dit: &quot; Non &quot; .
+Il a dit : « Non. »
 
-J'ai dit Muhammad a dit: &quot; Il est un messager pour tous les gens, pas pour les Arabes, pour les juifs qui monopolisent Dieu, et non les chrétiens est un messager pour tous les humains créés par Dieu d'Adam, c'est-à-dire la justice &quot; .
+J'ai dit : « Mahomet a dit qu'il est un messager pour tous les hommes, non pour les Arabes, ni pour les juifs, qui monopolisent Dieu, ni pour les chrétiens. Il est un messager pour tous les hommes que Dieu a créés d'Adam. Voilà la justice. »
 
-Il a dit: &quot; Quelle est la raison du retrait de la concession comme vous dites &quot; .
+Il a dit : « Quelle est la raison du retrait du privilège, comme vous dites ? »
 
-J'ai dit, M. Azra: &quot; Vous voulez que le roi du monde rêve d'un faux royaume, envoyez à vous qui dit que le royaume de Dieu n'est pas dans ce monde mortel &quot; .
+J'ai dit : « Monsieur Ezra, vous êtes allés trop loin dans la désobéissance. Vous avez voulu la royauté de ce monde, vous rêviez d'un royaume éphémère, et Il vous a donc envoyé quelqu'un qui dit que le royaume du Seigneur n'est pas dans ce monde changeant et périssable. »
 
-Mais vous n'avez pas accepté ses paroles et vous n'avez pas travaillé votre esprit en l'appelant, vous l'avez accusé de rajeunissement ?
+« Mais vous n'avez pas accepté ses paroles ni appliqué votre raison à son appel. Vous l'avez plutôt accusé de blasphème !? »
 
-J'ai regardé Zemind et n'ai pas poursuivi en ce temps accéléré parce que le royaume de Dieu est une éternité, et l'éternité n'est pas cohérente avec la création du temps du mouvement des fruits, tous à la mort.
+J'ai regardé Zemand et j'ai poursuivi : « Non dans ce temps qui s'accélère, car le royaume du Seigneur est éternel, et l'éternité ne s'accorde pas avec le temps, créé du mouvement des sphères. Tout va vers sa disparition. »
 
-Il vous a dit : « Honnêtement, ce que vous voulez n'est pas vrai, comme manger du sang d'un arbre pour l'immortalité, la désobéissance à Dieu, M. Ezra, quand vos mensonges et la destruction de votre royaume ont été détruits, vous vouliez le tuer.
+« Il vous a dit franchement que ce que vous souhaitiez n'était pas juste, que cela ressemblait à l'acte d'Adam mangeant de l'arbre pour chercher l'éternité, une désobéissance au Seigneur, monsieur Ezra. Et quand il a dévoilé votre mensonge et détruit votre royaume, vous avez voulu le tuer, et même le crucifier, pour que la terre soit souillée et qu'il soit maudit selon le texte de la Torah, qui dit : Maudit soit quiconque est pendu au bois. Vous avez voulu ruser avec Dieu en tuant Son messager et en le crucifiant, pour pouvoir dire qu'il n'était pas un messager, car on ne crucifie qu'un maudit, chassé de la miséricorde de Dieu. Ici se sont réunis la désobéissance, le crime de meurtre, le blasphème envers le Seigneur et l'exploitation du texte, et le privilège a donc été retiré. » Ezra s'est tu.
 
-Il a dit: &quot; Jésus Christ &quot; .
+Il a dit : « Vous voulez parler de Jésus-Christ ? »
 
-J'ai dit, &quot; D'autre part, un prophète et aucun messager ne sont venus après vous, plus de 600 ans, ni un prophète ni un messager, torture, abandon et servitude des civilisations égyptiennes, ancestrales, romaines et perses? &quot;
+J'ai dit : « Et de qui d'autre ? Vous est-il venu après lui un prophète ou un messager ? Plus de six cents ans sans prophète ni messager, mais la dispersion, le tourment, l'exil et la servitude sous des civilisations païennes, égyptienne, ptolémaïque, romaine et perse !? »
 
-C'est toujours votre punition dans la Torah quand vous incompétent Dieu pour vous envoyer ceux qui vous appellent de mauvaises souffrances, mais vous, malheureusement, avez épuisé Dieu &apos; le crédit d'un peuple de vertu aux deux mondes, rien que parce qu'il y croit, est proche de lui et prie à lui, à un peuple paralysant avec éclat parmi les peuples, ici il regarde M. Zimund Smileing.
+« C'est toujours là votre châtiment dans la Torah : quand vous désobéissez à Dieu, Il vous envoie quelqu'un qui vous inflige un dur tourment. Mais, hélas, vous avez épuisé votre crédit auprès de Dieu, passant d'un peuple qu'Il avait préféré aux mondes, pour la seule raison qu'il croyait en Lui, se rapprochait de Lui et Le priait, à un peuple rejeté par Lui, objet de Sa colère, dispersé parmi les peuples. » Ici, monsieur Zemand m'a regardé en souriant.
 
-Il a dit: &quot; Allons-y, nous avons été chuchotés de plus d'une heure et nous avons pris du temps à nouveau &quot; .
+Il a dit : « Allons, partons. Nous étions sur le point de sortir il y a plus d'une heure, et le temps nous a pris de nouveau. »
 
-J'ai dit, &quot; je ne dois pas vous inviter à l'Islam, ni attendre les louanges, aucun triomphe, aucune défaite, n'est juste un débat qui a réuni &quot; .
+J'ai souri et j'ai dit à Ezra : « Je ne vous appelle pas à l'islam, et je n'attends ni éloge ni blâme, ni victoire ni défaite. Ce n'est qu'une discussion où une chose en a amené une autre. »
 
-Ezra a dit: &quot; Non, nous nous efforçons d'atteindre le royaume de Dieu, et nous en avons atteint une grande partie. Vous voyez l'État d'Israël maintenant &quot; .
+Ezra a dit : « Non, non, nous cherchons à réaliser le royaume du Seigneur, et nous en avons réalisé une grande part. Vous voyez l'État d'Israël aujourd'hui. »
 
-Vous pensez rester dans le royaume de Dieu, ceux-ci sont finalement impossibles pour la parole de Dieu d'être basé sur un autel commun, et il est impossible pour Dieu d'accepter un bateau volé, ou un royaume avec un Caffrey, si vous voulez le tuer ou le réparer.
+J'ai dit : « Avec ses laïcs, ses buveurs de vin, ses tueurs d'enfants et ceux qui mendient l'aide des associateurs et des mécréants !? Vous croyez établir le royaume du Seigneur ? Loin de là, frère Ezra ! Il est impossible que la parole de Dieu se dresse sur l'autel d'un associateur, comme il est impossible que Dieu accepte une offrande volée, ou établisse un royaume avec l'arme d'un mécréant, qui est à vos yeux un mécréant maudit que vous voudriez tuer ou crucifier. Quelle dissimulation, quel faux-fuyant et quelle hypocrisie que de prendre quiconque a désobéi à Dieu comme moyen de réaliser le royaume de Dieu, à ce que vous prétendez ! »
 
-J'ai dit, &quot; Vous êtes encore dans votre noirceur, mais laissez-moi vous dire que les musulmans comme vous disent ce qu'ils ne font pas, et ils enlèvent à ces dissidents, aussi, qui échangent leur argent et les protègent de leurs propres règles, ni vous ni nous, M. Siond, le peuple élu de Dieu, ou le bien des nations, nous sommes pleins de misère, de misère et de tromperie.
+J'ai dit : « Vous errez toujours en aveugles dans votre égarement. Mais laissez-moi vous dire une vérité : les musulmans aussi disent ce qu'ils ne font pas, et ils prennent eux aussi ces associateurs pour alliés, qui font commerce de leur argent et les protègent par leurs bases. Ni vous ni nous, monsieur Zemand, ne sommes le peuple élu de Dieu ou la meilleure des nations. Nous sommes des nations pleines d'égarement, de mensonge, d'hypocrisie, de fraude et de tromperie. Nous sommes tous loin de Dieu et du vrai royaume de Dieu, avec de faux royaumes, et loin des enseignements lumineux des prophètes de Dieu, qu'ils soient de la Torah, de l'Évangile ou du Coran. Dans ce malheur, nous sommes pareils. Mais, en vérité, ce n'est pas une proposition universelle, car la proposition universelle est fausse : il y a, là et ici, parmi les gens du Livre, une communauté droite qui récite les versets de Dieu en se prosternant, parmi nous, parmi vous et parmi d'autres que nous, qui L'adorent et agissent avec justice. »
 
-M. Zimund m'a regardé sourire.
+Monsieur Zemand m'a regardé en souriant.
 
-Il a dit: &quot; Il doit y avoir une autre réunion avec vous, Ezra, mais nous devons marcher &quot; .
+Il a dit : « Il faut une autre rencontre avec toi, Ezra, mais nous devons partir. »
 
-Ezra a dit: &quot; Oui, je dois vous supplier, M. Ahmed &quot; .
+Ezra a dit : « Oui, oui, il le faut, et je vous en prie, monsieur Ahmed. »
 
-J'ai dit: &quot; Je suis ici pour lui donner à tout moment &quot; .
+J'ai dit : « Je suis là, si Dieu le veut, à tout moment. »
 
-Ximond a dit: &quot; Mais nous avons tellement apprécié que ce fut un grand dialogue et une réunion de haut niveau, et il a invité Ximend Azra à la même chaleur de la réception, et laissez-moi inverser ma réunion &quot; .
+Zemand a dit : « Mais nous y avons pris beaucoup de plaisir. C'était un dialogue magnifique et une belle soirée. » Zemand a pris congé d'Ezra avec la même chaleur qu'à l'arrivée, et Ezra a pris congé de moi tout autrement qu'il ne m'avait reçu.
 
-Il a dit: &quot; Vous devez revenir &quot; .
+Il a dit : « Il faut que vous reveniez. »
 
-Il a dit que vous étiez arabe: &quot; Je doute de votre guerre &quot; .
+Et il a dit en riant : « Êtes-vous arabe ? Je doute de votre arabité. »
 
-Je vous l'ai dit, je suis égyptien et je ne suis pas arabe: &quot; Et M. Zimend connaît l'histoire &quot; .
+J'ai dit en riant : « Je suis égyptien et non arabe, et vous et monsieur Zemand connaissez l'histoire. »
 
-Zemind a ri et a emménagé dans la voiture, et m'a donné Ezra Cart avec ses numéros, le remerciant beaucoup pour la chaleureuse réception et l'hospitalité, est venu avec moi à la porte.
+Zemand a ri et s'est dirigé vers la voiture. Ezra m'a donné une carte avec ses numéros. Je l'ai beaucoup remercié de son accueil chaleureux et de sa généreuse hospitalité. Il est sorti avec moi jusqu'à la porte, et le voiturier a amené la voiture.
 
-Ezra m'a dit: &quot; Si vous pouvez commercialiser vous &quot; .
+Ezra m'a dit : « Si c'est possible, conduisez, vous. »
 
-J'ai dit: &quot; C'est bon &quot; .
+J'ai dit : « Pas de problème. »
 
-Il l'a regardé.
+Zemand l'a regardé.
 
-Il a dit: &quot; Vous êtes celui qui a échoué &quot; .
+Il lui a dit : « C'est toi qui es devenu vieux. »
 
-Zera a ri, Zemind s'est assis à sa place, un chauffeur, un long silence entre nous, regarder la route, se concentrer sur la conduite, était une belle voiture, un velours dedans, et l'isolement vous donne l'impression que vous êtes assis sur un canapé dans le salon, regarder votre TV, ramener ma tête, et j'ai besoin de dormir, regarder Ximond.
+Ezra a ri. Zemand s'est installé au volant. Le silence entre nous a duré. Je suivais la route et lui se concentrait sur la conduite. C'était une belle voiture. Son intérieur de velours et son insonorisation vous donnent l'impression d'être assis sur un canapé, au salon, à regarder votre télévision. J'ai renversé la tête en arrière, car j'avais besoin de sommeil. Zemand m'a regardé,
 
-Il a dit: &quot; Votre esprit a travaillé si dur &quot; .
+en disant : « Vous avez beaucoup fatigué votre raison. »
 
-J'ai dit: &quot; je parlais à mon cœur, pas à mon esprit, j'ai utilisé mon esprit pour demander les textes qu'il garde, mais Dieu sait que M. Zimund je parle avec le coeur &quot; .
+J'ai dit : « Je parlais avec mon cœur, non avec ma raison. Je me servais de ma raison pour aller chercher les textes qu'elle conserve, mais, Dieu le sait, monsieur Zemand, je parlais avec le cœur. »
 
-Il a dit, "Je le sens, pas même dans tes mots, ni par précaution, tu vas aller comme un cheval, personne ne va t'arrêter, et c'est avec plaisir que tu es une personne indifférente, tu n'as même pas pensé que tu perdrais l'homme avec qui tu as été, tu es très heureux, je trouve juste un peu inhabituel ou je glisse pour quelque chose.
+Il a dit : « Je l'ai senti. Il n'y a pas de faux-fuyant dans vos paroles, ni même de précaution. Vous vous élanciez comme un cheval que personne n'arrête, et c'est une des choses qui m'ont rendu heureux. Vous êtes quelqu'un qui ne flatte pas. Vous n'avez même pas pensé que vous pourriez perdre l'homme avec qui vous avez une grande affaire. J'étais heureux, Ahmed. Je trouve rarement quelqu'un qui ne me flatte pas ou ne me courtise pas pour conclure quelque affaire ou pour que je fasse quelque chose pour lui. J'ai aimé cela. » J'ai eu honte.
 
-J'ai dit: &quot; Je souhaite être de bonne foi moi-même et pour vous et les autres &quot; .
+J'ai dit : « J'espère être digne de la bonne opinion que j'ai de moi-même, et que vous et les autres avez de moi. »
 
-Nous avons obtenu la station, tout le monde attendait, mais le visage d'Helen était clairement inquiet quand elle la voyait, légèrement soulagée, et Frederick était toujours dans ses vêtements.
+Nous sommes arrivés au complexe. Tout le monde attendait, et le visage de Helen portait une inquiétude qui se voyait clairement. Elle s'est un peu détendue et s'est avancée vers la voiture. Frederick était encore dans les mêmes vêtements.
 
-Zemend regrette tout le monde.
+Zemand s'est excusé auprès de tous.
 
-Helen a dit: &quot; Non, pas même Mobile &quot; .
+Helen a dit : « Pas même le téléphone portable ! »
 
-Il a dit: &quot; Oui, en riant, je veux des vacances &quot; .
+Il a dit en riant : « Oui, je veux des vacances. »
 
-Helen sourit et dit : "L'important, c'est que tu vas bien...
+Helen a souri et a dit : « L'important, c'est que vous alliez bien… »
 
-La relation de Zimond avec Helen n'est pas seulement une directrice d'entreprise, mais elle est une sponsor de M. Zimund.
+La relation de Zemand et de Helen n'est pas seulement celle d'une directrice des affaires ; elle est de ceux qui veillent sur monsieur Zemand. C'est ce que j'ai vu.
 
-Il a emmené Ximond à mon coude et m'a emmené loin de tout le monde.
+Zemand m'a pris par le coude et a marché avec moi loin de tous.
 
-Il a dit: &quot; Il est ici demain, nous allons nous rencontrer et parler le matin, prendre le petit déjeuner ensemble &quot; .
+Il a dit qu'il serait là demain : « Nous nous rencontrerons et nous parlerons le matin, et nous prendrons le petit déjeuner ensemble. »
 
-J'ai dit: &quot; Avec plaisir, sûrement &quot; .
+J'ai dit : « Avec grand plaisir, bien sûr. »
 
-Laissez-moi aller, Zemind, et le chauffeur conduisait Zemend dans le dos et je ne sais pas où il vit dans la station. &quot;
+Zemand a pris congé de moi. C'était maintenant le chauffeur qui conduisait la voiture, et Zemand est monté à l'arrière. Je ne sais pas où il passe la nuit dans le complexe.
 
-Frederick est venu avec moi à mon domicile et voulait savoir où nous sommes allés.
+Frederick est venu, impatient, et m'a accompagné jusqu'à mon logement. Il voulait savoir où nous étions allés.
 
-J'ai dit: &quot; Je ne sais pas où je n'ai pas remarqué &quot; .
+J'ai dit : « Je ne sais pas, un endroit auquel je n'ai pas fait attention. »
 
-Et ce dont nous avons parlé. &quot;
+« Et de quoi avez-vous parlé ? »
 
-J'ai dit: &quot; Beaucoup &quot; .
+J'ai dit : « De beaucoup de choses. » Il a dit : « Et l'affaire ? »
 
-J'ai dit: &quot; Ne faites pas attention à lui &quot; .
+J'ai dit : « Nous n'y avons même pas pensé. »
 
-Puis j'ai ri, j'ai l'air étrange, j'ai eu la villa et j'ai appelé Fred.
+Puis j'ai ri. Il m'a regardé avec étonnement. Je suis arrivé à la villa et j'ai pris congé de Fred.
 
-J'ai dit: &quot; Je suis tellement épuisé et je dois dormir bonne nuit &quot; .
+J'ai dit : « Je suis très épuisé et j'ai besoin de dormir. Bonne nuit. »
 
-Permettez-moi de dire: &quot; Numa Hanoa, je l'ai trouvé appeler à nouveau M. Ahmed Shuntatek vous avez oublié à M. Zimend &apos; bureau &quot; .
+Il a pris congé de moi et a dit : « Dormez bien. » Puis je l'ai entendu m'appeler de nouveau : « Monsieur Ahmed, votre sacoche ! Vous l'aviez oubliée dans le bureau de monsieur Zemand. »
 
-Souris. J'ai la tête.
+J'ai souri et je me suis pris la tête.
 
-Je lui ai dit: &quot; Dieu merci, il a mes papiers et la souris &quot; .
+Je lui ai dit, étonné : « Dieu soit loué ! Il y a dedans mes papiers et mon portable. »
 
-Sentez et dites: &quot; C'est bon de parler le matin &quot; .
+Il a souri et a dit : « Ce n'est rien. Nous parlerons demain matin. »
 
-Je suis entré dans la villa et je suis physiquement épuisé, mais mon esprit a commencé à revoir ma journée, changé mes vêtements, est allé à la lumière, recueilli l'âge, le Maroc et le dîner!
+Je suis entré dans la villa, épuisé de corps, mais ma raison s'est mise à repasser ma journée. J'ai changé de vêtements, je suis allé faire mes ablutions et j'ai réuni les prières de l'après-midi, du couchant et du soir !
 
-Puis j'ai jeté mon corps dans le lit et je suis allé avec moi-même et ce qui s'est passé à mon jour, mais j'ai ouvert la porte, et j'ai trouvé un homme avec un chevalier de fruits et d'autres choses et m'ai donné une enveloppe bleue qui a ouvert l'enveloppe, et j'ai trouvé un message d'Hélène sur les mouvements du matin de M. Zimond, la date et le lieu du petit déjeuner, et si j'avais des amendements qu'il voulait envoyer, M. Zimond commencerait sa journée à 6:
+Puis j'ai jeté mon corps sur le lit et je suis parti avec moi-même et avec ce qui s'était passé dans ma journée. Mais le bruit de la porte m'a fait me lever. J'ai ouvert et j'ai trouvé un homme portant un plateau de fruits et d'autres choses, qui m'a remis une enveloppe bleue. J'ai ouvert l'enveloppe et j'y ai trouvé une lettre de Helen, sur les déplacements de monsieur Zemand le matin et sur l'heure et le lieu du petit déjeuner ; si j'avais des modifications, elle souhaitait que je les lui envoie. Monsieur Zemand commence sa journée à six heures du matin par une demi-heure de marche, va au gymnase pendant une demi-heure, puis retourne à sa résidence. Son petit déjeuner est prêt à huit heures et demie. Il aura lieu dans sa retraite si le temps est doux, sinon dans sa résidence. Avec mes remerciements, Helen. Il était près d'une heure du matin. Je suis retourné au lit et j'ai dormi très profondément, sans penser à quoi que ce soit…
 
 <!-- translated -->
