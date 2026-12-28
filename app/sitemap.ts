@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getArabReadingChapters, getBookChapters } from "@/lib/books";
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://ahmedmadkour.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const arab = getArabReadingChapters();

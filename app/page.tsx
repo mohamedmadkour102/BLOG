@@ -27,7 +27,6 @@ export default async function HomePage() {
         <div aria-hidden className="ornament mt-3 text-xs">
           ◆
         </div>
-        <p className="mx-auto mt-4 max-w-md text-[1.02rem] leading-8 text-[var(--muted)]">{t.homeLead}</p>
       </section>
 
       <section className="mt-10 grid gap-5 md:grid-cols-2" aria-label={t.books}>

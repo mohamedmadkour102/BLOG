@@ -21,16 +21,18 @@ const plex = IBM_Plex_Sans_Arabic({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ahmedmadkour.vercel.app"),
   title: {
-    default: "أحمد مدكور — مدونة الكتب",
+    default: "أحمد مدكور — كاتب وروائي",
     template: "%s | أحمد مدكور",
   },
-  description: "مدونة أحمد مدكور: اقرأ عرب التية والكرسي الإبراهيمي المقدس من الهاتف.",
+  description: "موقع الكاتب أحمد مدكور: اقرأ عرب التية والكرسي الإبراهيمي المقدس.",
   openGraph: {
-    title: "أحمد مدكور — مدونة الكتب",
-    description: "مدونة أحمد مدكور لقراءة الكتابين من الهاتف.",
+    title: "أحمد مدكور — كاتب وروائي",
+    description: "اقرأ عرب التية والكرسي الإبراهيمي المقدس.",
     locale: "ar_SA",
     type: "website",
+    images: ["/images/author.jpg"],
     siteName: "أحمد مدكور",
   },
   robots: {
