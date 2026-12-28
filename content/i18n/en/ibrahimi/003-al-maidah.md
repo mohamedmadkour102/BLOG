@@ -1,1258 +1,1258 @@
 ---
-title: Brahimi table
+title: The Abrahamic Table
 slug: al-maidah
 chapterNumber: 3
 published: true
 ---
 
-## Chapter I
+## Chapter One
 
-## Brahimi table
+## The Abrahamic Table
 
-I rode from King Abdulaziz airport in Saudi Arabia, flying to America, flying at John Kennedy Airport in New York, I had one hour for another plane to Florida that went wandering at the airport, wandering around, looking at the vast, shaped and objective collection, from skin to tongue cloth, and with the destruction of everyone else's destinations, but he's waiting for this mind that made him a long journey.
+I boarded at King Abdulaziz Airport in Saudi Arabia, bound for America. The plane landed at John F. Kennedy Airport in New York, and I had one hour before another plane to Florida. I went wandering about the airport, my mind elsewhere, looking at the great crowd, so different in form and in matter, from the colour of the skin to the confusion of tongues. Though everyone's direction was different, they were all brought together by this mind to which God gave such standing, and to which He made so much of His creation subject. And in the end each one is waiting for his flight.
 
-All my thoughts at the meeting I travelled for, carrying people's honesty and hard-to-handedness, I'm on a date a few days before I meet a man who's less than met him, and my information about him is little, but I don't know about him, but I don't just want to be the owner of the show.
+All my thoughts were on the meeting for which I had travelled, laden with people's trust and with the difficulty of the matter. In a few days I had an appointment to meet a man whom few have met. I had little information about him. I knew nothing of him except what he owned in this world: tourist resorts, oil wells and gold mines. Nobody knows these people and nobody mixes with them. And I was not the only one who carried the fear of the meeting. There was a group of owners of the offer, and of middlemen, whose whole concern was that they did not want to lose the man!?
 
-And don't waste the deal, which could be their age deal.
+Nor did they want to waste the deal, which might be the deal of their lives.
 
-I moved from New York and I landed Orlando International Airport, and I was receiving the most eager to meet Mr. Frederick, the salary for meeting and guarding all the care of the man, who wants nothing but to keep him close to him, to finish the deal, to have one of the young people who appears to be a South American, and another is an American, an American, an alien, an American, an American, an American, and an American, an American, archand an American.
+I moved on from New York and landed at Orlando International Airport. Waiting to receive me was the man most anxious about the meeting, Mr. Frederick, who had arranged it, who cared about the man above all, and who wanted nothing except to keep his closeness to him and to complete the deal. With him was a young man whose features suggested that he was South American. Such is America, a strange mixture of human beings in language, skin and tongue. It is as though God made America so that all the different children of man might live on its land, different in language, religion and race. This one is African American, another Latin American, this one is European and this one is Arab. Each has his origin and his language, the colour of his skin and his point of reference, even if he has never seen his mother country…
 
-I took my trunk and got in the car, and it was full talk about the meeting plan, what to do and say to the man, what he loves and hates, but I didn't care much, so I don't like to dictate to one way or how to talk, until we got to a big resort in the city of Tampa on the Atlantic Bay of Mexico, who was in the reception of Mr. Helen, the producer and the right hand in Florida.
+He took my bag and I got into the car with him. The whole conversation was about the plan of the meeting, what had to be done and said with the man, what he liked and what he disliked. But I did not pay much attention, for I do not like anyone to dictate to me how to make an offer or how to speak. He talked until we reached a large resort in the city of Tampa, overlooking the Gulf of Mexico, which joins the Atlantic Ocean. Waiting to receive me was Mrs. Helen, the manager of the resort and Mr. Zemand's right hand in Florida.
 
-With a smile from her and a warm welcome with a smile from me she said: &quot; You're too tired, Mr. Medcour, the journey is hard &quot; .
+With a smile, and after a warm welcome, met by a smile of mine, she said: “You must be very tired, Mr. Madkour. It is a hard journey.”
 
-Frederick said: &quot; Yes, it's hard &quot; .
+Frederick said: “Yes, it is hard.”
 
-He smiled, but with the baptism of travel, he had the fun of the road, not the heat of access; Helen laughed and said: &quot; Mr. Ahmad must have his whole life a path &quot; .
+And he smiled: “But with Ahmed, travel has the pleasure of the road, not the warmth of arrival.” Helen laughed and said: “Then Mr. Ahmed's life must be all road.”
 
-I said: &quot; Yes, we are all on the road &quot; .
+I said: “Yes. We are all on a road.”
 
-He smiled quietly.
+She gave a quiet smile.
 
-She said: &quot; Go ahead &quot; .
+She said: “Please, come in.”
 
-We went into a big lobby and sat down.
+We went into a large hall and sat down.
 
-She said: &quot; I won't be long for you, just a few minutes when we plan together to meet Mr. Zimond &quot; .
+She said: “I will not keep you long. Just a few minutes, in which we can plan together for the meeting with Mr. Zemand.”
 
-I said: &quot; Yes, of course &quot; .
+I said: “Yes, certainly.”
 
-She said with a spontaneous smile before talking about meeting, I have a question, &quot; I'm not leaving here &quot; .
+She said, with a spontaneous smile: “Before we talk about the meeting, I have a question. I am here, I do not leave.”
 
-Then I followed a laugh like the breeze on the winds, how do you say we're on the road?
+Then she went on, with a laugh like the passing of a breeze over stems of basil: “How can you say that we are on a road?”
 
-I said, &quot; Nothing seems to you and the truth, whether you're a resident or a mover, the whole world is a road, and the sense of stability is a delusional sense, even if a man thinks he's a resident or stable one; the road is moving, the wireless movement doesn't stop.
+I said: “A thing is to you as it appears to you. But the truth is that, whether you stay or move, the whole world is a road, and the feeling of being settled is an imagined feeling. Even if a man thinks that he is still or settled, the road is moving, and the motion of the spheres does not stop. So you, madam, are moving and changing and being altered, even if you think you are still. Time is passing with you and through you. Time is a fast train that takes from you, and you see the signs of the change even in the features of your face. What matters is that you realise that you are on the road…”
 
-Helen laughed and said: &quot; Death is dying, Mr. Ahmad, when we think about the true way &quot; .
+Helen laughed and said: “Death dies, Mr. Ahmed, when we reflect on the truth of the road.”
 
-I said, &quot; is the last thing that dies at the end of the road &quot; .
+I said: “It is the last thing to die, at the end of the road.”
 
-She said: &quot; Let us be optimistic &quot; .
+She said: “Let us be optimistic.”
 
-I said: &quot; Yes on the road must be optimized as necessary &quot; .
+I said: “Yes. On the road one must have hope, as one must reflect.”
 
-She said: &quot; Jesus Christ says I'm right, way and life &quot; .
-
-Smile.
-
-I said, &quot; Here, he will enter another battle that may seem to contradict the road between the road and the one who left the road &quot; .
-
-She said: &quot; The faith in Jesus gives you the way, the benefit of the road and the end of the road &quot; .
-
-I said: &quot; Yes, indeed, but if we wish his words on the side of the road, as an indicative sign, we understand what is right, we walk the road and touch life forever &quot; .
-
-Looking at Frederick with a smile dictated by the sun, she said that the words of Jesus were clear on the way and made it clear and perfect for life with a smile from me: &quot; Your apparent interpretation, meaning beautiful and right &quot; .
-
-She said: &quot; How &quot; .
-
-I said: &quot; The chorus was not meant to be in the world, to be settled, to be assured or to stay on the road &quot; .
-
-It's an embodied path to the fact that people walk behind it, it's torch this way for those who wanted the eternal light; but with his death the torch went out, the roads changed, the people changed his words, and then the concept changed, even though his way was life, if we knew the way!
-
-But unfortunately, he left the path of Jesus and invented different ways and paths; he said between her lines that you were on a road that would end, and he explained that the son of a man did not find what his head was.
-
-An admirable look from Helen.
-
-She said: &quot; Jesus Christ &quot; .
-
-I said: &quot; Yes &quot;
-
-Didn't I say, Madam, my kingdom is not from this world, or in this world &quot; .
-
-Helen shut up so much.
-
-Frederick said: &quot; I didn't tell you &quot; .
-
-She said: &quot; Yes, yes, we must sit a lot and smile.
-
-And then she said, "You must rest, Mr. Zimund will arrive soon, and you will only have a few minutes, and then I'm just the way and I laughed...
-
-She then said: &quot; Lafredric, I will escort Mr. Medcour to his successor &quot; .
-
-You took me to a villa from a big spa.
-
-She said, &quot; I'll let you rest, but with a promise to have coffee together tomorrow if you want &quot; .
-
-I said: &quot; Yes, why do we have no day and night to meet Mr. &quot; .
-
-She said: &quot; Yes it arrives after tomorrow morning &quot;
-
-I smiled and filled with my head, Helen went out and went to the bathroom and then prayed and then fell asleep.
-
-The next morning, for a whole day, I've known a lot of spa workers as usual, and I love it.
-
-Sweet and committed, she was East Shiva in the resort, and we talked a lot and I wouldn't be long here.
-
-### Bye.
-
-I've been trying to call Mr. Zimund into my imagination, and I've asked all the employees about him, and they don't know anything about him, limited visits, he may sit in the year, but if there's a few days too, he doesn't mix and he doesn't talk to anyone, even Roger, who works in security, and for more than 10 years he hasn't talked to him, he took the bag, he's got his paperwork, and he's got his first round, and he's got his head out.
-
-Roger noticed that security officer Tutry was driving the vehicle.
-
-He said: &quot; Everything will be fine &quot; .
-
-I said: &quot; Yes, that will God &quot; .
-
-We got to a whole glass building in blue that's not high, it could be two or three floors, with a big score set to get to the entrance, and on the door from the outside, I found Helen and Frederick, waiting.
-
-I came up with a smile of salutation, so they responded together, and Fred pointed in, on my right, a ladder of wood that went up in front of me, Helen, as fast as her age, went up the ladder, finding myself in a big lobby.
-
-Helen said: &quot; Go ahead &quot; .
-
-It's a big glass office, with two metal chairs, with their blue leather spray, and Lee Helen pointed out sitting on one of them. The office is the front of the glass building that you see all around you. I sat around the office with a computer screen, with a bunch of sheets and a white steamed glass with blue painted on by a girl with a feather.
-
-Helen left me and then she came back.
-
-She said: &quot; Go ahead &quot; .
-
-And before I left.
-
-I told her: &quot; Your office is this &quot; .
-
-She said: &quot; Yes &quot; .
-
-I moved with Helen in a lobby that looked great until she stood in front of a giant wooden door like a tree trunk exploded as a keta, and she knocked Helen out.
-
-She said: &quot; Go ahead &quot; .
-
-I walked into a much bigger office than the first, a man close to the 90s, a straight skinny man, when he stood up to welcome me, he seemed to be a very old year old, wearing a bright sky shirt, a dark brown pants, a little clothing, no worldmark, no more, seeing him on the street, thinking he was one of the staff of the International Agency for the Relief of Historians, and despite the fact that he was making the paperwork.
-
-He said: &quot; Hello, Mr. Medcour, we finally met &quot; .
-
-He pointed to me sitting in the chair he was sitting on, and he went to his chair behind the desk...
-
-Helen's still standing, and then Mr. Frederick walked in and handed over to Mr. Zimond and Thamessa together, and put up a paper and exit, Mr. Zimund looked at Helen from his glasses.
-
-She asked me: &quot; What do I drink &quot; .
-
-I said: &quot; Turkish coffee &quot; .
-
-Mr. Bhai then said: &quot; Hooti and please close the door &quot; .
-
-Helen went out and Mr. Zimund took off his glasses. After reading the paper in front of him, it was very similar to the people of the East, the skin cloth had short hair, which had not been fully infiltrated by the Sharp and the beard, it did not seem much to be the impact of time, and it reads the paper that Frederick placed in front of the office, it seems like a special piece of art.
-
-Even the conference table was his type of office wood. I'm in a place where I'd like to check every piece and read every book.
-
-He looked at Ximend over his glasses, after we found a badge in his syringe and said, &quot; Argua, and I hope you're happy here with us, Mr. Medcour, and your demands are answered &quot; .
-
-I said: &quot; Yes, no one is short in this, but on the contrary &quot; .
-
-Mr. Zimund assaulted his chair and opened a box of wood and asked me to have a cigarette, and I said, "Let me smoke you, I know you don't like to smoke."
-
-Smile a smile that didn't move in.
-
-He said, &quot; It's okay, if you want, it's yours &quot; .
-
-He gave me the cigar and thanked him.
-
-He said, "How's your flight going?"
-
-I said: &quot; All right. &quot;
-
-Then he followed a strange question, how is the East?
-
-I smiled and said: &quot; The soul of God remains in the east &quot; .
-
-This is where he smiles until his windows show up.
-
-He said: &quot; The soul of God will not be absent from the world as a whole, and the East is special. &quot;
-
-I said: &quot; Yes, the manifestation of God in the East and of God in the East &quot; .
-
-Mr. Zimund's look carries questions.
-
-&quot; Yes, I know you work in the Kingdom of Al Saud, are you comfortable there &quot; .
-
-I said: &quot; Yes, but I do not like the delinquency of mentality on the Arabian Peninsula and old proprietary ideas &quot; .
-
-He said: &quot; On the island only &quot; .
-
-I said: &quot; All in the east &quot; .
-
-He laughed: &quot; Even from Jews many of them have desert mentality &quot; .
-
-I laughed.
-
-I accidentally spontaneously said, &quot; We are all hard people of the neck &quot; .
-
-He looked under his glasses, smiling, stimulating smile, giving us his neck down,
-
-He said: &quot; For each time, Mr. Medakor &quot; .
-
-I said I was taught to understand my point: &quot; All humanity, Mr. Zemend, carries all kinds of intransigence, selfishness and even many illusions. &quot;
-
-He said: &quot; Are you a believer, Mr. Madakor &quot; .
-
-I said: &quot; I strive, I strive, I do not live on myself &quot; .
-
-He said: &quot; There is politeness and intransigence in all religions, airspace, colours and languages, such as man &quot; .
-
-I said: &quot; They are still different &quot; .
-
-The door knocked in Helen with his lady with a wooden tray on her drinks, put coffee in front of me, put Mr. Zimund's coffee and two cups of water, and came out and Helen's still standing.
-
-Mr. Zemind told her: &quot; Have you spoken with Mr. Medcour &quot; .
-
-Yeah, yeah, yeah, yeah.
-
-The master smiled, but he pointed at her, and she came out.
-
-He said: &quot; You are the path of admiring people here &quot; .
-
-I said: &quot; Open heart breaks barriers &quot; .
-
-And knowing without purpose or in the best interest of knowing is a beautiful human act.
-
-He said: &quot; Yes, I believed &quot; .
-
-He said: &quot; Here's your coffee &quot; .
-
-Eating is his coffee.
-
-He said: &quot; Do you think dealings with humans with heart or mind? &quot;
-
-I said: &quot; Depending on the quality of the transaction &quot; .
-
-If I wish all of them to be pure, pure, pure, but not human, a difference between mountain and acquired, all of the messengers have spoken to people with their hearts and fear, with their love, even their minds, through the mind of the heart, which is more sincere, more nurtious and faithful, and is evident in the stories of all the prophets &quot; .
-
-Smell and say: &quot; We have a mother you have &quot; .
-
-I said: &quot; No controversy in the essence of the story, the travel of formation tells the story as if we have, except for some details that do not stay away from the purpose of the story &quot; .
-
-He said: &quot; You're reading formation travel &quot; .
-
-Smile.
-
-I said: &quot; Yes, sir, I have read all the travels and traveled with them so much that God is willing not to belong &quot; . And I laughed.
-
-He said: &quot; I know your specialty, philosophy, not lust. &quot;
-
-I said: &quot; The philosophy without the philosophy is no longer his philosophy, the most important of which is the question of where and where &quot; .
-
-An answer to this will be clear and clear only through the Royal Road, which is the Messengers of God, that the most important subjects of philosophy are the research of ecology, which is linked to the mental evidence of God &apos; s existence, and, as I said without this research, there is no philosophy, as we say, the throne is proven and then discussed.
-
-Zimund smiles pure.
-
-He said: &quot; What is the meaning of the throne and then the throne?
-
-I said: &quot; It is what Decart did in his philosophical building when he wanted to get out of his suspicion, to get out of his fantasy, to prove the existence of God, and then God will believe him all he wants to prove, and to decapitate him from the immortal demon he gave to the loss, that is a meaning that proved the throne and then degraded... &quot;
-
-Mr. Zimund is poisoned.
-
-He said: &quot; Your attachment to things is different, Mr. McKor, and here I mean, it's great, and the smile is still on his face...
-
-He then said: &quot; Do we have a different story then &quot; .
-
-I said: &quot; Controversy in the word only, not substance, purpose and wisdom. &quot;
-
-Then I said: &quot; Do we have any disagreement from your point of view? &quot;
-
-He said: &quot; I think there is no way I read the gamblings in some stories of the prophets of Israel as the Yusuf story. There is no difference but small differences, one which is influential, but yet that any horns in creation, and frankly from me, I find that it is fully consistent with the modern mind, about the story in the Torah. &quot;
-
-The description of creation and God in the Torah doesn't make sense, so say it's on a finger and that's on a finger, so far from the concept of divine power in creation as the horns portray.
-
-I quote: &quot; We also have those who say so, Speed Zemind, but they have a great deal of rebirth, and the Torah has been influenced by old civilizations, physical innovation and the singling of a different will, even in their concept of divine self and divine qualities, which have given God a right &quot; .
-
-He said: &quot; As in the story of creating and managing the universe...
-
-I said: &quot; Yes &quot; .
-
-They're like classical material, their measurement of absenteeism on the witness.
-
-He said, "What are you saying?"
-
-I said: &quot; Describe God in the Torah and then this band in Islam is a material character. In the Torah, he finds the finger and finds it as a fire column.
-
-I said: &quot; But are these descriptions of the divine things Mr. Zimund?
-
-He said: &quot; Yes are things &quot; .
-
-I said, &quot; For me as I asked, as I said, "Come in his book is the creator of these things, and it's not like anything, and all that goes through your mind or imagination is otherwise...
-
-He laughed: &quot; From your teams he says this &quot; .
-
-I said: &quot; Al Saud band &quot; and I laughed.
-
-He said: &quot; The new band and the new so-called &quot; .
-
-I said: &quot; The band that Al Saud adopts is a band called sulphilis, all the descriptions and recipes of gods as the Jewish amateur scientists say, and religious schools are no different from one religion to another, between those who curse the mind and those who glory, between those who work the mind in the text, and those who take the text as it is. Every night they find pheres, friends and readers, no difference. &quot;
-
-Mr. Methalla smiles and then shakes his head.
-
-He said: &quot; You live with these &quot; .
-
-I laughed and said: &quot; Yes, we are trying to develop this heinous thought through the development of education &quot; .
-
-He said: &quot; But this development is instruction for L. Saud! &quot;
-
-Shut up a lot and then I said, "How's it?"
-
-He looked me in the eye and said: &quot; The thought of the killing and hatred of humanity must change. &quot;
-
-I said, "In myself and Happy"?
-
-I then used him to say that this idea is a political role that we do not need now, since it was founded and used in the fall of those we want to fall, and even the fall of your great notions of succession, into the concept of picketism and unity, as I said.
-
-And let me tell you honestly, no, and this thought will never bring your word back, and more frankly, it is the idea that is used to disperse you and to fight between you and tear your dream from unity!
-
-I looked at him surprised.
-
-&quot; Mr. Zymend is no doubt that you are well informed about Islamic groups and groups &quot; .
-
-I have no doubt that you are very frank and sincere, and if you ask me what is but a pulse or a manifestation of my faith and what I belong to groups.
-
-He said: &quot; Do you belong to the Mr. Madakor group &quot; .
-
-I said, &quot; You belong to the mushrooms, and the reputations of all their ideology are right and wrong, and leave them wrong. I belong to the idea, Mr. Ximond.
-
-He said: &quot; We, Mr. Maddukor, do not mess with the thought, we turn the idea into an instrument and then the maid of a project we are working on, and we have succeeded in a lot and a little more. &quot;
-
-I smiled and said: &quot; Think your mind &quot; ?
-
-A faith in particles, a policy of jihad.
-
-Mr. Zimund laughed.
-
-I said: &quot; This thought is from the fall of the communist Russia and Yugoslavia, and since the 1980s has been used for the political interest of the United States, which necessarily has your policy. &quot;
-
-Zemend smiled and said: &quot; The world is fat and low, serving only one direction, Mr. Madakor &quot; .
-
-I said ignoring: &quot; From the direction &quot; .
-
-He laughed and said: &quot; We &quot; .
-
-I said, "You as Americans, or your faith as a Jew"?
-
-Here's Scotch Ximand so much.
-
-He said: &quot; Tell you the truth we and the Americas are one &quot; .
-
-Then he laughed a lot.
-
-I said: &quot; As Christians say about Jesus Christ, me and Father One &quot; .
-
-And she smiled.
-
-Zimond laughed and stopped at his desk chair and still laughing.
-
-He then said: &quot; We are also the owners of this saying, then complete the paradox of Saul what is but one of our ideas &quot; .
-
-I said: &quot; Yes, messenger Pauls, there are many prophets that lie &quot; .
-
-He said: &quot; The preservation of identity and privacy, Mr. Medcour, is the work of every civilization and the work of all his nations, if you destroy your privacy and what you possess, or how so you don't get my privacy? &quot;
-
-I am more specific and valuable to be alone in this world, and if I can't doubt your privacy, identity and belief until I lose it, as well as to myself in your civilization and culture, even in your food.
-
-I said: &quot; You are very frank, Mr. Zimund &quot; .
-
-He said: &quot; You like honesty &quot; .
-
-I said: &quot; There is no better value than honesty, and there is no way to narrow distances higher than right. &quot;
-
-He said: &quot; Soon you will realize the strength and magnitude of what we make in this world &quot; .
-
-I said: &quot; I don't rule it out. The world &apos; s distinctions are in your hands and your ideas, but, Mr. Zimund, may I ask &quot; .
-
-He said: &quot; Go ahead &quot; .
-
-I said: &quot; What is the role of God in these arthropods, in the movement of the universe and history, is God a manufacturer of it, has a measure and strength to agree or contravene what you make &quot; .
-
-He said: &quot; God is the fate of the reasons who take it manufacture, appreciate and control &quot; .
-
-I said: &quot; Excuse you and God one &quot; .
-
-He laughed and said, "Yes"?
-
-He is our god and we are his people.
-
-I said: &quot; Before I knock this point, it is the Hürrem and the people of Him, God has identified what your amateur scientists have done in his qualities, limited material qualities with length, bread and depth, and you are limited by God. &quot;
-
-I smiled and said, "I have a question, Mr. Zimund, that he is only an abhorrent. " Does God violate these reasons you're taking, is God willing to break up with reasons and laws you think he owns, rule and control, and he claims to be his people?"
-
-Mr. Zimund shut up a little...
-
-He said, &quot; What do you mean a miracle &quot; .
-
-I said: &quot; Was there a breach of these laws and reasons &quot; .
-
-He said: &quot; The time of miracles is over, Mr. Madakor &quot; .
-
-I said, "God, so it doesn't work." Can you find a job for him?
-
-Zemend smiles and says: &quot; We the functions of God on the ground &quot; .
-
-I said: &quot; So you work with pay or without pay &quot; .
-
-He said: &quot; Yes, we work with pay &quot; .
-
-I said: &quot; What is your pay &quot; .
-
-He said: &quot; Run is to give me the kingdom of God &quot; .
-
-I said: &quot; These functions are authorized by sacred functions &quot; .
-
-He said: &quot; Yes, we make what God wants &quot; .
-
-I said, &quot; Where did I know you were making God's will on Earth &quot; .
-
-He said: &quot; From the Sharia of Musa, it is the word of God and the will of God to us &quot; .
-
-I said: &quot; What is your concept of sharia? &quot;
-
-He said: &quot; The sharia is the laws and provisions that God has put down to govern the land, which is immortal and eternal. &quot;
-
-I said: &quot; Her eternity lies in taking her or leaving her &quot; .
-
-He said: &quot; Take it &quot; .
-
-I said: &quot; You use the law of purpose that justifies the means, not in the concept of tautory sharia. &quot;
-
-He said: &quot; No, it's the core of the Musa Shariah &quot; .
-
-I said: &quot; If the purpose is contrary to sharia, we shall take it or not &quot; .
-
-He said: &quot; There are no targets that contravene the sharia, the purpose of which is to achieve the kingdom of God, and which way we walk to achieve the kingdom of God is the crux of sharia. &quot;
-
-I said: &quot; You follow Mekavili and not God Almah &quot; .
-
-Laugh.
-
-He said: &quot; If the purpose is noble, the means of whatever kind or judgment are noble &quot; .
-
-I said: &quot; No noble means at the end if the means are not noble, what is wrong is invalid. &quot;
-
-I then said: &quot; The ten commandments are made from the public and are not devoted to them in sharia, do not kill or disdain me, do not lie. No, no, no, no, no. If you take the end and do it as a means of achieving sharia, you have destroyed sharia and disobeyed her home. &quot;
-
-For example, Jewish rabbis and intellectuals are competing for Esther's travel?
-
-Who never mentioned the word of God once and for all, and with its positions and actions contrary to the essence of the Musa sharia, including life and adultery, is yet a sacred travel you believe in, do you believe in the travel of Esther Mr. Zimond?
-
-Mr. Zimund shut up a little bit.
-
-He said: &quot; The other does what we do &quot; .
-
-I said: &quot; Even if the other is meant by Muslims or Christians or others, it is neither an argument nor a justification for doing God's endeavor and claiming that for God's sake?
-
-Mr. Zimund smiled.
-
-He said, &quot; What is corruption in the rays? If you mean pushing each other, it's God's act &quot; .
-
-I said: &quot; No, sir, it's not God's act that, as I said, you took a means of falsely claiming that you're investigating God's will. &quot;
-
-Then I told him, &quot; and he wants evil God, sir &quot; .
-
-God pays the spoiler for the good, pays the fairer, that's the concept of payment, if you mean divine payment, not pushing under the table, and I laughed.
-
-He said: &quot; Something in itself is good, allowing for the word of God many, even if it is evil &quot; .
-
-I said: &quot; We're taking over the Lord...
-
-And let's go back to Adam's story on the formation travel or the gallery, Mr. Zimond's question?
-
-What is the God's warning of Adam when he enters heaven &quot; .
-
-He said: &quot; God said Ladam doesn't eat from the tree &quot; .
-
-I said: &quot; What tree is &quot; .
-
-He said: &quot; It is not important to warn &quot; .
-
-I said: &quot; Yes, it does not matter to the tree, nor does it matter to warn it, and yet this warning is to eat blood, does Adam do evil or good. &quot;
-
-He said: &quot; Yes evil &quot; .
-
-I said: &quot; Does God order it &quot; .
-
-He said: &quot; No, he warned him. &quot;
-
-I said: &quot; What's Adam's argument to eat from the tree &quot; .
-
-He said: &quot; Satan's wishes he didn't die &quot; .
-
-I said: &quot; The same blood of complacency for immortality coincided with what the devil has given it &quot; .
-
-He said: &quot; Yes &quot; .
-
-I said: &quot; immortality for evil or good &quot; .
-
-He said: &quot; Good &quot; .
-
-I said: &quot; and the means of disobedience of God &quot; .
-
-He said: &quot; Yes &quot; .
-
-I said: &quot; And Lucille, whose purpose is null and void, is disobedience &quot; .
-
-He said: &quot; Yes &quot; .
-
-I said: &quot; The purpose is to be met by God and by the devil &quot; .
-
-He said: &quot; Yes, they both know that, no eternity in eating, all pain in the stick &quot; .
-
-I said: &quot; Who's been caught in a stripper &quot; .
-
-He said: &quot; Adam &quot; .
-
-I said: &quot; Here is the rule of wisdom, if the purpose of immortality is good, and its intransigence is evil, what purpose justify the means &quot; ?
-
-Mr. Zimund was silenced but with his silence.
-
-Smile, then he went and sat on the desk picking up the phone.
-
-He said: &quot; It's never enough a few minutes with Mr. Demkor, another day Helen arranged things &quot; .
-
-He then looked at me and said, &quot; Mr. Medcour, I would like to see more from your point of view &quot; .
-
-I said: &quot; The concept of purpose justifies the means completely contrary to Mossular Shariah and its obvious texts, and if we consider the concept of the nature of the Kingdom of God as you believe, &quot; ?
-
-The means will never be to disobey the Kingdom &apos; s owner, to do what he hates, to form his kingdom, how his kingdom is and how it is attributed to him as a kind of diversion to God and people &quot; .
-
-If we assume that in the kingdom of God is good, good is not founded on evil or evil, that the idea of immortality is the idea of the kingdom of God, and both God knows and the devil knows that it is neither the kingdom of God nor the Lord, and the kingdom of God will not be in a delusional land, even if its leader thinks that it is a God's eye, that the kingdom of God is not made by the kingdom of God.
-
-He said, "How do we put Christians and Christians in one capacity?"
-
-I said, &quot; Christians that Jesus is the son of God, and as God is blasphemous, you say that you are the sons of God and his chosen people without all peoples, as Christ Bin God Donna for all his prophets and messes, and that the heavenly kingdom of God says that it is too shallow to God, and they are both sticking to God, Mr. Zimond, how does Adam return to heaven? &quot;
-
-How come your ancestors return to her if you seek her residence or you set her up? Even if we say that the Torah is far from distorting, the revolution with its many scripts runs counter to the courts, in contravention of your kingdom and what we believe is God's order and purpose.
-
-The scripture of goodness, its act, its editing and the follow-up of the word of God is the balance of the sharia, which is good, and you justify the evil means in the eyes of God for the purpose you call it to God, pray for its good and then to God?
-
-Radio says.
-
-(learning to do good, ask for justice, save the parachute, defend the orphan, help the widow) and in the belts say, "Stop evil, make good, ask for broad safety behind it," here, smile Zemend and say: &quot; Do you think the Torah is perverted &quot; .
-
-I said: &quot; We have come from the Torah now, and my belief does not serve the debate &quot; .
-
-I quoted and said: &quot; Attari, the will of David La Suleiman upon his death &quot; .
-
-He laughed and said, "You know me out of it."
-
-I laughed and said: &quot; On first king travel &quot; .
-
-He said: &quot; I'm going all the way down to the earth, tighten up and be a man, preserve the rites of God, as he walks in his ways and preserves his honours, commands, judgments and testimonies as written in Musa's law to succeed. &quot;
-
-Which way to God, Selik Suleiman, is he married, pagan, and the slave of Assnam, as you say, your currents?
-
-Mr. Zimund wants to simulate the kingdom of God, which was owned by Shadow and Süleyman.
-
-He looked and didn't want to comment.
-
-He said: &quot; I'm with you &quot; .
-
-I said, &quot; Any clearer model of land rule from the Kingdom of Solomon?
-
-Is the kingdom of God ever after because of his disobedience?
-
-Ask him a lot, Mr. Zimond?
-
-And where are these questions with other questions?
-
-When the Torah came down, Mr. Zimund, when I lost, when I wrote again, we're talking about hundreds of years &quot; .
-
-He said: &quot; I never thought, Mr. Medcour, that we had come this far. &quot;
-
-And laugh.
-
-Then he said: &quot; I was here to meet you for 10 minutes &quot; .
-
-I said: &quot; Lehlane is out of ten minutes. Come until I get out of the meeting, but now I'm getting out of Helen so she won't come and talk her on the phone. &quot;
-
-He then said: &quot; You gave me a concept from Adam's story that I did not pay attention to, although I myself thought I was well aware of it, and I was given a broader and complete concept at Daoud and Süleyman's and the questions she posed, and frankly from me, you need more thought and insight, but please, Mr. Medcour, what is the purpose of Adam's story, but the many stories in the Torah, which is a human history of the Jews since the creation, awaits faithful king.
-
-I said: &quot; The tat stories do not belong to the Jews, Mr. Zimund, are human. &quot;
-
-And your sacred monopoly is not much different from the monopoly of Al Saud's sanctuary!
-
-Then I said: &quot; We return to history and to the Bible, Sir, that the name of the Jews as you have chosen has not yet known much more, Mr. Zimend, when the Kingdom of Solomon split after his death &quot; ?
-
-And the formation travels all about humanity, not Jews, the story of creation, the story of blood and descendants of all humanity, not Jews, even the story of Noah and Ibrahim, a story of humanity, not Jews?
-
-And I'm telling you, a lot of sermon stories, Mr. Zimund, that when God cuts the story of creation in the Torah and the Koran, it cuts it out for sermons and consideration, thoughts and thoughts, proof of its existence and its Journal, he doubts it, Mr. Zimond...
-
-He said: &quot; No &quot; .
-
-I said: &quot; God cut the story of Adam and other God's prophets so that we know the truth of our presence on Earth, and that this asteroid is what is the journey and the path of our fate and then come out of it, no matter how many hours we live on board, how many hours we run, even the size of the ages or the corruption we're spread, the whole purpose of a blood story doesn't eat, then wake up.
-
-The purpose, Sir, which he thought was her charity, led him to descend from heaven, not every righteous prophet, how he would be in contravention of God's orders, how the sane would be to do what he had ended, and without a stunning text, not eat, and with God's forgiveness and mercy, the punishment was that he had come out of heaven, and that we had our home to this land eaten, descending, with his blessings, with his blessings, and his blessings, with his blessings, with his blessings, with his blessings, with his blessings, and his blessings, and his blessings, and his heart.
-
-The illusion of the illusion has given them the same blood in eternity and our souls in their holiness, wishes and eternity, including the wish of the Lord's kingdom! Then the impossible devil is upon us to win, banish, possess, hope and hope so that the evil will be done by God, and by evil we will create and build the kingdom of God, as they have inspired his immortality and to eat.
-
-If you don't have wishes, it's hard for the devil to work with you, and if you don't have any wishes, he's trying to make you a wish, until he sneaks you out of it, it's the real excuses that protect you from landing again, but not from heaven, but in hell, but if you're done and your fate will prevail over you, and into the paradise of our father's, no warnings.
-
-The purpose of the story is also far away from the fact that God created creation, between the subjects of evolutionary theory, away from philosophical and religious opinions about what and why creation is, as well as from the agreement between Muslims and Jews of loneliness of God, and from the case of coffee, steel and karma to Christians.
-
-There is a common university of philosophical and religious thought, but a common collector of all Adams that they are human and that humanity must respect and love must prevail, and ages must be spread, if we exclude the views of those who do not believe in God, the elves in the land, and those in the cities, the common factors in the cause of creation, the cause of existence and afflict, the cause of disobedience and the cause of punishment.
-
-Zimund stood around and looked at me.
-
-He said: &quot; Do not carry your coffee and follow me &quot; .
-
-Smile.
-
-I said: &quot; Hold your cross and follow me &quot; .
-
-How much of this beautiful, free concept of people's explanations wanted Jesus to endure all the hard and tired for God's sake, honesty and loyalty, making a cross and carrying on the morons?
-
-Mr. Zimund laughed.
-
-He said: &quot; Didn't I tell you that you have the ability to fast-track Vanna &quot; .
-
-I said: &quot; Hold your coffee and follow me, and here you are making a spontaneous word a big case, you will hold Christians to hate us, keep laughing, hold your coffee and follow me, then! &quot;
-
-I said: &quot; Yes, he carried Ximand Kobe and went to the rest park next to the window and followed him &quot; .
-
-He said: &quot; I think here is better, because our meeting on the Bureau is not comfortable &quot; .
-
-I smiled and said: &quot; Thank you, I do not like to adhere to formalities &quot; .
-
-He looked at Zemind wanted to say something and I don't know what he prevented, but he came back and said: &quot; The committee and fire, he repeated it twice but without looking at &quot; .
-
-He then turned to me and said: &quot; Is there a paradise and fire, or is the fate of all is the abyss. &quot;
-
-I said: &quot; In the Torah, there is no account, no committee or fire, and everyone is insured and forced into the abyss. &quot;
-
-I smiled and then I said, "The word came as it is in the Koran, yes the abyss, but for those whose sidelines are his mother, and the identity we have is fire, do you think, Mr. Zimond, that Moses meets the fate of Pharaoh?"
-
-He considered and said: &quot; It is not fair to be equal &quot; .
-
-I said: &quot; All of his good names is justice. Any kingdom of this living, and all of the deaths in the abyss, their well-being and their spoilers in one place, they do not intend to make his own eyes, emancipation for himself, and his word equal to the Tajian branch, with the stick, the deterrent, the diggers of God, the temple of the sheep and the jet.
-
-Mr. Shut up so much,
-
-He said, "They have a certain return again, how does Moses end up dead and not come back?"
-
-I said: &quot; Surely, or we were not aware of the reality of existence and masculineity, the ancient Egyptians believed in the resurrection much earlier and they believed in the account, and even enumerated the enormity of their money and hearts. It was important, like the 10 commandments, if it did not increase.
-
-He said: &quot; Hakam Al Hakim, a historic sign of God &apos; s existence and message &quot; .
-
-This is where Ximond smiles.
-
-He said: &quot; Give me an example, Mr. Madakor &quot; .
-
-I said, &quot; The fiercestors have dedicated the idea that death is not an absolute end, it is a life of eternity to those who own good work, and from the most famous words of peace to you, great God, I have come to you, and I have never done anything in my hands.
-
-Look, Mr. Zimund, for the beginning of this text on account day, that's what God wants, that text was found before Moses, Issa and Mehmet... and without a smile on the dead.
-
-I said: &quot; I know that you read this book and even contested a lot of conversation that is deep or gently debated over the walls of the landfills, institutes and palaces &quot; .
-
-Mr. Zimund looked at his roof and his carefully painted painting, saying what a pulse of a stone for thousands of years, even after all these thousands of years, you find it pulse wise and make hearts crack and minds smile.
-
-He looked at a piece of old stone on the shelf of his deep office and looked at me smiling with shusha.
-
-He said: &quot; Mr. Medakor, I don't want to take your link away from you...
-
-I said: &quot; The Torah, the Bible and the Koran are filled with such concepts and such texts as those that have come to the age of all the Messengers, we are here in a test that we are here on a road that ends that we are alive to die and die for eternal life, where the real kingdom of God is. &quot;
-
-In the Torah in a radioactive travel he says.
-
-"God exists in the religion of the people and is the master of justice."
-
-Will because God's day is close and he says.
-
-"God's Day is so great and terrifying" and then the word "debt" is a word full of the old covenant, which is a Hebrew.
-
-Says in college travel;
-
-"God brings every work to the dinosaur on every hidden, whether good or evil, and says in the travel of the belts:
-
-God has thwarted his throne of justice, and he condemns the justice of the people with integrity, as stated by Amos and described me today as being.
-
-All these things describe the day of religion and the achievement of God's justice.
-
-As Aria says.
-
-"Live your death, do the bodies and say "Daniel" on his travel:
-
-And many of the adversaries in earth rise, these to eternal life, and these eternal contempt, will you or Mr. Netanyahu?
-
-This is where Ximond stopped and started walking into his big office, putting one of his hands behind his back and the other on his committee, Harda again.
-
-He then said: &quot; Those issues must be standing before them long, in order to carry out great messages, through which he could think of a fact that might appear to be absent, but that it exists and clear, that there is a purpose and purpose for what constitutes creation and humanity &quot; .
-
-I said: &quot; Yes indeed &quot; .
-
-He said: &quot; The idea of the purpose of creation seems difficult in terms of mind recognition, but the purpose of creation facilitates it &quot; .
-
-But there is a question, Mr. Mudcor, why such a discussion does not take place without purpose, just in right and right, why we try to win the defeat, and we are eager to make it clear. &quot; Why don't we meet like this, you and I talk, discuss, review the text and history, and we're just thinking about God's creation and what he wants?
-
-I said: &quot; The problem lies in the notion of triumph and defeat, that the notion of defeat or ecstasy of victory is one of the obstacles that prevent the heart from following the right, or even its will, making the mind a fanatic creature of identity, preventing it from knowing the truth that is at the heart of its existence.
-
-Our debate has come to a point, unarranged or even thoughtful of its nature, that it has no schedule, elements or subject, without striking or even tracking, but I never expected to sit with you this many hours, knowing that we met minutes and that we were here for work. Do we believe as much as we arranged this meeting?
-
-Zimond laughed and approached looking at the window and then went to his office picking up the phone.
-
-Helene said: &quot; and hang up &quot; .
-
-Two seconds later, Helen was present. &quot;
-
-He said: &quot; Can we move to my own corner &quot; .
-
-She said: &quot; There is no rain but the wind is severe, and I do not find it appropriate &quot; .
-
-Then you love him more in the morning, and then you look at me like a wondering.
-
-She said: &quot; Do you still have time?
-
-Mr. Zimond laughed and said: &quot; Yes much time &quot; .
-
-Then he said: &quot; It's okay. Tell them to prepare my car &quot; .
-
-Helen still likes to look at me and look at Mr. Zimund, and then she went out with a smile from Zimund.
-
-I said: &quot; Yes, it was in my mind that we're going to sit in his favorite place &quot; .
-
-He went down with him and in the lobby, there was Frederick, Helen and two other men.
-
-He said: &quot; One of them, the key... gave him the key and referred to everyone by going &quot; .
-
-I went out with him, and if I had an old-fashioned Jaguar, but she was standing with an untouchable glove like Mr. Zimund was golden.
-
-He said: &quot; Go ahead &quot; .
-
-I said: &quot; I forgot my plan &quot; .
-
-He said: &quot; It's okay you won't need it &quot; .
-
-I rode next to him, Helen and the two men went out with Fredrich to see what was going on, and both men look at the car and look at Helen, look at him with signs of puzzle and admiration, Zemend went quietly.
-
-He told me: &quot; I would like to share a special place with my heart, in which we sit, eat something and continue our conversation &quot; .
-
-I look at my watch and look again, I'm over seven, it's been over four hours with Mr. Zimond, without knowing and not knowing...
-
-In the car the guy started a private conversation.
-
-He said: &quot; I haven't had such a session, nor have I had such a discussion in a time, but never in my life has such a dialogue, it may have happened between myself and me when I find a text that makes my mind move, ask and look. &quot;
-
-Then follow.
-
-My boys care about their own lives, all have their own work, and I'm also busy at work and travel. &quot;
-
-The guy seemed to me like it was happening to himself.
-
-He then said: &quot; Mr. Medakor, you know I haven't been driving this car myself for years. I don't remember how many, here I understand why both men have looked at us with sensation. &quot;
-
-He said, "When I touched my steering wheel, I was back in years, like for the first time my father taught me how to drive, the movement of time, the wonder of Ahmad, I notice, the more time I get, the more time, the time no one waits, no one knows and doesn't want to know your plans, what I've done, and what to do, just time running silent, doesn't want to see you, and we don't look at him, and we don't hear him, and we don't hear him, and we don't hear him, and we don't hear him, I tell him to tell him to tell him to say nothing.
-
-I said: &quot; Yes, and I am happy to. &quot;
-
-He said: &quot; At the youngest age of my children, alive, is a businessman who reinstates my scenario, from seeking money, has an oil company and sees it only accidentally, and the difference between us is fundamental, since at his age I have read and read a lot and cared about sharia, and he doesn't do it and he doesn't care about the Jewish house.
-
-I let the man take his time.
-
-Then he said: &quot; With a sarcastic laugh he's driving his car, as a child, and as I walk out of the airport with Frederick, I didn't watch the road or his features, just listen and tell myself what later &quot; .
-
-What time is it, a creature is &quot; .
-
-I said: &quot; This is a question for me, or a very recent one. &quot;
-
-He said: &quot; The two Ahmadi, if time was the turn of the cord movement, it was not before the creation of the cords, as the science says, then the same time has time for it to start, and who has the beginning that has the end of time dies &quot; .
-
-I said: &quot; The death itself is said to be dying in the form of a ketch, ordering God to slaughter it, where eternity is, and here it is necessary, and this is a very elegant thought, but at the same time it answers the enthusiasm of the questions we've been through, a profound and concise answer that everything has its end. &quot;
-
-The question, Mr. Zimund, is that this world is eternal, socrates say that you do not go down twice, because the nature of the free river is always renewed and you think that when it comes down or drinks from it, it is the same river, the same water and the fact that otherwise, the minimum size of time, and if its size is vanity, the minimum ends with time. &quot;
-
-He said: &quot; Certainly if the word is correct &quot; .
-
-I said, &quot; What lies her, but saying that the time is dead is evidenced &quot; .
-
-He said: &quot; How &quot; .
-
-I said: &quot; Time is a move and the movement must be made from Skon, and the role and sequencing is to no end. This is contrary to the mind. Every move that needs to be kept alive and the severity of time is evidence of the proximity of the silos &quot; .
-
-As I said, sir, the time is born of the astronomical movement, and it must be over.
-
-Look at me.
-
-He said: &quot; Smile I now drive the car and God market time &quot; .
-
-I said: &quot; Safety must be taken in both &quot; .
-
-He smiled and said: &quot; Either the means of safety for the car is the seat belt and attention for the road, and I don't like what you do to me. &quot;
-
-And laugh.
-
-He then said: &quot; What safety means of time &quot; .
-
-I smiled and said: &quot; Either my conversation makes you mindless, I have to stop &quot; .
-
-Laugh.
-
-He said: &quot; Just tell me the means of safety from time &quot; .
-
-I said: &quot; Faith and extradition are the means of safety from time &quot; .
-
-He said: &quot; What faith is duty, but what is extradition &quot; .
-
-I said: &quot; Give to God that the time comes to you or your neighbor, the judiciary and fate, Mr. Zimund, the faith in God, who needs to know what God wants, and to stand his law, do what is done, leave what is done, what is so hard, what is the necessity and what is so far possible in the ability of slaves and then to deliver and drive to college &quot; .
-
-He said: &quot; What is faith in the Koran &quot; .
-
-I said: &quot; The faith in God is one who has no partner, no one, no one, no son, no counterpart, faith in his angels, books and his messes, faith in the other day, faith, goodness, sweetness and bitterness, that is our faith, and we are all our faiths, and our faith is diminishing and we have previously asked me a question:
-
-We crave Ximend and he said: &quot; We must discuss these concepts, but we are approaching, talking and completing after we sit &quot; .
-
-He stood in front of a place where he looked foot, and as soon as he stood, three speeding men, including a man approaching Mr. Zimond's age, opened the door for me, the other for Mr. Zimund, but the old man was standing in front of Mr. Zimond's door.
-
-I got out of the car and stopped, the old two hugged each other, and my theory of speaking between them was in Hebrew, and my point was to put the man in the hands of Zemend, and then put the other on his head like he was following something.
-
-He said: &quot; A man waits and Nadi Ali; Ahmad is making progress &quot; .
-
-Ahmed said: &quot; My guest from Egypt &quot; .
-
-He then told me: &quot; This Rabbi Ezra is a childhood friend &quot; .
-
-Smile and his life stretched to his hand and shook me.
-
-He said: &quot; Hila Pak &quot; .
-
-Then Ezra looked surprised at Mr. Zimund as saying to him, your guest?
-
-We went in here together, it looks like it's a restaurant, it's got lights, an old, quiet disaster.
-
-It's all around us, there's someone else out there who came to welcome the sword, and all of them kiss Mr. Zimond's hand...
-
-I felt that Zimund finds himself here, finds himself with these people, everyone admits to what they seem to be in the presence of their spiritual father, and the representative of their people...
-
-Dismissing everyone, the puzzle and the conspiracies on the single face that didn't leave.
-
-He's looking at me with all the glorious, passionate, and anticipation, and he wants to ask Zimund about me, left him space and begged him to go to the bathroom, took my jacket, and a little birdie to a young babe who took me to the bathroom...
-
-I let Azra satisfy his curiosity, and he may heal his mistress, I don't care now that I forgot why I'm here and what the reasons for the true interview of Zimbabwe, which is just like that...
-
-I stood in front of the woman, looking at myself, the zeal of the Muslims from the East, the sadness of the East, the East Squad, without the East Moon, to light his dark sidelines, here, sitting with one of the world's planners!
-
-He said, &quot; I'm nailing these Jews, what am I doing here?
-
-I laughed, washed my hand, adjusted my shirt, and my card went out to the table, but the expressions of a single face changed, stopped when I arrived, and welcomed me again...
-
-He said: &quot; I know what Mr. Zimund eats. May I say what she eats &quot; .
-
-I said: &quot; I smell fish &quot; .
-
-He said: &quot; Yes, this restaurant only offers fish &quot; .
-
-I said, "Good if it's fish, I'll leave it to you."
-
-He laughed and said: &quot; complete &quot; .
-
-I said, "The most important thing is to be an innocent fish that didn't come out on Saturday."
-
-Mr. Zimund laughed and laughed at Ezra, put his hand on my shoulder and then he recommended our food...
-
-A man came up with a plate of fruit, two bottles of water, two cups and started running the table.
-
-Zimund said: &quot; You know, I've started this place 50 years ago &quot; .
-
-I smiled at him, and I'm passionate to hear from and from this unknown to me and so many.
-
-He said, "Yeah, I've suffered a lot and worked a lot so far, and unfortunately I still work...
-
-I said, "You can't stop."
-
-Laugh.
-
-He said: &quot; Yes, I have a message to do &quot; .
-
-I didn't ask him about the nature of the message and how she did it.
-
-Then go on.
-
-&quot; But when we started the discussion together, I didn't pay much attention to time, my favorite times are especially to come here, or go to my cell with a book in the resort or other resorts, these things I do for myself &quot; and laugh.
-
-He then said: &quot; I have a rule: the debate that forgets the time, and it doesn't make me think of a working date or an interview I don't leave, or the other things I don't know who to do and why. &quot;
-
-He then said: &quot; A case for who and why a big case, in which only the intellectuals and the media are interested in it &quot; .
-
-I said: &quot; I prepared my mind in your knowledge before you met and searched for you, but I found that you were the one who searched for yourself. &quot;
-
-He said: &quot; But I know all about you &quot; .
-
-Smile.
-
-He said, &quot; But not everything, you surprised me, knowing everything that means from where and from which department and city I know, your father and your brothers, your presence in Saudi Arabia, and the employer in Egypt, all that I know &quot; .
-
-And laugh.
-
-Then he said: &quot; When we spoke, I realized that you were not even interested in pesnis or in a promotion industry, you found yourself with me, as I found myself with you &quot; .
-
-I said: &quot; Despite the heavy work of the Secretariat, I like to do it not as greed, as much as I love freedom and honesty, and I love it, and the pursuit is needed, but with my hands and my mind, not my heart, living with Mr. Zimund, I believe in it, and as long as the search is unbridled, undistorted, unbridled, unpleased, and unpleasticed, and unpleasantly, my mother, and unpleased, and unpleasantly willfulfilled, and my life willfulfilled, and my life will, and my passion for the days before.
-
-Although it reveals to us, we are trying to escape from it, like our father or our father, voluntarily or otherwise, to smile at Zemind and he said: &quot; The truth is one and different paths, but it remains true whether or not we are convinced of it, the truth is an integral part of the reality filled with bleeding and escape &quot; .
-
-I let Ximond take his time in the badges, me too, and after a time I don't realize, I heard a tremor coming out of Mr. Zimund's depth.
-
-He said: &quot; Truth one &quot; .
-
-He looked at me.
-
-Ahmad said: &quot; Is everyone required to know the truth &quot; .
-
-I said, &quot; No, or if the messenger is sent, God knows the nature of its creation and the disparity of their minds, sends the messenger with them, because no matter how hard it is, it may reach a part of the right.
-
-God knows that his creation will only be easily secured by the fact that their minds and gains are compatible, and these messengers have supported miracles, in order to attract the humane at her club, or someone who believed in Moses if they had seen those nine miracles in front of Pharaoh, yet there was a doubt, then to slit the sea and feed them from us and descendants.
-
-And laugh at me.
-
-I said: &quot; Despite the multitude of miracles in front of their eyes, Moses has gone for some time, suck God and worship the calf &quot; .
-
-Smile Zemend and said: &quot; Yes &quot; .
-
-In his eyes, why Moses as an example, I read it in his eyes.
-
-I said: &quot; By Musa Ol wasn't Noah and the ship, Ibrahim and Al-Nar, and then by Ermiya, Issa and Mohammed, they are all signs of right and ways of truth &quot; .
-
-He looked at me differently.
-
-He said: &quot; You're smart, Mr. Medcore &quot; .
-
-When Mr. Medcour said: &quot; I have verified that he does not like my words &quot; .
+She said: “The Lord, the Lord Christ, says: I am the truth, the way and the life.”
 
 I smiled.
 
-I said: &quot; My point is to take it or leave it &quot; .
+I said: “Here we would enter another battlefield, which may seem contradictory to me, between the road, and the one who is on the road, and the one who has left the road.” She laughed.
 
-She smiled and said yes: &quot; The importance of the messenger is that they are the means between the creator and the creature &quot; .
+She said: “Faith in the Lord Christ gives you the road, the benefit of the road and the end of the road.”
 
-I said: &quot; Yes, and at times, God sends Rasola again when people forget it, or distort it, to take humanity from the ignorance of ignorance to the realm of the kingdom, so that people will not have an argument after the messengers, that the faith of unification has been so distorted throughout history, that the truth has turned into legends in all civilizations, that there are sons of God, or that are no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no gods, no worships, no gods, and those prayers, and those prayers, and prayers, and prayers, and prayers, and prayers, and prayers.
+I said: “Yes, that is true. But if we contemplate his words, woven along the roadside like a guiding sign, through them we understand what the truth is, so we walk the road and feel our way to eternal life.”
 
-This is where Mr. Zimond smiles and speaks.
+She looked at Frederick with a smile full of longing for more and said: “Christ's words are clear for the road, clearer for the truth and most complete for life.” With a smile I said: “Your interpretation is of the surface, and the meaning is beautiful and true.”
 
-He said: &quot; The law of Moses &quot; .
+She said: “How?”
 
-I said: &quot; No Moses, not Shariah, difference between Shariah and doctrine, that the Musa faith is the doctrine of Ibrahim, Isaac, Yaqub, Yusuf, Musa, Amazah, Mehmet and, above all, Adam, Noah and Idris are the loneliness of God, Mr. Zemend, and no partner, it does not change and does not change since Adam and before Shariah, it is a sharia, but it is a place where it is a sharia.
+I said: “He did not mean leaning on this world, or settling in it, or feeling safe in it, or remaining on the road.”
 
-He said: &quot; Mm-hmm, like what &quot; .
+“He is a road made flesh for the truth, for people to walk behind. He is the torch of this road for whoever wants the eternal light. But with his death the torch went out, the roads were changed, and people altered the words he spoke, and so the concept was altered. And yet his road is life, if we knew the road!?”
 
-I said: &quot; Why happened the ridge after the exit and the death and moses &quot; .
+“But sadly, many left the road of Christ and invented various roads and paths. Between the lines he said: You are on a road that will end. He made that clear when he said that the Son of Man has nowhere to lay his head, and so he showed us the truth of the road. Then he said: My kingdom is not of this world, that is, this world is only a road to his kingdom, so do not busy yourself with planting your kingdom on this road…”
 
-He said: &quot; To disobey us God not enter the Holy Land &quot; .
+A look of admiration from Helen.
 
-I said: &quot; God forbid you to enter 40 years, which is permissible. &quot;
+She said: “The Lord Christ.”
 
-Laugh.
+I said: “Yes.”
 
-He then said: &quot; After food, individuals came with dishes from fish and species &quot; .
+“Did he not say, madam: My kingdom is not of this world, or in this world?”
 
-Mr. Zimund was placed in front of only one platoon with one scuza and some shrimp, and I am in front of the shrimp, the stain, the sea beard and others I do not know. I looked at Mr. Ezra from afar.
+Helen was silent for a long time, until
 
-I said: &quot; All this is too much &quot; .
+Frederick said: “Didn't I tell you?”
 
-He laughed: &quot; We are not Jewish &quot; .
+She said: “Yes, yes, we must sit together a great deal.” And she smiled.
 
-Zemend laughed and laughed and continued to laugh until the wheat and doubt and even the worries in the breasts were over from all of us.
+Then she said: “You must rest. Mr. Zemand will arrive soon, and he will be with you for only a few minutes. After that there will be only me and the road.” And she laughed…
 
-Zimend told me: &quot; What kind of cigar &quot; .
+Then she said to Frederick: “I will take Mr. Madkour to his villa.”
 
-I said: &quot; Marlboro Red, Gab Azra Barah and came back with a can &quot; .
+She took me to one of the villas of the great resort,
 
-I said: &quot; In myself, I haven't smoked in hours, I'm over 9:00. &quot;
+saying: “I will leave you to rest, but with a promise that we have coffee together tomorrow, if you wish.”
 
-Zemind from front of me washed his hand, lit my cigarette, like after a fish, he moved the brain out of his place, started the lazy, broke me in, and sleep haunted me, and Ezra came after me.
+I said: “Yes, why not? We have a day and a night before we meet the gentleman.”
 
-He said: &quot; I know this habit of Egyptians is mine, too. I thank him. I've worn a balcony like I've taken a whole body-eating drug, fish, cigarettes, and a cup of tea came in Zemend and looked at me: &quot; This is an exhaustion of gold &quot; .
+She said: “Yes, he arrives the morning after tomorrow…”
+
+I smiled and nodded. Helen went out. I went to the bathroom, then to prayer, then to sleep.
+
+On the morning of the next day, and for a whole day, I got to know many of the workers in the resort, as is my habit, for I love that. I made friends with many of them, security men, cleaners, gardeners, and some of those who worked in the kitchen, among them Khaled, that Jordanian Palestinian,
+
+who was handsome and devout, a chef of Eastern food at the resort. We talked a great deal, and I will not dwell on it here, for it is in my book, Adventures of a Seller of History. I sat with Helen for several hours, and we talked about philosophy, religion, civilisation, the East and the West. I do not want to list the subjects, because some of them are still to come…
+
+### The Day of the Meeting
+
+It was getting close to three in the afternoon. I put on my clothes, and with each piece I tried to summon Mr. Zemand to my imagination. I had asked all the workers about him, and they knew nothing about him. His visits were few. He might go a whole year without coming, and even if he was there it was only for a few days. He mixed with no one and spoke to no one. Even Roger, who had worked in security for more than ten years, had not spoken to him once. I took the bag with the business papers in it and went out, and found an electric golf cart waiting. I was silent, and nothing in me moved but the millions of cells of my mind, turning over how that first meeting would be…
+
+Roger, the security officer, noticed my tension as he drove the cart.
+
+He said: “Everything will be fine.”
+
+I said: “Yes, God willing.”
+
+We reached a building entirely of blue glass, not tall, two or three storeys perhaps, with a large flight of steps up to the entrance. At the door, outside, I found Helen and Frederick waiting.
+
+I went up and greeted them with a smile, and they answered together. Fred gestured for me to go in. On my right was a wooden staircase. Helen went up ahead of me quickly, despite her age. I climbed the stairs and found myself in a large lobby.
+
+Helen said: “Please.”
+
+The lobby was a large office of glass, and in front of the desk were two metal chairs covered in blue leather. Helen motioned to me to sit on one of them. The office was the façade of the glass building, from which you could see everything around you. I sat down and my eyes wandered over the desk: a computer screen, beside it a pile of papers, and a white pottery cup with a girl holding a feather painted on it in blue…
+
+Helen left me, then came back.
+
+She said: “Please.”
+
+Before I left,
+
+I said to her: “Is this your office?”
+
+She said: “Yes.”
+
+I got up and walked with Helen through a hall that seemed large, until she stopped before a gigantic wooden door, like a tree trunk that had burst from suppressed feeling and brought out what its heart held hidden. Helen knocked at the door.
+
+She said: “Please.”
+
+I went into an office much larger than the first. In front of me was a man nearing ninety, a thin man with a straight body. When he stood up to welcome me he seemed energetic, despite his age. He was wearing a light sky-blue shirt and dark brown trousers, simple clothes bearing no international brand or any other. If you saw him in the street you would think he was one of the staff of an international relief agency. Despite the money and assets he owned all over the world, he seemed to have a passion for books and for the ideas they carry. This was clear from the design of the office. The desk was of dark wood that looked red shading into brown. The room was very large, and its three sides, including the one with the door, were one great library like the old offices of Oxford, holding many old books, until you could almost smell the fragrance of history among its shelves. Straight ahead was the glass façade of the building, with a white silk curtain over it. The ceiling was very high, and all of it was painted with the greatest care with The Jewish Bride, by the painter Rembrandt.
+
+He said: “Hello, welcome, Mr. Madkour. At last we meet.”
+
+He motioned to me to sit on the chair he had been sitting on, and went to his chair behind the desk…
+
+Helen was still standing. Then Mr. Frederick came in and greeted Mr. Zemand. They whispered together, he put down a sheet of paper and went out. Mr. Zemand looked at Helen from under his glasses…
+
+She asked me: “What would you like to drink?”
+
+I said: “Turkish coffee.” She smiled.
+
+Then the gentleman said to her: “And my coffee. And please close the door.”
+
+Helen went out, and Mr. Zemand took off his glasses, after he had read the paper that Frederick had put in front of him. He looks very much like the people of the East. He has wheat-coloured skin and short hair not yet wholly overtaken by grey, and he is clean-shaven, without moustache or beard. The effect of time does not show much upon him. As he read the paper Frederick had put in front of him, my eyes wandered. The office seemed a distinguished work of art, holding much heritage and many historic pieces of art from all the civilisations of humanity. On the floor, likewise, was a piece of old Persian carpet. And although there was a corner that looked modern, with an American sofa near the window, it was of carefully embroidered leather on which the effect of time could be seen.
+
+Even the meeting table was of the same kind of wood as his desk. I was in a place where I would have liked to examine every piece and read every book…
+
+Zemand looked at me over his glasses, after finding me lost in his hermitage, and said: “I hope and wish that you will be happy here with us, Mr. Madkour. Your requests will be granted.”
+
+I said: “Yes. No one has failed in that, quite the opposite.”
+
+Mr. Zemand sat up in his chair, opened a wooden box and asked me to take a cigar. I smiled and said: “I will not harm you with my smoking. I know that you do not like smoking.”
+
+He gave a smile in which his back teeth did not show.
+
+He said: “It is no matter. If you would like it, it is yours.”
+
+He gave me the cigar and I thanked him.
+
+He said: “How was your journey?”
+
+I said: “Fine, everything is well.”
+
+Then he followed it with a strange question: “How is the East?”
+
+I smiled and said: “The spirit of God is still in the East.”
+
+Here he smiled until his back teeth showed.
+
+He said: “The spirit of God will never be absent from the whole world, and from the East in particular.”
+
+I said: “Yes. God revealed Himself in the East, the light of God is in the East, and the word of God is in the East.”
+
+Mr. Zemand's look was full of questions.
+
+He said: “Yes, you are right. I know that you work in the kingdom of the Al Saud. Are you comfortable there?”
+
+I said: “Yes, although I do not like the rigidity of mind in the Arabian Peninsula, and the old monarchic ideas.”
+
+He said: “In the Peninsula only?”
+
+I said: “In the whole of the East.”
+
+He laughed and said: “Even among the Jews, many of them have the desert mentality.”
+
+I laughed.
+
+I said spontaneously, without intent: “We have all become a stiff-necked people.”
+
+He looked from under his glasses, smiling an alert smile and bending his neck downwards,
+
+and said: “Every age has its direction, Mr. Madkour.”
+
+I said, putting it right so that he would understand my point of view: “The whole of humanity, Mr. Zemand, carries every kind of obstinacy, ego and self-centredness, and many illusions too. Few are the believers.”
+
+He said: “Are you a believer, Mr. Madkour?”
+
+I said: “I strive and endeavour, and I spare myself no effort.”
+
+He said: “Rigidity and obstinacy are found in all religions, climates, colours and languages. Such is man.”
+
+I said: “And they do not cease to differ.”
+
+There was a knock at the door. Helen came in with a lady carrying a wooden tray with the drinks. She put the coffee in front of me, put down Mr. Zemand's coffee and two glasses of water, and went out. Helen was still standing.
+
+Mr. Zemand said to her: “Have you talked with Mr. Madkour?”
+
+She said, with a broad smile: “Yes, yes, a conversation that seems very short to me, although it was two hours or more, and it held a great deal.” She said it as if she were telling Zemand: you are talking with him now, let me listen!
+
+He smiled, but he made a sign to her, and she went out.
+
+He said: “You are the object of people's admiration here.”
+
+I said: “An open heart breaks down barriers.”
+
+“And getting to know people without an aim or an interest, merely to get to know them, is a beautiful human act.”
+
+He said: “Yes, you are right.”
+
+He said: “Please, your coffee.”
+
+He took his coffee.
+
+He said: “Do you think that dealings with people are by the heart or by the mind?”
+
+I said: “According to the kind of dealing.”
+
+“I wish they were all from the heart, clear and pure, but that is not in human nature. There is a difference between what is inborn and what is acquired. All the messengers addressed people with their hearts, with their fear for them and their love for them. Even the mind, in this, was by way of the mind of the heart, which is more truthful, more luminous and more completely sincere. This is plain and clear in the stories of all the prophets.”
+
+He smiled and said: “Ours, or yours?”
+
+I said: “There is no disagreement at all about the essence of the story. The Book of Genesis tells the story as if it were ours, except for some details that do not stray from the aim of the story.”
+
+He said: “You have read Genesis?”
+
+I smiled.
+
+I said: “Yes, sir. I have read all the books, and I have travelled with them a great deal, following the will of God and not belonging to any side.” And I laughed.
+
+He said: “I know that your field is philosophy, not theology.”
+
+I said: “Philosophy without theology does not count as philosophy, for its most important subject is the eternal question: from where, and to where?”
+
+“And you will find no plain and clear answer to this except by way of the royal road, and that is the messengers of God. The most important subject of philosophy is the study of ontology, which is bound up with the rational proof of the existence of God. And as I said, without this study there is nothing that can be called philosophy. As we say: first fix the throne, then engrave it.”
+
+Zemand gave a clear smile,
+
+saying: “What does it mean, ‘first fix the throne, then engrave it’!?”
+
+I said: “It is exactly what Descartes did in his philosophical building, when he wanted to get out of the state of doubt in which he was living, to get out of what was imagined and illusory in his doubt: he proved the existence of God, so that then God would secure for him everything he wanted to prove, and would protect him from the cunning devil that had brought him to ruin. This is the meaning of ‘first fix the throne, then engrave it’…”
+
+Mr. Zemand smiled,
+
+saying: “The way you link things is different, Mr. Madkour, and by that I mean that it is wonderful.” The smile was still traced on his face…
+
+Then he said: “Is there a difference between the stories we have and the ones you have?”
+
+I said: “The difference is only in the wording, and not in the essence, the aim or the wisdom of it.”
+
+Then I said: “From your point of view, is there a difference between what we have and what you have!?”
+
+He said: “I believe there is none. I have read the verses of the Quran on some of the stories of the prophets of the children of Israel, such as the story of Joseph. There is no difference except slight ones, and events that change nothing. And yet, frankly, I find that the verses of the Quran on creation agree completely with the modern mind, more than the story in the Torah.”
+
+He laughed and went on: “The description of creation, and even of God, in the Torah does not address a mind. To say that this is on one finger and this on another finger is very far from the concept of divine power in creation as the Quran portrays it…”
+
+I smiled and said: “We too have people who say that, Mr. Zemand. Indeed they were greatly influenced by the Torah, as the Torah was influenced by the ancient civilisations and by various material and Gnostic ideas, even in their concept of the divine essence and the divine attributes. They did not measure God with His true measure.”
+
+He said: “As in the story of the creation of the universe and its ordering…”
+
+I said: “Yes.”
+
+“They are very like classical materialism. The measure they use is reasoning from the seen to the unseen, measuring the Lord by man.”
+
+He said: “And what do you say?”
+
+I said: “The description of God in the Torah, and in this group within Islam, is a material description. In the Torah you find the finger, and you find Him as a pillar of fire!? With them, likewise, you find the finger too, and you find the beardless youth, and embodiment, length and breadth, and contact with the throne. Put all these things together, and there is no difference between them and those among you.”
+
+I said: “But are these descriptions of the divine essence things, Mr. Zemand!?”
+
+He said: “Yes, they are things.”
+
+I said: “For my part, since you ask, I say as the Most High said in His Book: He is the Creator of these things, and there is nothing like Him. Whatever passes through your mind or imagination, God is other than that…”
+
+He laughed and said: “Which of your groups says such a thing?”
+
+I said: “The Al Saud group.” And I laughed.
+
+He said, laughing: “That is a new group, and a new name.”
+
+I said: “It is the group that the Al Saud adopted, a group called Salafism. All the descriptions and attributes of God that the Jewish theologians speak of, they too hold. Religious schools do not differ from one religion to another, between those who curse the mind and those who glorify it, between those who apply the mind to the text and those who take the text as it is. In every creed you find Pharisees, Sadducees and Karaites, no difference!?”
+
+He smiled, beaming, and then nodded in agreement.
+
+He said: “You live with these people.”
+
+I laughed and said: “Yes. We are trying to develop this absurd thinking by developing education.”
+
+He said: “But this development, these are instructions to the Al Saud!?”
+
+I was silent a long while, then said: “How!?”
+
+He looked straight into my eyes and said: “Wahhabi thinking is a thinking that carries killing and hatred of humanity. It must change.”
+
+I said to myself: a Wahhabi!?
+
+Then I listened to him. He said: “This thinking had a political role for which we have no need now. Since it was founded it has been used to bring down whomever we wanted to bring down, and even to bring down great concepts of yours, from the concept of the caliphate to the concept of holding fast together and of unity. It is our thinking, as I said.”
+
+“And let me tell you frankly: this thinking will not bring you to speak with one voice again. And more frankly still, this is the thinking that is used to divide you, to set you fighting one another and to tear apart the unity you dream of!?”
+
+I looked at him in astonishment,
+
+saying: “There is no doubt, Mr. Zemand, that you are widely informed about the Islamic groups and sects.”
+
+“I have no doubt that you are very frank and sincere, and that your questions to me are only a way of feeling the pulse, or of bringing out what lies hidden in my belief and to which groups I belong.”
+
+He said: “And do you belong to a group, Mr. Madkour?”
+
+I said: “I belong to the groups of innate nature. The groups, with their various ideologies, carry truth and falsehood. I take what is true of them and leave what is false. I belong to the idea, Mr. Zemand. I belong to the human being…”
+
+He said: “We, Mr. Madkour, do not play with thought. We turn the idea into a tool, and then into a servant of a project on which we work hard. We have succeeded in much, and little remains.”
+
+I smiled and said: “So the thinking is your thinking!?”
+
+“A creed of giving God a body, and a politics of jihad.”
+
+Mr. Zemand laughed.
+
+I said: “It is this thinking that brought down communist Russia and Yugoslavia. Since the eighties it has been used in the interest of American policy, which is necessarily your policy.”
+
+Zemand smiled and said: “The world, with its religion and its worldly affairs, serves one direction only, Mr. Madkour.”
+
+I said, feigning ignorance: “And who owns the direction?”
+
+He laughed and said: “We do.”
+
+I said: “You as Americans, or in your creed as Jews!”
+
+Here Zemand was silent for a long time.
+
+He said: “I will tell you the truth. We and the Americans are one.”
+
+Then he laughed a great deal.
+
+I said: “Like the Christians' saying about Christ: I and the Father are one.”
+
+And I smiled.
+
+Zemand laughed and got up from his desk chair, still laughing.
+
+Then he said: “We are the authors of that saying too.” He went on, laughing: “Saul is only one of our ideas.”
+
+I said: “Yes, the apostle Paul. How many false prophets there are.”
+
+He said: “Preserving identity and distinctiveness, Mr. Madkour, is the work of every civilisation and of every state. Should I demolish your distinctiveness and what marks you out, or distort it, so that you do not reach my distinctiveness!?”
+
+“I raise my own distinctiveness and my own value higher, until I am unique in this world. And if I cannot, I cast doubt on your distinctiveness, your identity and your belief, until you lose them. I also attribute to myself positions and a role in your civilisation and your culture, even in the food you eat.”
+
+I said: “You are very frank, Mr. Zemand.”
+
+He said: “And do you like frankness?”
+
+I said: “There is no value better than truthfulness, and no road that shortens distances higher than the truth.”
+
+He said: “Before long you will grasp the strength, the greatness and the height of what we are making of this world.”
+
+I said: “I do not rule that out. The joints of the world turn in your hands and by your ideas. But, Mr. Zemand, will you allow me a question?”
+
+He said: “Please.”
+
+I said: “What is the role of God in these joints, in the movement of the universe and of history? Does God have a work that He does? Does He have an ordering and a power to agree with or to oppose what you are making?”
+
+He said: “God has decreed the causes, and whoever takes hold of them makes, determines and controls.”
+
+I said: “So you and God are one.”
+
+He laughed and said: “Yes!?”
+
+“He is our God, and we are His people.”
+
+I said: “Before I come to this point, that He is your God and you are His people: you have limited God, exactly as your theologians did with His attributes, which they confined to limited material attributes with length, breadth and depth. And you confine God Himself to yourselves…”
+
+I smiled and said: “I have a question, Mr. Zemand, leaving aside that He is only your God. Can God break through these causes that you take hold of? Does God have a will to break through causes and laws, when you think that whoever possesses them rules and controls, and also claims to be His people!”
+
+Mr. Zemand was silent for a little…
+
+He said: “What do you mean? Do you mean a miracle?”
+
+I said: “Let us say so. Can these laws and causes be broken through?”
+
+He said: “The age of miracles is over, Mr. Madkour.”
+
+I said: “So your God is not working. Can you find Him a job!?”
+
+Zemand smiled and said: “We are God's jobs on earth.”
+
+I said: “Then do you work for a wage, or without a wage?”
+
+He said: “Yes, we work for a wage.”
+
+I said: “What is your wage?”
+
+He said: “My wage is that He should give me the kingdom of the Lord.”
+
+I said: “So these jobs that you do are sacred jobs.”
+
+He said: “Yes. We make what God wants.”
+
+I said: “And how do you know that you are making what God wants on earth?”
+
+He said: “From the law of Moses, for it is the word of God and what God wants for us.”
+
+I said: “And what do you understand by the word law?”
+
+He said: “The law is the rules and judgements that God sent down so that we should govern the earth by them. It is an everlasting and eternal law.”
+
+I said: “And does its eternity lie in holding to it or in leaving it?”
+
+He said: “In holding to it.”
+
+I said: “You use the rule that the end justifies the means, and that is not in the concept of the law of the Torah.”
+
+He said: “On the contrary, it is the very heart of the law of Moses.”
+
+I said: “So if the end goes against the law, do we hold to it or not?”
+
+He said: “There are no ends that go against the law. The end is to bring about the kingdom of the Lord, and any road we walk to bring about the kingdom of the Lord is the backbone of the law.”
+
+I said: “You follow Machiavelli, and not the Lord your God.”
+
+He laughed.
+
+He said: “If the purpose is noble, then the means, of whatever kind and under whatever ruling, is noble.”
+
+I said: “There is no nobility in the end if the means is not noble. What is built on falsehood is false.”
+
+Then I said: “The Ten Commandments are general, and nothing in the law makes an exception to them: do not kill, do not commit adultery, do not lie, do not, do not, do not. If you take the thing forbidden and do it as a means of bringing about the law, then you have destroyed the law and disobeyed the One who sent it down.”
+
+“An example of that is that the rabbis and Jewish thinkers disputed over the Book of Esther,”
+
+“in which the word Lord is not mentioned at all. It contains situations and deeds incompatible with the essence of the law of Moses, among them treachery and adultery, and yet it is a sacred book, in which you believe. Do you believe in the Book of Esther, Mr. Zemand!?”
+
+Mr. Zemand was silent for a little.
+
+He said: “Yes. Others do what we do.”
+
+I said: “Even if others do it, and by them you mean the Muslims or the Christians or anyone else, that is no argument and no justification for you to do a deed that the Lord has forbidden and to claim that it is in the way of the Lord!? That another is a thief does not mean that you should be a thief, and that he is a liar does not mean that you should be a liar. From here came corruption in the religious laws, on the argument of serving the Temple or fulfilling the word of the Lord.”
+
+Mr. Zemand smiled.
+
+He said: “What is this corruption in the religious laws!? If you mean the repelling of some of us by others, that is God's doing.”
+
+I said: “No, sir, it is not God's doing. As I said, you have taken a means from what is false, wrongly claiming that you are fulfilling what God wants.”
+
+Then I said to him: “And does God want evil, sir?”
+
+“God repels the corrupter by the reformer, and repels the tyrant by the just. This is the concept of repelling, if you mean divine repelling, and not a payment under the table.” And I laughed.
+
+He said: “The thing in itself is good, and much is permitted in fulfilling the word of the Lord, even if it is evil.”
+
+I said: “We are putting words in God's mouth…”
+
+“Come, let us go back to the story of Adam in the Book of Genesis, or in the Quran. A question, Mr. Zemand!?”
+
+“What was God's warning to Adam when he entered Paradise?”
+
+He said: “God said to Adam: Do not eat from the tree.”
+
+I said: “And what was the nature of the tree?”
+
+He said: “It is not important. What matters is the warning.”
+
+I said: “Yes, neither the tree nor its fruit matters. What matters is the warning. And despite this warning, Adam ate. So was what Adam did evil or good?”
+
+He said: “Yes, evil.”
+
+I said: “And did God command it?”
+
+He said: “No, He warned him against it.”
+
+I said: “And what was Adam's argument for eating from the tree?”
+
+He said: “Wishes that Satan put into him, that he would not die.”
+
+I said: “Adam's soul, which longed for eternity, agreed with what Satan made him wish for.”
+
+He said: “Yes.”
+
+I said: “Was eternity, for Adam, evil or good?”
+
+He said: “Good.”
+
+I said: “And the means to eternity was disobedience to God.”
+
+He said: “Yes.”
+
+I said: “And the means in which the purpose lay was false, namely disobedience.”
+
+He said: “Yes.”
+
+I said: “And the purpose did not exist, in the sight of God and in the sight of Satan.”
+
+He said: “Yes, both of them knew that. There is no eternity in the eating; all the pain, rather, is in the disobedience.”
+
+I said: “And who fell into what was forbidden, by disobedience?”
+
+He said: “Adam.”
+
+I said: “Here lies the wisdom. If Adam's purpose was eternity, which is good, and his means was disobedience, which is evil, then what end justifies the means!?”
+
+Mr. Zemand was silent, but in his silence
+
+he smiled. Then he went and sat at the desk and picked up the telephone,
+
+saying: “A few minutes with Mr. Madkour are never enough. Another day, Helen, arrange things…”
+
+Then he looked at me and said: “Go on, Mr. Madkour. I would like to know more of your point of view.”
+
+I said: “The idea that the end justifies the means wholly contradicts the law of Moses and its clear texts, if we consider that the idea of the kingdom of the Lord, as you believe it, is a truth!”
+
+“For the means to it will never be disobedience to the Owner of the kingdom, doing what He hates in order to build His kingdom. How then could it be His kingdom, and how can you attribute it to Him? It is a kind of deceit practised on the Lord and on people.”
+
+“If we suppose that there is good in the kingdom of the Lord, good is not founded on evil or by evil. Adam's idea of eternity is the very same as the idea of the kingdom of the Lord. In both cases God knows, and Satan knows, that it is not the kingdom of the Lord or the command of the Lord. The kingdom of the Lord will not be in an imaginary earthly kingdom, even if people think that its leader is sent by the Lord. The kingdom of the Lord is not made by disobeying the Lord while we think that it is the kingdom of the Lord. What you criticise in the Christians is exactly what you are working for…”
+
+He said: “How can you put us and the Christians in the same scale!?”
+
+I said: “If the Christians say that Christ is the son of God, which is blasphemy against God, you say that you are the children of God and His chosen people, above all peoples, as Christ is the son of God above all His prophets and messengers. And the heavenly kingdom of the Lord, you say that it is of this world, which is also blasphemy against the Lord. Both of them are disobedience to the Lord, Mr. Zemand. How will Adam go back to Paradise!?”
+
+“And how will your ancestors go back to it, when you are striving to establish it, or have you established it!? Even if we said that the Torah is as far as can be from alteration, the Torah in its many texts goes against your course, goes against your kingdom and against what you think is the Lord's command and will…”
+
+“The text that speaks of doing good, practising it, seeking it, and following the word of God is the measure of the law. So what good is there, when you justify means that are evil in the eyes of the Lord for the sake of your end, which you claim to be for the Lord? You claim that it is righteous, and then you attribute it to the Lord?”
+
+“Isaiah says:”
+
+“(Learn to do good, seek justice, rescue the oppressed, defend the orphan, help the widow.) And in the Psalms it says: (Turn away from evil and do good; seek peace and pursue it.)” Here Zemand smiled and said: “Do you believe that the Torah has been altered?”
+
+I said: “I am taking my evidence from the Torah now, and what I believe is of no use to the discussion.”
+
+I smiled and said: “Do you know David's testament to Solomon at his death?”
+
+He laughed and said: “You know it better than I do.”
+
+I laughed and said: “It is in the First Book of Kings.”
+
+“He said to him: (I am going the way of all the earth; be strong, then, and be a man. Keep the ordinances of the Lord your God, walking in His ways and keeping His statutes, His commandments, His judgements and His testimonies, as it is written in the law of Moses, so that you may prosper.)”
+
+“So which road of the Lord did Solomon take? Was it that he married a pagan and worshipped idols, as your Torah says!? Is this not the kingdom of the Lord of which you dream, as it was under Solomon!?”
+
+“Mr. Zemand, do you want to imitate the kingdom of the Lord whose kings were David and Solomon?”
+
+He looked at me and did not answer, then remarked,
+
+saying: “Go on, I am with you.”
+
+I said: “What clearer model is there for ruling the earth than the kingdom of Solomon!? the one you want to bring about by the text of the Torah? You say that Solomon disobeyed the Lord, so is his kingdom the kingdom of the Lord? That is, if we suppose that the Torah is true, and that its attack on Solomon is true, as it attacked his father before him!? Is this the kingdom of the Torah!?”
+
+“Was the kingdom of God destroyed after him because of his disobedience!? Why was it not destroyed in his lifetime, again supposing that what the Torah hands down is true?”
+
+“Many questions, Mr. Zemand!?”
+
+“And with these questions there are others too.”
+
+“When was the Torah sent down, Mr. Zemand, when was it lost, and when was it written again? We are speaking of hundreds of years.”
+
+He said: “I never thought, Mr. Madkour, that we would reach such a point in the discussion.”
+
+And he laughed.
+
+Then he said: “I was here to meet you for ten minutes.”
+
+“I told Helen: if it goes past ten minutes, come, so that I can slip out of the meeting and leave. But now I am slipping away from Helen, so that she does not come, and that is why I spoke to her on the telephone.”
+
+Then he said: “You have given me an understanding of the story of Adam that I had not noticed, although I thought that I knew it well. You have given me a wider and more complete understanding of David and Solomon, and the questions you asked, frankly, need more thought and reading. But please, Mr. Madkour, what is the purpose of the story of Adam, and of the many stories in the Torah, which is a human history of the Jews from creation to the waiting for the saviour king until now?”
+
+I said: “The stories of the Torah do not belong to the Jews, Mr. Zemand. They belong to humanity.”
+
+“Your sacred monopoly does not differ much from the monopoly of the preachers of the Al Saud over the two holy places!?” I smiled.
+
+Then I said: “Let us go back to history and to the Bible, sir. The name Jews, as a name reserved for you, was not known until long after Moses, Mr. Zemand, when Solomon's kingdom was divided after his death!?”
+
+“The Book of Genesis concerns all humanity, not the Jews. The story of creation, and the story of Adam and his descendants, are for the whole of humanity and not for the Jews. Even the story of Noah and Abraham is a story for humanity, not for the Jews!?”
+
+“And I answer you that the reason for the many stories is admonition and lesson, Mr. Zemand. When God told the story of creation in the Torah and the Quran, He told it as admonition and lesson, for reflection and contemplation, and to prove His existence and that He sustains all things. Do you doubt that, Mr. Zemand…”
+
+He said: “No.”
+
+I said: “God told the story of Adam and of the other prophets of God so that we might know the truth of our being on earth, and that this little planet is only a journey, a road whose end is our destiny, and then the going out from it, whatever number of hours we live aboard it, or of steps we run on it, or even whatever measure of building or corruption we spread upon it. The whole purpose is in the story of Adam: do not eat, and he ate. Then it was followed in detail and explained in His commandments: do not steal, do not commit adultery, do not drink, do not, do not, to the last of the divine commands. Here you are given the choice between what is forbidden and doing it. If you do it, your destiny is like that of Adam, who forgot and was seduced by Satan, although Adam had been warned against Satan and against eating. Then Satan took the form of a serpent, or the role of the adviser or the trusted one, as you have it, and that is what made Adam fall into temptation.”
+
+“The end, sir, that Adam thought was good led him to fall from Paradise. Not every adviser is trustworthy. How can he be an adviser when he goes against what the Lord commanded, and how can a reasonable man do what he has been forbidden? There is no confusion when there is a clear text: do not eat. And with God's forgiveness and mercy towards him, the punishment was that he was brought out of Paradise, and that we came down to this earth, to labour and be wretched, to thirst and burn in the sun, and then to die. Since we came down, and with what we have come to now, instead of a single prohibition, not to eat from the tree, we have commands and prohibitions of which the books of the Old and New Testaments and the Quran are full. God forgave Adam, and yet we eat much of what God has forbidden…”
+
+“Add to that the soul that commands evil: Adam's soul with its wish for eternity, and our souls with their desires, their wishes and their depravity, among them the wish to bring about the kingdom of the Lord!? Then Satan, set upon us with his winks, his hints, his whisperings, his tricks and his wishes, until he makes us imagine that doing evil is a divine command, and that by way of evil we do what is right and build the everlasting kingdom of God, as Adam imagined that his eternity lay in disobeying and eating from the tree.”
+
+“If you have no wishes, it is hard for Satan to work with you. And if he finds no wishes in you, he tries hard to make you one, so as to slip in to you through it. It is the true laws that protect you from falling again, not from Paradise this time, but into the depths of Hell. And if you abstain and comply, your destiny is that Satan prostrates himself to you, and that you enter a Paradise from which our father was expelled, but this time without warnings, without commands or prohibitions, and without Satan…”
+
+“And the purpose of the story also lies beyond the question of whether God created creation or the holders of the theory of evolution are right, beyond the philosophical and religious views on the nature of creation and its causes, and also beyond the agreement between Muslims and Jews on the oneness of God, and what the Christians came to in the matter of sonship, crucifixion and atonement.”
+
+“There is something common to philosophical and religious thought, indeed common to all the children of Adam: that they are human beings, that humanity must be respected, that love must prevail and that building must spread. If we set aside the views of those who do not believe in the existence of God, of the corrupters of the earth and of those who spread alarm in the cities, then the common elements in the question of creation, the question of existence and essence, the question of Satan, the question of disobedience, and the question of punishment and reward, come down to the question of being a human being…”
+
+Zemand stood up, walked around me and looked at me.
+
+He said: “Would you carry your coffee and follow me?”
+
+I smiled.
+
+I said: “Carry your cross and follow me.”
+
+“How much error there is in people's interpretations of this beautiful, free idea! Christ wanted us to bear every hardship and weariness for the sake of God, of truthfulness and sincerity, and they made of it a cross, and he was carried on the carpet of divinity!?”
+
+Mr. Zemand laughed.
+
+He said: “Didn't I tell you that you have the ability to link things quickly? As for me,”
+
+“I said: Carry your coffee and follow me, and here you are making a great question out of a spontaneous word. You will make the Christians hate us.” He went on, laughing: “So carry your coffee and follow me!”
+
+I said: “Yes.” Zemand carried his cup and went towards the corner set aside for resting, by the window, and I followed him.
+
+He said: “I think it is better here, because sitting at the desk is not comfortable.”
+
+I smiled and said: “Thank you. I do not like being tied by formalities.”
+
+Zemand looked at me. He wanted to say something, and I do not know what stopped him, but he went back and said: “Paradise and Hell.” He repeated it twice, but without looking at me.
+
+Then he turned to me and said: “Is there a Paradise and a Hell, or is the destiny of everyone the Abyss?”
+
+I said: “In the Torah there is no reckoning, and no Paradise or Hell. All of them, the believer and the unbeliever, go to the Abyss.”
+
+I smiled, then said: “The word came just as it is in the Quran. Yes, the Abyss, but for the one whose scales are light: his mother shall be the Abyss. And the Abyss, for us, is the Fire. Do you believe, Mr. Zemand, that Moses meets the same destiny as Pharaoh!?”
+
+He looked at me and said: “It is not just that they should be equal.”
+
+I said: “And among the most beautiful names of God is that He is the Just. So what kingdom is this, which the living enjoy while all the dead are in the Abyss, its righteous and its corrupters in one rank? They are not equal, to make the one whom God fashioned under His eye, chose for Himself and spoke to, equal to Pharaoh the tyrant, to the disobedient, to the one who claimed lordship, to the deniers of God and the worshippers of idols and calves. Is this not an unfair division?”
+
+He fell silent, and was silent for a long time,
+
+and said: “They must certainly return again. How can Moses be finished and dead, and never return!?”
+
+I said: “Certainly he returns, otherwise we would not be grasping the truth of existence and of essence. The ancient Egyptians believed in the resurrection long before Moses, and believed in the reckoning, and even prepared for it by the purity of their wealth and their hearts. They had the like of the Ten Commandments, if not more. In the Pyramid Texts have been found wise sayings that came in the Psalms of David, and commandments that the law of Moses brought, and wisdom and morals”
+
+“spoken by Luqman the Wise. It is a historical proof of the existence of God and of the message.”
+
+Here Zemand smiled.
+
+He said: “Give me an example, Mr. Madkour.”
+
+I said: “The Texts establish the idea that death is not an absolute end, but a crossing to an eternal life for whoever has purity and good deeds. Among their most famous immortal expressions is: ‘Peace be upon you, O greatest God, God of the truth. I have come to you, my God, in submission, to witness your majesty. I have come to you, my God, adorned with the truth, having abandoned falsehood. I have wronged no one, nor taken the path of those who go astray. I have not broken an oath, and desire has not led me astray so that my eye should reach out to the wife of any of my kin, and my hand has not reached out to the wealth of another. I have not been a liar, nor disobedient to you, and I have not sought to bring down a slave in his master's eyes. I have (O my God) made no one go hungry and made no one weep. I have not killed or betrayed, nor even incited to killing. I have not stolen from the temples their bread, nor committed indecency, nor defiled anything sacred, nor seized unlawful wealth, nor violated the sanctity of the dead. I have not sold wheat at an outrageous price, nor cheated in the measure. I am pure, I am pure, I am pure. And since I am innocent of sin, make me, O my God, one of those who triumph.’”
+
+“Look, Mr. Zemand, at the beginning of this text, on the day of reckoning. This is what the Lord wants. This text was found before Moses, Jesus and Muhammad… and it is recorded in the Book of the Dead.” And with a smile
+
+I said: “I know that you have read this book, and that you have followed much of the discussion, whether it converses in depth or glides gently over the walls of the tombs, the temples and the palaces…”
+
+Mr. Zemand looked at his ceiling and its carefully painted picture, lost in thought, and said: “What texts! What a pulse in a stone for thousands of years! Even after all these thousands of years you find it pulsing with wisdom, making hearts split open and minds smile.”
+
+He looked with a smile at a piece of old stone on one of the deep shelves of his library, then looked at me, smiling and cheerful,
+
+saying: “Go on, Mr. Madkour. I do not want to take your thread from you…”
+
+I said: “The Torah, the Gospel and the Quran are full of such concepts and such texts, which came on the tongues of all the messengers. We are here in a test, we are here on a road that ends, we are here alive in order to die, and we die in order to live the eternal life, where the true kingdom of God is.”
+
+“In the Torah, in the Book of Isaiah, it says:”
+
+“(The Lord stands to judge the peoples, and He will judge the inhabited world with justice.) And it says also:”
+
+“(Wail, for the day of the Lord is near.) And it says:”
+
+“(The day of the Lord is great and very terrible.) Then the word judgement is a word that fills the Old Testament, and in Hebrew it means nothing but reckoning.”
+
+“In the Book of Ecclesiastes it says:”
+
+“(God will bring every work into judgement, over every hidden thing, whether good or evil.) And in the Book of Psalms it says:”
+
+“(The Lord has set up His throne for judgement; He judges the inhabited world with justice and tries the peoples with uprightness.) Amos and Zephaniah also spoke of this day as”
+
+“(the day of the Lord for divine examination and for punishment of evil). All these verses describe the Day of Judgement and the fulfilment of divine justice.”
+
+“And as Isaiah says:”
+
+“(Your dead shall live, the bodies shall rise.) And Daniel says in his book:”
+
+“(And many of those who sleep in the dust of the earth shall awake, these to eternal life and those to eternal contempt.) So will He judge it through you, or through Mr. Netanyahu!? What do you understand from it, Mr. Zemand? Do you understand that the inhabited world is only the living, or that the inhabited world is the kingdom of the Lord…”
+
+Here Zemand stood up and began to walk about his large office, one hand behind his back and the other on his cheek, lost in thought once more.
+
+Then he said: “These are questions before which one must stand for a long time, because they carried many messages, through which thought can reach a truth that may seem absent but is present and clear: that there is an aim and a purpose to the nature of creation and of man.”
+
+I said: “Yes, truly.”
+
+He said: “The idea of the aim of creation seems hard for the mind to grasp, but the purpose of creation makes the matter easier…”
+
+“But there is a difficulty, Mr. Madkour. Why does a discussion like this not take place without an aim, only in truth and for the truth? Why do we try to win when we are defeated, and turn obstinate over what is clear? Why do we not meet like this, you and I, and talk and discuss, go through the text and history, and stop to reflect on God's creation and on what He wants!?”
+
+I said: “The problem lies in the idea of victory and defeat. The idea of the bitterness of defeat, or the intoxication of victory, is one of the obstacles that keep the heart from following the truth, or even from wanting it. It makes the mind a fanatical creature that follows its desires, and keeps it from perceiving the inmost truth, which is the heart of the truth of its existence. The Quran described the mind that is clear of impurities as the kernel, and the kernel, sir, is the essence of the essence, or, if you like, it is innate nature, without diluted acquisitions, aggressive sciences or stubborn, domineering thought…”
+
+“Our discussion came by destiny, without arrangement or even thought about its nature. It had no agenda, no points and no subject, no lying in wait or even following up. I never expected to sit with you for so many hours. What I knew was that our meeting would be a few minutes, and that we were here for business… So do we believe in the destiny that arranged this meeting for us!?”
+
+Zemand laughed and came near, looking out of the window. Then he went to his desk and picked up the telephone.
+
+He said: “Helen.” And he hung up…
+
+And a few seconds later Helen was there.
+
+He said to her: “Can we go out to my private corner?”
+
+She said: “There is no rain, but the wind is strong, and I do not think it is suitable.”
+
+“And you like it better in the morning.” Then she gave me an astonished, questioning look.
+
+She said: “Do you still have time!?”
+
+Mr. Zemand laughed and said: “Yes, plenty of time.”
+
+Then he said: “Never mind. Tell them to get my car ready.”
+
+Helen was still astonished, looking at me and looking at Mr. Zemand. Then she went out. With a smile Zemand said: “I know why Helen is astonished, but never mind, Mr. Madkour. Would you like a drive?”
+
+I said: “Yes.” I had imagined that we would go and sit in his favourite place.
+
+He went down and I went down with him. In the lobby were Frederick, Helen and two other men…
+
+He said to one of them: “The key…” He gave him the key, and he gestured to everyone to go.
+
+I went outside with him, and there was a Jaguar, an old model, but it stood there proudly, untouched by time, like Mr. Zemand. It was gold in colour.
+
+He said: “Please, get in.”
+
+I said: “I forgot my bag.”
+
+He said: “Never mind, you won't need it.”
+
+I got in beside him. Helen and the two men had come out, and Frederick with them, to see what was happening. Both men were looking at the car and looking at Helen, with signs of bewilderment and wonder upon them. Zemand drove off quietly.
+
+He said to me: “I would like to share with you a place that is dear to my heart. We will sit there, have something to eat, and finish our conversation.”
+
+I looked at my watch, then looked again: it was past seven. More than four hours had gone by with Mr. Zemand, without my knowing it, or his knowing it…!?
+
+In the car the man began to speak of private things.
+
+He said: “I have not sat down like this, or had a discussion like this, for a long time. Indeed there has never been such a dialogue in my life. Perhaps it has happened a few times between me and myself, when I find a text that makes my mind move, question and search.”
+
+Then he followed on,
+
+saying: “My children are busy with their own lives. Each has his own work, and I too am absorbed in work and travel.”
+
+It seemed to me that the man was talking to himself…
+
+Then he said: “Do you know, Mr. Madkour, that I have not driven this car myself for years, I do not remember how many?” Here I understood why both men had looked at us with such wonder and bewilderment.
+
+He said: “When my hand touched the steering wheel, time carried me back years, as if my father were teaching me to drive for the first time. The movement of time is strange, Ahmed. I notice that the older I grow, the faster time becomes. Time waits for no one. It does not know, and does not want to know, your plans, or what you have done and what you must do. Time only runs in silence. It does not want to see you or hear you, and we, likewise, do not look at it and do not hear its movement. Will you allow me to call you Ahmed, without ceremony?”
+
+I said: “Yes, and that makes me happy.”
+
+He said: “You are the age of my youngest son, Haim. He is a businessman who is replaying my own scenario, in striving only to gather money. He has an oil company, and I see him only by chance. The difference between us is a fundamental one. At his age I had read, and I read a great deal, and I cared about matters of the law. He does not do that, and he does not care about the Jewish home; he even married an atheist who does not believe there is a God. And what is sadder still is that when he visits me I find that my grandchildren care for nothing but fashion, travel and the glitter of this world.”
+
+I let the man take his time.
+
+Then, with a mocking laugh of my own, I thought: he is driving his car like a child. And as when I left the airport with Frederick, I paid no attention to the road or its landmarks. I only listened and said to myself: what next?
+
+Then he asked me: “What is time? What is the moment? Is it created?”
+
+I said: “Is this a question for me, or are you talking to yourself?”
+
+He laughed and said: “Both, Ahmed. If time is the turning of the motion of the spheres, then it did not exist before the spheres were created, as science says. So time itself has a time, because it has a beginning, and what has a beginning will have an end. Time dies.”
+
+I said: “It has been said that death itself dies. It is brought in the form of a ram, and God commands that it be slaughtered, where eternity is, and there no-time will be. This is a very lofty thought, and at the same time it answers many of the questions we have gone through, with a deep, brief, complete and exact answer: that every thing, every creature, has an end.”
+
+“The question, Mr. Zemand, is whether you think that this world will be eternal. Socrates says: you do not go down into the same river twice, because the nature of the river is to flow, and its water is always renewed. You think that when you go down into it or drink from it, it is the same river and the same water, but the truth is otherwise. The measure of this world is time, and if its measure is perishable, then it is perishable. Yes, the world ends with the end of its time.”
+
+He said: “Certainly, if the saying is true.”
+
+I said: “And what proves it false? Your own saying that time dies is a proof of it.”
+
+He said: “How?”
+
+I said: “Time is motion, and motion must have rest; otherwise it would follow that things go round and on in an endless chain, and that contradicts the mind. Every motion needs a rest, and the intensity of the movement of time is a proof that the rest is near.”
+
+“And as you said, sir, time is born from the motion of the sphere, and it will inevitably end. There is no time before the motion, and no time after it ends…”
+
+He looked at me.
+
+He said, smiling: “I am now driving the car, and God is driving time.”
+
+I said: “One must take safety measures in both.”
+
+He smiled and said: “The safety measure for the car is the seat belt and paying attention to the road, and not letting my mind wander as you make it do.”
+
+And he laughed.
+
+Then he said: “What are the safety measures for time?”
+
+I smiled and said: “If my conversation makes your mind wander, then I must stop.”
+
+He laughed.
+
+He said: “Only tell me the safety measure against time.”
+
+I said: “Faith and submission are the two safety measures against time.”
+
+He said: “Faith is a duty. But what is submission?”
+
+I said: “Submission to God, whether time comes to you or does you injustice: what is decreed and destined, Mr. Zemand. Faith in God, from which it follows that you must know what God wants and take your stand on His law, doing what He commanded and leaving what He forbade. And it is no hard matter, for He did not forbid what is a necessity, nor command anything but what can be done. All of it is within the servant's ability. Then submission, and obedience to God altogether.”
+
+He said: “What is faith in the Quran?”
+
+I said: “Faith in God, that He is One, with no partner, no rival, no son and no equal; and faith in His angels, His books and all His messengers; and faith in the Last Day and in destiny, its good and its evil, its sweet and its bitter. These are the joints of faith for us. And for all of us, our faith increases and decreases. You asked me earlier: Are you a believer? And I said: I strive and endeavour in professing it, and I struggle with myself so that it may be settled in my heart.”
+
+Zemand sighed and said: “We must discuss these concepts, but we are nearly there. We will talk and go on once we have sat down.”
+
+He stopped in front of a place that looked old. As soon as he stopped, three men came hurrying, one of them close to Mr. Zemand's age. One opened the door for me and another for Mr. Zemand, but the old man remained standing, laughing, at Mr. Zemand's door.
+
+I got out of the car and stood there. The two old men embraced each other. It caught my attention that their talk was in Hebrew, and that the man put his hand in Zemand's hand, then put the other on his head as if he were reciting something over him. They went on ahead of me, and I saw that the man was wearing the Jewish skullcap, which I had not seen from the front, with his thick beard and his black clothes, the well-known dress of the Ashkenazi Jews. A few steps on, Zemand stopped.
+
+He said to the man: “Wait,” and called me: “Ahmed, come here.”
+
+He said to him: “Ahmed, my guest, from Egypt.”
+
+Then he said to me: “This is Rabbi Ezra, my childhood friend.”
+
+I smiled and greeted him. He held out his hand and shook mine.
+
+He said: “Welcome.”
+
+Then Ezra looked at Mr. Zemand in amazement, as if to say to him: Your guest!? Ahmed!? An Egyptian? A Muslim!?
+
+We went into the place together. From the smell coming from it, it seemed to be a restaurant. It had dim lights, an old traditional place, and quiet.
+
+The whole place gathered around us, and people came even from outside to welcome the gentleman, and many, many of them kissed Mr. Zemand's hand…
+
+I felt that Zemand finds himself here, finds himself with these people. Everyone was greeting him in a way that made it seem they were in the presence of their spiritual father and the representative of their people…
+
+Everyone went away, except the bewilderment and the questions on Ezra's face, which did not go away.
+
+Ezra was giving me looks full of bewilderment, curiosity and anticipation. He wanted to ask Zemand about me. I left him the space, and excused myself to go to the bathroom. I took off my jacket, and Ezra gestured to one of the young men, who came and took me to where the bathroom was…
+
+I left Ezra to satisfy his curiosity, and perhaps quench his thirst. I did not care now. I had forgotten why I was here and what the real reasons were for my meeting with Zemand, and he was exactly the same…
+
+I stood before the mirror looking at myself: Ahmed the Muslim, who had come from the lands of the East, with the sorrow of the East and the division of the East, without its Eastern moon to light up the corners of its darkness. Here I was, sitting with one of the planners of the world's movement!? I was asking myself,
+
+saying: “I am chatting the evening away with these Jews. What am I doing here!? But one thing there is no doubt about: the man has been truthful with me, with a frankness that I did not expect, and I am enjoying talking with him…”
+
+I laughed, washed my hands, straightened my shirt and tie, went out and headed for the table. But the expressions on Ezra's face had changed. He stood up when I arrived and welcomed me anew…
+
+He said: “I know what Mr. Zemand eats. Will you allow me to ask what you eat?”
+
+I said: “I smelled fish.”
+
+He said: “Yes. This is a restaurant that serves nothing but fish.”
+
+I said: “Wonderful. If it is fish, I will leave the matter to you.”
+
+He laughed and said: “Very good.”
+
+I said: “The important thing is that it should be innocent fish, that did not come out on the Sabbath.”
+
+Mr. Zemand laughed, and Ezra laughed and put his hand on my shoulder. Then he got up to order our food…
+
+A man brought a dish of fruit, two bottles of sparkling water and two glasses, and began to lay the table.
+
+Zemand said: “Do you know, Ahmed, that I began from this place fifty years ago?”
+
+I smiled at him, eager to hear from and about this man, unknown to me and to many. I was beginning to feel my way to his nature and his thinking…
+
+He said: “Yes. I suffered a great deal and worked a great deal to this day, and unfortunately I am still working…”
+
+With a smile I said: “You are not able to stop.”
+
+He laughed.
+
+He said: “Yes. I have a message I must fulfil.”
+
+(I did not ask him about the nature of the message or how it was to be fulfilled. I did not interrupt him.)
+
+Then he went on,
+
+saying: “But when we began our discussion, I did not pay much attention to the time. My favourite times, for myself, are when I come here, or go to my retreat with a book, in this resort or in the other resorts. These are things I do for myself.” And he laughed.
+
+Then he said: “And I have a rule: a discussion that makes me forget the time, and does not let me think about a business appointment or a meeting, I do not leave. As for the other things, I do not know for whom I do them, or why.”
+
+Then he said: “The question of for whom and why is a great question. Only people of thought and reading tire themselves over it.”
+
+I said: “I prepared my mind to know you before meeting you, and I was searching for you. But I found that it is you who are searching for yourself.”
+
+He said: “But I know everything about you.”
+
+I smiled.
+
+He said: “But not everything. You surprised me. My knowing everything means that I know where you are from, from which governorate, your town, your father, your brothers, your being in Saudi Arabia, and the owner of the business in Egypt. All this I know.”
+
+And he laughed.
+
+Then he said: “And when we talked, I realised that you are not even interested in the business, or in promoting it. You found yourself with me, as I found myself with you.”
+
+I said: “Although the trust in this work is heavy, I like to fulfil it, not out of greed, but because by nature I love freedom, and a trust weighs on me and even binds me. Striving is required, but it is with my hand and my mind, not with my heart. Our livelihood is guaranteed, Mr. Zemand, I believe that. As long as the striving does not go against the law, and there is no trickery in it, or covetousness, or greed, there is no harm. And although I was puzzled in the past days, and asked myself whom I was going to meet, all my questions changed when I found myself in a little sitting with Helen, and in a brief conversation with my mother, and today with you. This is the kind of life I love. Life, Mr. Zemand, has truths, and the most important of them is to live by one's innate nature.”
+
+“And although they are laid bare before us, we try to flee from them, whether we like it or not, willingly or unwillingly.” Zemand smiled and said: “Yes, the truth is one and the paths are different, but it remains the truth whether we are convinced of it or not. The truth is an inseparable part of a reality full of falsehood and flight.”
+
+I let Zemand take his time in his thoughts, and I took mine too. After a time that I could not measure, I heard a sigh come out from the depths of Mr. Zemand.
+
+He said: “The truth is one.”
+
+He looked at me, smiling.
+
+He said: “Ahmed, is every human being required to know the truth?”
+
+I said: “No, otherwise the sending of the messengers would have been in vain. God the Creator knows the nature of His creation and how people's minds differ in what they grasp, and so He sent them the messengers out of kindness to them. For however much man strains his mind, he may reach a part of the truth, and the nearest truth is that he should realise that this universe has a creator. Many philosophers and thinkers reached this truth, and even the desert Arab reached it, by the clearness of his innate nature, and said: (The footprint shows that someone has walked, and the droppings show that a camel has passed. A sky with constellations and an earth with mountain passes, do they not show the One who knows and is aware?) But even with his knowledge he needs an inner support to make the truth firm, and an outer support to complete the other parts of the truth, and to know how to reach the truth. In other words, the mind can arrive at the existence of God, but it cannot know what God wants of it, or what the wisdom is in having created it!? nor how to reach Him. This was the role of the messengers: to remind them of truths that the children of Adam forget, as their father forgot, to renew for them the testimony from which they had been absent, and to put them back on the road from which they had strayed.”
+
+“God knows that His creatures will not believe easily, except by way of a truth that agrees with their minds and what they have acquired. So He supported these messengers with miracles, so that human natures would be drawn to them. Would anyone have believed in Moses if they had not seen those nine miracles before Pharaoh? And even so there was doubt. Then after that He parted the sea for them, and fed them manna and quails, and then a thunderbolt struck their bodies when they wanted the truth of truths, which is the vision of God.”
+
+And with a laugh
+
+I said: “And although there were so many miracles before their eyes, Moses was away from them for some time, and they disobeyed God and worshipped the calf.”
+
+Zemand smiled and said: “Yes.”
+
+But in his eyes was: why Moses as an example? I read that in his eyes.
+
+I said: “And before Moses, were there not Noah and the ark, and Abraham and the fire, and after him Isaiah, Jeremiah, Jesus and Muhammad? They are all signs of the truth and roads to it.”
+
+He gave me a different look.
+
+He said: “You are clever, Mr. Madkour.”
+
+And when he said “Mr. Madkour”, I was sure that he did not like what I was saying.
+
+I smiled.
+
+I said: “It is my point of view. Take it or leave it.”
+
+I laughed, and he smiled and said: “Yes, the importance of the messengers lies in their being the means between the Creator and the created.”
+
+I said: “Yes. And at intervals God sends a messenger who renews the original call when people have forgotten or distorted it, to take humanity from the depths of ignorance and stillness to the world of the Kingdom, so that people should have no argument after the messengers. The creed of God's oneness has been greatly distorted over the course of history, and the truth has been turned into myths in all civilisations. There were even sons of God, or human beings who were gods. These claims and these myths the messengers refuted, and they stood up to those who made them. So we find Abraham setting out to refute the arguments for the worship of idols: how can one worship what neither benefits nor harms? And then the creed of Moses is the creed of Abraham, an eternal creed.”
+
+Here Mr. Zemand smiled and spoke.
+
+He said: “You mean the law of Moses.”
+
+I said: “No, the creed of Moses and not the law. There is a difference between law and creed. The creed of Moses is the creed of Abraham, Isaac, Jacob, Joseph, Moses, Jesus and Muhammad, and before them Adam, Noah and Idris. It is the oneness of God, Mr. Zemand: God is One, there is no doubt of it, and He has no partner. It does not change and is not altered, from Adam and from before Adam. The law, on the other hand, is like time: it changes and is altered according to need and time. Among the things the law forbids there is what was permitted but was forbidden as a punishment, and there is the forbidden thing that became permitted in order to lighten the burden.”
+
+He said: “Hmmmmmm, such as what?”
+
+I said: “Why did the wandering in the desert happen, after the Exodus, and the death of Moses?”
+
+He said: “Because we disobeyed God, not entering the Holy Land.”
+
+I said: “So God forbade you to enter it for forty years, though it was permitted.”
+
+He laughed.
+
+Then he said: “We will go on after the meal.” The staff came laden with dishes of fish of different kinds.
+
+In front of Mr. Zemand was put just one dish, with one lobster and a few prawns, and in front of me were prawns, lobster, mussels and other things I do not know. I looked at Mr. Ezra coming from afar.
+
+I said: “All this is far too much.”
+
+He laughed and said: “We are not Jews.”
+
+Zemand laughed and I laughed, and the laughter went on until the bewilderment, the doubt and even the anxiety that were in all our breasts had emptied out. We ate, and I remembered that I had left my cigarettes in my bag in Mr. Zemand's office, and also the cigar he had given me. Mr. Zemand read this and made a sign, and Ezra came.
+
+Zemand said to me: “What kind of cigarette?”
+
+I said: “Marlboro Red.” Ezra went away for a moment and came back with a packet.
+
+I said to myself that I had not smoked for hours. It was past nine o'clock.
+
+Zemand got up from in front of me to wash his hands. I lit my cigarette as if after a fast. My brain moved from its place, laziness began to break over me and sleep to chase me. Ezra brought some tea.
+
+He said: “I know this habit of the Egyptians, and it is mine too.” I thanked him. I took one sip of it, and it was as if I had taken a drug that seized my whole body: fish, a cigarette and a glass of tea. Zemand came, looked at me and said: “This is exhaustion. Let us go.”
 
 He looked at his watch.
 
-He said: &quot; Time goes by us together for nearly six hours I looked at the clock &quot; .
+He said: “Time passes. We have been together for nearly six hours.” I looked at my watch.
 
-He laughed and looked at me and the clock.
+He laughed and looked at me and at the watch.
 
-He said: &quot; We seem to share many things &quot; .
+He said: “It seems that we share several things.”
 
-I laughed and said: &quot; Physical or moral &quot; .
+I laughed and said: “Material or spiritual?”
 
-He said: &quot; Both of them, and the latter require more sessions to judge them &quot; .
+He said: “Both, and the latter needs more sittings before we can judge it.”
 
-I laughed, Ezra came and sat with us.
+I laughed. Ezra came and sat with us.
 
-Zemind told him: &quot; We would like to sit down a lot, Mr. Ahmad, to play in my mind, and I would like to share with you some of the topics we were talking about &quot; .
+Zemand said to him: “We would have liked to stay a long time. Mr. Ahmed has been playing with the settings of my mind. I wanted to share with you some of the subjects we were talking about.”
 
-Bassim Ezra says: &quot; All ears &quot; .
+Ezra smiled, saying: “I am all ears.”
 
-What do you say, Ahmad, we continue to be embarrassed and said, despite my extreme turmoil: &quot; It's okay, Zimond reviewed his question for a bit. &quot;
+Zemand turned to me: “What do you say, Ahmed, shall we go on?” I was embarrassed and said, in spite of my great tiredness: “It is no trouble.” Zemand put his question to Ezra,
 
-&quot; Can you summarize the nature of God in the Torah &quot; .
+saying: “Can you sum up for us the nature of God in the Torah?”
 
-He said: &quot; Yes &quot; .
+He said: “Yes.”
 
-I said: &quot; This question carries an unintended linguistic error &quot; .
+I said: “This question carries an unintended error of language.”
 
-He smiled at Ezra and wondered what Zimbabwe was wondering.
+Ezra smiled, and Zemand asked in wonder: “What is it?”
 
-I said: &quot; You ask the word of nature, I said: &quot; You can explain to us the nature of God in the Torah, as if you say as your grandparents, show us God as hell &quot; .
+I said: “That you ask with the word nature. You said: can you explain to us the nature of God in the Torah? It is as if you were saying, like your ancestors: Show us God openly.”
 
-Everyone laughed, I've settled between God and nature.
+Everyone laughed. “For you have made God and nature equal.”
 
-Here Azra smiled and said: &quot; Yes, nature is a creature, so how do we ask the creature about the same creator, we can wonder what God is in the Torah &quot; .
+Here Ezra smiled and said: “Yes, yes, nature is created, so how can we ask by the created about the essence of the Creator? We can ask about the attributes of God in the Torah.”
 
-Zimund laughed.
+Zemand laughed.
 
-He said: &quot; I have no place here, even the unintended word you stand on &quot; .
+He said: “There is no place for me here. You stop even at an unintended word.”
 
-I said smiling, but we're talking about the creator, Mr. Zimund, and it's logical that we stand in front of the operative: &quot; Especially if talking about the divine self is concerned &quot; .
+I said, smiling: “But we are speaking about the Creator, Mr. Zemand, and it is part of the logic of the dialogue that we stop before what has been said, especially if the talk concerns the divine essence.”
 
-He said: &quot; Yes, repeat the question of the qualities of the creator in the Torah &quot; .
+He said: “Yes, I will repeat the question. What are the attributes of the Creator in the Torah?”
 
-Ezra smiled and said: &quot; He is the eternal creator, who has nothing to do with him, and he is kind and enthusiastic, and his visions are holy and endless, all his qualities &quot; .
+Ezra smiled and said: “He is the eternal Creator, before whom there is nothing. He is merciful, kind and compassionate. He is the Holy and Everlasting. All the attributes of perfection belong to Him.”
 
-Zimend said: &quot; What does Mr. Ahmed say &quot; .
+Zemand said: “What do you say, Mr. Ahmed?”
 
-I said: &quot; Say as Mr. Azra said: &quot; It is the creator of everything and not as such. &quot;
+I said: “I say as Mr. Ezra said: He is the Creator of every thing, and there is nothing like Him.”
 
-Then I said: &quot; Going to ask, is God the creator of everything? &quot;
+Then I said, putting the question to Ezra: “Is God the Creator of every thing?”
 
-He said: &quot; Yes &quot; .
+He said: “Yes.”
 
-I said: &quot; Among these things is its creation of man &quot; .
+I said: “And among these things is His creation of man.”
 
-He said, "Yes, I said that he is the god of all humans."
+He said: “Yes.” I said: “That is, He is a God for all human beings.”
 
-He said: &quot; Yes, it is their creator &quot; .
+He said: “Yes, He is their Creator.”
 
-I said: &quot; What is the preference of a human being on the other, what is his assessment of his creation, so that some of his creation is his people, his blanket, his own, and the others from the airs? &quot;
+I said: “And what makes one human being better than another? What is His evaluation of His creation, that He should make some of His creation His people, His intimates and His own, and the others goyim!”
 
-They're asking too well!
+Ezra understood the question well!
 
-Zimund smiles like he's saying something to your answer, and he's going to the college to Ezra, waiting to answer it.
+Zemand smiled as if to say to Ezra: what is your answer? He turned fully towards Ezra, waiting for his reply.
 
-Ezra said: &quot; His preference is to whom he believes &quot; .
+Ezra said: “Preference, with Him, is for whoever believes in Him.”
 
-I said, "If the non-Jewish believe in him, does he have a preference?"
+I said: “If a non-Jew believed in Him, would he have preference!”
 
-Shut up.
+Ezra was silent for a little.
 
-He said: &quot; Belief is only through his messenger, all of whom are in Israel &quot; .
+He said: “Faith in Him comes only through the messenger sent by Him, and these messengers are all among the children of Israel.”
 
-I said: &quot; If some humans believe in the prophets of Israel, you have a preference &quot; .
+I said: “And if some human beings believed in the prophets of the children of Israel, would they have preference?”
 
-He said: &quot; No, because the prophets of Israel built an Israeli building &quot; .
+He said: “No, because the prophets of the children of Israel are for the children of Israel.”
 
-I said: &quot; What about the rest of the humans he created, where justice is in it, I have called God justice and justice here. &quot;
+I said: “And what about the rest of the human beings He created? Where is the justice in that? You described God as just, and there is no justice here.”
 
-Then I said: &quot; Israel builds from the atomic of who? &quot;
+Then I said: “From whose descendants are the children of Israel!?”
 
-He said: &quot; Jacob &quot; .
+He said: “Jacob's.”
 
-I said: &quot; Wyakob &quot; .
+I said: “And Jacob?”
 
-He said: &quot; From Ibrahim &quot; .
+He said: “From Abraham.”
 
-I said: &quot; and Ismail from Ibrahim, then Ibrahim who? &quot;
+I said: “And Ishmael is from Abraham. And from whom is Abraham!?”
 
-He said: &quot; extends to Noah &quot; .
+He said: “It goes back to Noah.”
 
-I said: &quot; Noah &quot; .
+I said: “And Noah?”
 
-He said: &quot; From Shith son of Adam &quot; .
+He said: “From Seth, son of Adam.”
 
-I said: &quot; Wishth of &quot; .
+I said: “And from whom is Seth?”
 
-He said: &quot; From Adam &quot; .
+He said: “From Adam.”
 
-I said, "We're all from Adam and Adam of Trap"?
+I said: “We are all from Adam, and Adam is from dust!?”
 
-He looked at Ezra.
+Ezra looked at me.
 
-He said: &quot; But we are the people of the Namas and the Prophets &quot; .
+He said: “But we are the people of the Law and of the prophets.”
 
-I said: &quot; This is a tribute to you or an excitement. &quot;
+I said: “Is that an honour for you, or a reproach?”
 
-He said: &quot; Yes, it is honourable, virtue and exclusive privilege for the building of Israel, we have more than two categories, two hundred prophets and one messenger &quot; .
+He said: “It is an honour, a virtue and a privilege exclusive to the children of Israel. We have more than one thousand two hundred prophets and messengers.”
 
-I said: &quot; The frequency of sending the messengers is not welcome, not praised, no preference, and no honour &quot; .
+I said: “The sending of so many messengers is not praiseworthy, nor is it praise. There is no preference in it, and no honour.”
 
-Ezra said: &quot; How so, you have a precious diamond necklace that you are alone in, and God inherits a father, and his stones are so vast and small, and you are the only one who owns it, and you own documents for his property &quot; .
+Ezra said: “How is that? It is as if you had a precious necklace of diamonds that belongs to you alone, by God, handed down from father to grandfather, its stones varied, large and small. You are the only one who owns it, as you own the documents that prove it is yours.”
 
-I said: &quot; Can you explain how this unique contract is gathered and why it is gathered here &quot; .
+I said: “Would you explain how this unique necklace was put together, and why it was put together here?”
 
-Zimond laughed: &quot; Zeduni &quot; .
+Zemand laughed, saying: “Give me more!”
 
-Ezra said: &quot; This unique contract is assembled to invite Father Abraham to us &quot; .
+Ezra said: “This unique necklace was put together by our father Abraham's prayer for us.”
 
-I said: &quot; Hasn't he had an invitation in Ismail and he's going to make him a great nation too &quot; .
+I said: “Did he not also have a prayer for Ishmael, that his descendants would be many and that He would make of him a great nation too?”
 
-He said: &quot; Yes, received in the Torah and promised God to be a big nation &quot; .
+He said: “Yes, the Torah contains God's promise to Ishmael that he would be a great nation.”
 
-But where is the Ismail contract like we have...
+“But where is Ishmael's necklace, like the one we have…”
 
-I said the issue of the contract would come in no hurry but tell me &quot; what the difference between the two promises, his promise to the Jacobs and his promise to Jesus &quot; .
+I said: “We will come to the matter of the necklace, do not be in a hurry. But tell me, what is the difference between the two promises, His promise to the children of Jacob and His promise to Ishmael?”
 
-He said: &quot; The difference is clear we the authors and the messengers &quot; .
+He said: “The difference is clear. We are the people of the Book and of the messengers.”
 
-I said: &quot; And as you have earned these parents &quot; .
+I said: “And by what did you deserve this rank?”
 
-Ezra said: &quot; What I said to you by letter and books &quot; .
+Ezra said: “By what I told you, by the messengers and the books.”
 
-I said: &quot; Certainly, Mr. Azra, that a lot of messengers have one answer, but before that, let me give you an example.
+I said: “Certainly, Mr. Ezra, there is one answer to why the messengers were so many. But before it, let me give you an example. A patient suffers from various different illnesses, and doctors keep coming to him because he neglects himself so much, and neglects taking his doses of medicine, which he changes and mixes, and often abandons. Are the doctors' many visits a proof that he is exceptional and in good health!? or a proof of illness…”
 
-Mr. Zimund said: &quot; No, it is evidence of good and mental illness &quot; .
+Mr. Zemand said: “No, a proof of his illness, clearly and logically.”
 
-I said: &quot; Every doctor who comes to him does not take his or her advice, but from doctors who fired him and took him out, who beat him, who killed him, do you think that's his advantage &quot; .
+I said: “And each doctor who comes to him, he does not take his prescription or act on his advice. Some of the doctors he drove away and threw out, some he beat, and some he even killed. Do you think that is a mark of distinction for him?”
 
-Shut up from everyone.
+Silence from everyone.
 
-I said: &quot; Gentlemen, you have in the Torah and no one, that you are the hard people of the neck, and with the hardness of your neck, it sends more and more. &quot; With the many and the closeness of your neck, it has been found that there is no solution to its healing, no hope of its vision, mind and hearing.
+I said: “Gentlemen, it is in your own Torah and not in anyone else's: you are a stiff-necked people. With the stiffness of your neck, He would send more and more, in the hope that it would soften. And with all their number and your stiff neck, He found that there was no way to heal it, and no hope in its sight, its mind and its hearing. So He withdrew the privilege, which was temporary and conditional on hearing and obeying, in this preference. The great number of messengers is a reproach to you, for your lack of faith.”
 
-Zemind laughed and said: &quot; The pal is pale, he did not pay any attention to the benefit of Zimend &quot; .
+Zemand laughed and said: “A friend pulls you along with him.” Ezra did not notice the point of Zemand's saying.
 
-Ezra said: &quot; Immediately after he thought Mr. Zimond agreed with me, he did not withdraw the privilege, you think he withdrew &quot; .
+Ezra said at once, once he thought that Mr. Zemand was agreeing with me: “The privilege was not withdrawn. Do you think it was withdrawn?”
 
-I said, "I don't think so"?
+I said: “I do not think so.”
 
-I'm sure he pulled.
+“I am certain that it was withdrawn.”
 
-He said: &quot; How and when &quot; .
+He said: “How and when?”
 
-I said: &quot; The hard neck, which is the reason for sending more messengers, is contained in the ethnic travel which Musa called me God: &quot; I saw this people and if it is the hard people of the neck, the lesser people are radiated &quot; .
+I said: “As for the stiff neck, which is the reason for the sending of more messengers, it is written in the Book of Deuteronomy. Moses says: the Lord spoke to me, saying: (I have seen this people, and it is a stiff-necked people). Did not Joshua say:”
 
-(Israel has frozen as a wild cow) or has withdrawn the privilege in the travel of 18, preserve the health, because it is a very special number, but from the book of Christians, the numbers may differ between you and them, but any one tells God to Moses.
+“(Israel has bolted like an unruly cow). As for the withdrawal of the privilege, it is written in Deuteronomy 18:18. I know the chapter and verse by heart because it is a very distinctive number, but it is from the Christians' book, and perhaps the numbers differ between you and them, though the verse is the same, the words of God to Moses:”
 
-&quot; I throw a prophet out of the middle of their brothers like you, make my words in his mouth, talk to them all I'm recommending &quot; , and then in ethnicity, he also said: &quot; He came from Sinai, shined them from Sahir, rumoured from Mount Faran, with 10 thousand pheres and then received a buoy &quot; .
+“(I will raise up for them a prophet from among their brothers, like you, and I will put My words in his mouth, and he shall speak to them all that I command him). Then, in Deuteronomy too, he said: He came from Sinai, and dawned on them from Seir. He shone forth from Mount Paran, and with him came ten thousand saints. Then what is written on the tongue of Isaiah:”
 
-The messenger that comes out of the House of Meccaar has withdrawn the privilege, sir, and for all, may you, Mr. Azra, explain to me the meaning of the above-mentioned sacred texts, and there are hundreds of them. &quot;
+“(The servant, the messenger, who comes out from the dwellings of Kedar.) The privilege has been withdrawn, sir, and for ever. Would you, Mr. Ezra, explain to me the meaning of the sacred texts I have just mentioned? And there are hundreds of them.”
 
-Mr. Zimund to Ezra Shaqa, did you have a copy of the Torah to verify this speech and these texts? He said: &quot; They are texts of the Torah, but their interpretation is different, not as Mr. Ahmed thinks &quot; .
+Mr. Zemand turned to Ezra, laughing: “Do you have a copy of the Torah, so that we can verify these words and these texts?” Ezra laughed and said: “They are texts from the Torah, but their interpretation is different. It is not as Mr. Ahmed thinks.”
 
-I said: &quot; I will not ask much about the interpretation and the differences of your scientists in it, but the place is undisputed.
+I said: “I will not ask much about the interpretations and your scholars' disagreements over them, but about the place there is no disagreement. Only tell me about the land of Kedar, or the mountains of Paran: where are they?”
 
-Ezra looked at me and then to Zimbabwe.
+Ezra looked at me, then at Zemand.
 
-He said: &quot; He is the country of Mecca, and we, or I as Azra, believe that Muhammad Nabi is Arab &quot; .
+He said: “It is the land of Mecca. And we, or I, as Ezra, believe that Muhammad is a prophet for the Arabs.”
 
-I said: &quot; This is something else, another topic. &quot;
+I said: “That is another thing, and another subject.”
 
-But I say, &quot; Does the prophet lie, Mr. Ezra &quot; .
+“But I say: does a prophet lie, Mr. Ezra?”
 
-He said: &quot; No &quot; .
+He said: “No.”
 
-I said Muhammad said: &quot; He is a messenger for all people, not for Arabs, for Jews who monopolize God, and not Christians is a messenger for all humans created by God from Adam, that is justice &quot; .
+I said: “Muhammad said that he is a messenger to all people, not to the Arabs, nor to the Jews, who monopolise God, nor to the Christians. He is a messenger to all the human beings whom God created from Adam. This is justice.”
 
-He said: &quot; What is the reason for withdrawing the concession as you say &quot; .
+He said: “What is the reason for the withdrawal of the privilege, as you say?”
 
-I said, Mr. Azra: &quot; You want the king of the world to dream of a false kingdom, send to you who says that the kingdom of God is not in this mortal world &quot; .
+I said: “Mr. Ezra, you went too far in disobedience. You wanted the kingship of this world, dreaming of a passing kingdom, and so He sent you one who said that the kingdom of the Lord is not in this shifting, perishable world.”
 
-But you didn't accept his words and you didn't work your minds in calling him, you accused him of rejuvenating?
+“But you did not accept his words or apply your minds to his call. You accused him of blasphemy instead!?”
 
-I looked at Zemind and pursued not in this accelerated time because the kingdom of God is an eternity, and eternity is not consistent with the creation of time from the movement of the fruits, all to the demise.
+I looked at Zemand and went on: “Not in this quickening time, because the kingdom of the Lord is eternal, and eternity does not agree with time, created from the motion of the spheres. Everything is on its way to passing away.”
 
-He told you: &quot; Honestly, what you wish is not true, like eating blood from a tree for immortality, disobedience to God, Mr. Ezra, when your lies and destruction of your kingdom were destroyed, you wanted to kill it.
+“He told you frankly that what you wished for was not right, that it was like Adam's eating from the tree in search of eternity, a disobedience to the Lord, Mr. Ezra. And when he exposed your lie and destroyed your kingdom, you wanted to kill him, even to crucify him, so that the earth would be defiled and he would be accursed by the text of the Torah, which said: Cursed is everyone who is hung upon wood. You wanted to trick God by killing His messenger and crucifying him, so that you could say that he was not a messenger, for no one is crucified except the accursed, cast out of God's mercy. Here disobedience was joined with the crime of killing, with blasphemy against the Lord and with exploiting the text, and so the privilege was withdrawn.” Ezra was silent.
 
-He said: &quot; Jesus Christ &quot; .
+He said: “Do you mean Jesus Christ?”
 
-I said, &quot; On the other hand, did a prophet and no messenger come after you, more than 600 years, neither a prophet nor a messenger, torture, abandonment and servitude of Egyptian civilizations, ancestral, Roman and Persian ethnicities? &quot;
+I said: “And who else? Did any prophet or messenger come to you after him? For more than six hundred years there was no prophet and no messenger, but dispersal, torment, displacement and enslavement to pagan civilisations, Egyptian, Ptolemaic, Roman and Persian!?”
 
-This is always your punishment in the Torah when you incompetent God to send you those who call you bad suffering, but you, regrettably, have exhausted God &apos; s credit from a people of virtue to the two worlds, nothing but because he believes in it, is close to it and prays to him, to an outcasting people with splintering among peoples, here he looks at Mr. Zimund Smiling.
+“This has always been your punishment in the Torah: when you disobey God, He sends you one who inflicts grievous torment upon you. But, sadly, you have used up your balance with God, and gone from a people He preferred above the worlds, for no other reason than that it believed in Him, drew near to Him and prayed to Him, to a people cast out by Him, under His anger, scattered among the peoples.” Here Mr. Zemand looked at me, smiling.
 
-He said: &quot; Let's go, we've been whispered out of over an hour and we've taken time again &quot; .
+He said: “Come, let us go. We were about to leave more than an hour ago, and time has taken us once again.”
 
-I said, &quot; I must not invite you to Islam, nor wait for praise, no triumph, no defeat, is just a debate that came together &quot; .
+I smiled and said to Ezra: “I am not calling you to Islam, and I do not expect praise or blame, victory or defeat. It is only a discussion in which one thing led to another.”
 
-Ezra said: &quot; No, we are striving to achieve the kingdom of God, and we have achieved a great part of it. You see the State of Israel now &quot; .
+Ezra said: “No, no. We are striving to bring about the kingdom of the Lord, and we have achieved a large part of it. You see the state of Israel now.”
 
-You think you're staying in the kingdom of God, these are finally impossible for the word of God to be based on a common altar, and it is impossible for God to accept a stolen boat, or a kingdom with a Caffrey, if you want to kill it or fix it.
+I said: “With its secularists, its drinkers of wine, its killers of children, and its begging help from polytheists and unbelievers!? You think that you are establishing the kingdom of the Lord. Far from it, brother Ezra! It is impossible for the word of God to stand on the altar of a polytheist, as it is impossible for God to accept a stolen offering, or to establish a kingdom with the weapon of an unbeliever, one who in your eyes is an accursed unbeliever whom you would like to kill or crucify. What dissembling, evasion and hypocrisy, to take everyone who has disobeyed God as a means to bring about the kingdom of God, as you claim!”
 
-I said, &quot; You're still in your dark, but let me tell you the fact that Muslims like you say what they don't, and they take away from those dissidents, too, who trade their money and protect them from their own rules, neither you nor us, Mr. Ziond, the chosen people of God, or the good of nations, we are full of misery, misery and deception.
+I said: “You are still wandering blindly in your error. But let me tell you a truth: the Muslims, too, say what they do not do, and they too take these polytheists as allies, who trade with their money and protect them with their bases. Neither you nor we, Mr. Zemand, are God's chosen people or the best of nations. We are nations filled with misguidance, lies, hypocrisy, cheating and deceit. We are all far from God, far from the true kingdom of God, with our false kingdoms, and far from the luminous teachings of God's prophets, whether of the Torah, the Gospel or the Quran. In this trouble we are alike. But in truth, this is not a universal proposition, for the universal proposition is false: there and here, among the people of the Book, there is an upright community, who recite the verses of God as they prostrate themselves, from among us, from among you and from among others, who worship Him and act with justice.”
 
-Mr. Zimund looked at me smiling.
+Mr. Zemand looked at me, smiling.
 
-He said: &quot; There must be another meeting with you, Ezra, but we must walk &quot; .
+He said: “There must be another meeting with you, Ezra, but we must go.”
 
-Ezra said: &quot; Yes, I must beg you, Mr. Ahmed &quot; .
+Ezra said: “Yes, yes, there must be, and I beg you, Mr. Ahmed.”
 
-I said: &quot; I'm here to give him any time &quot; .
+I said: “I am here, God willing, at any time.”
 
-Ximond said: &quot; But we enjoyed so much that it was a great dialogue and a high-level meeting, and he invited Ximend Azra to the same warmth of reception, and let me reverse my meeting &quot; .
+Zemand said: “But we enjoyed ourselves very much. It was a wonderful conversation and a fine evening.” Zemand said goodbye to Ezra with the same warmth as on arrival, and Ezra said goodbye to me quite differently from how he had met me.
 
-He said: &quot; You must come again &quot; .
+He said: “You must come again.”
 
-He said you were Arab: &quot; I doubt your war &quot; .
+And he said, laughing: “Are you an Arab? I doubt that you are an Arab.”
 
-I told you, I am Egyptian and I am not Arab: &quot; And Mr. Zimend knows history &quot; .
+I said, laughing: “I am Egyptian, not an Arab, and you and Mr. Zemand know history.”
 
-Zemind laughed and moved into the car, and gave me Ezra Cart with his numbers, thanking him very much for the warm reception and hospitality, came out with me to the door.
+Zemand laughed and moved towards the car. Ezra gave me a card with his numbers. I thanked him very much for the warmth of the welcome and for his generous hospitality. He went out with me to the door, and the attendant brought the car.
 
-Ezra told me: &quot; If you can market you &quot; .
+Ezra said to me: “If possible, you drive.”
 
-I said: &quot; It's okay &quot; .
+I said: “No problem.”
 
-He looked at him.
+Zemand looked at him.
 
-He said: &quot; You're the one who failed &quot; .
+He said to him: “It's you who has grown old.”
 
-Zera laughed, Zemind sat in his place, a driver, long silence between us, watching the road, focusing on driving, was a beautiful car, a velvet in it, and the isolation gives you impressions that you're sitting on a couch in the living room, watching your TV, driving my head back, and I need sleep, looking at Ximond.
+Ezra laughed. Zemand took his place at the wheel. The silence between us was long. I was following the road, and he was concentrating on the driving. It was a beautiful car. The velvet upholstery inside and the soundproofing give you the impression that you are sitting on a sofa in the living room, watching your television. I let my head fall back, for I needed sleep. Zemand looked at me,
 
-He said: &quot; Your mind has worked so hard &quot; .
+saying: “You have tired your mind out.”
 
-I said: &quot; I was talking to my heart, not my mind, I used my mind to ask the texts he keeps, but God knows Mr. Zimund I speak with the heart &quot; .
+I said: “I was speaking with my heart, not my mind. I was using my mind to call up the texts it keeps, but, as God knows, Mr. Zemand, I was speaking with the heart.”
 
-He said, "I feel it, not even in your words, nor in precaution, you're going to go like a horse, no one's going to stop you, and it's my pleasure that you're an indifferent person, you haven't even thought you'd lose the man you've been with, you're very happy, I'm just finding a little uncommon or sliding me for some kind of doing something.
+He said: “I sensed that. There is no evasion in your words, not even caution. You galloped like a horse that no one could stop, and that was one of the things that made me happy. You are a person who does not flatter. You did not even think that you might lose the man with whom you have important business. I was happy, Ahmed. I seldom find someone who does not flatter me, or fawn on me to get some interest settled or to have me do some work for him. I liked that very much.” I felt shy.
 
-I said: &quot; I wish to be in good faith myself and for you and others &quot; .
+I said: “I hope to be worthy of the good opinion I have of myself, and that you and others have of me.”
 
-We got the resort, everyone was waiting, but Helen's face was clearly worried when she saw her, slightly relieved, and Frederick was still in his clothes.
+We arrived at the resort. Everyone was waiting, and Helen's face carried an anxiety that was clear when one saw her. She relaxed a little and came towards the car. Frederick was still in the same clothes.
 
-Zemend regrets everyone.
+Zemand apologised to everyone.
 
-Helen said: &quot; No, not even Mobile &quot; .
+Helen said: “Not even the mobile phone!”
 
-He said: &quot; Yes, laughing, I want a holiday &quot; .
+He said, laughing: “Yes, I want a holiday.”
 
-Helen smiled and said, "The important thing is that you're okay...
+Helen smiled and said: “What matters is that you are well…”
 
-Zimond's relationship with Helen is not only business manager but she's a sponsor of Mr. Zimund.
+Zemand's relationship with Helen is not only that of a business manager; she is one of those who look after Mr. Zemand. That is what I saw.
 
-He took Ximond to my elbow and walked with me away from everyone.
+Zemand took me by the elbow and walked with me away from everyone.
 
-He said: &quot; He's here tomorrow, we'll meet and talk in the morning, have breakfast together &quot; .
+He said that he would be here tomorrow: “We will meet and talk in the morning, and have breakfast together.”
 
-I said: &quot; With pleasure, surely &quot; .
+I said: “With great pleasure, of course.”
 
-Let me go, Zemind, and the driver was driving Zemend in the back and I don't know where he lives in the resort. &quot;
+Zemand said goodbye to me. It was the driver who was driving the car now, and Zemand sat in the back. I do not know where in the resort he spends the night.
 
-Frederick came in with me to my place of residence and wanted to know where we went.
+Frederick came up eagerly and walked with me to where I was staying. He wanted to know where we had gone.
 
-I said: &quot; I don't know where I haven't noticed &quot; .
+I said: “I don't know, a place I did not pay attention to.”
 
-And what we talked about. &quot;
+“And what did you talk about?”
 
-I said: &quot; Many &quot; .
+I said: “A great deal.” He said: “And the business?”
 
-I said: &quot; Do not pay attention to him &quot; .
+I said: “We did not even think of it.”
 
-Then I laughed, looked strange, I got the villa and called Fred.
+Then I laughed. He looked at me in surprise. I reached the villa and said goodbye to Fred.
 
-I said: &quot; I am so exhausted and I need to sleep good night &quot; .
+I said: “I am very exhausted and I need to sleep. Good night.”
 
-Let me say: &quot; Numa Hanoa, I found him calling again Mr. Ahmed Shuntatek you forgot at Mr. Zimend &apos; s office &quot; .
+He said goodbye to me and said: “Sleep well.” Then I found him calling again: “Mr. Ahmed, your bag! You had left it in Mr. Zemand's office.”
 
-Smile. I got my head.
+I smiled and held my head.
 
-I said to him: &quot; Thank God, it has my papers and the mouse &quot; .
+I said to him in wonder: “Praise be to God! My papers are in it, and the mobile phone.”
 
-Smell and say: &quot; It's okay to talk in the morning &quot; .
+He smiled and said: “No matter. We will talk in the morning.”
 
-I walked into the villa and I'm physically exhausted, but my mind started reviewing my day, changed my clothes, went to light, collected the age, Morocco and dinner!
+I went into the villa physically exhausted, but my mind began to go over my day. I changed my clothes, went to perform my ablutions and joined together the afternoon, sunset and evening prayers!
 
-Then I threw my body in the bed and I went with myself and what happened on my day, but I opened the door, and I found a man with a knight of fruit and other things and gave me a blue envelope that opened the envelope, and I found a message from Helen about Mr. Zimond's morning moves, the date and the place of breakfast, and if I had any amendments he wished to send, Mr. Zimond would start his day at 6:
+Then I threw my body onto the bed and went off with myself and with what had happened in my day. But I got up at the sound of the door. I opened it and found a man carrying a tray of fruit and other things, and he gave me a blue envelope. I opened the envelope and found a letter from Helen, about Mr. Zemand's movements in the morning and the time and place of breakfast, and saying that if I had any changes she would be glad if I sent them to her: Mr. Zemand begins his day at six in the morning with a half-hour walk, goes to the gymnasium for half an hour, and returns to his residence. Breakfast is prepared for half past eight. Breakfast will be in his retreat if the weather is mild, otherwise in his residence. With thanks, Helen. It was almost one o'clock. I went back to bed and slept very deeply, without thinking of anything…
 
 <!-- translated -->
