@@ -8,7 +8,7 @@ interface ProfileHeaderProps {
   children?: ReactNode;
 }
 
-/** Cover photo with the author's round portrait centred on its bottom edge. */
+/** Cover photo with the author's full portrait centred over its bottom edge. */
 export function ProfileHeader({ name, kicker, children }: ProfileHeaderProps) {
   return (
     <section className="profile-header">
@@ -25,7 +25,7 @@ export function ProfileHeader({ name, kicker, children }: ProfileHeaderProps) {
           className="object-cover"
         />
       </div>
-      <div className="relative -mt-24 px-4 text-center sm:-mt-32 sm:px-6">
+      <div className="relative -mt-40 px-4 text-center sm:-mt-64 sm:px-6">
         <AuthorPortrait name={name} />
         <h1 className="mt-5 font-[family-name:var(--font-display)] text-[2.6rem] font-bold leading-[1.35] text-[var(--ink)] sm:text-6xl sm:leading-[1.35]">
           {name}

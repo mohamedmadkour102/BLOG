@@ -2,15 +2,15 @@ import Image from "next/image";
 
 export function AuthorPortrait({ name }: { name: string }) {
   return (
-    <div className="portrait w-44 sm:w-56">
+    <div className="portrait w-64 sm:w-80">
       <Image
-        src="/images/author-portrait.jpg"
+        src="/images/author-full.jpg"
         alt={name}
-        width={800}
-        height={800}
+        width={1283}
+        height={1600}
         priority
-        sizes="(max-width: 640px) 176px, 224px"
-        className="aspect-square w-full rounded-full object-cover"
+        sizes="(max-width: 640px) 256px, 320px"
+        className="h-auto w-full"
       />
     </div>
   );

@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     description: "اقرأ عرب التية والكرسي الإبراهيمي المقدس.",
     locale: "ar_SA",
     type: "website",
-    images: ["/images/author-portrait.jpg"],
+    images: ["/images/author-full.jpg"],
     siteName: "أحمد مدكور",
   },
   robots: {
