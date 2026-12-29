@@ -4,7 +4,7 @@ export function AuthorPortrait({ name }: { name: string }) {
   return (
     <div className="portrait w-44 sm:w-56">
       <Image
-        src="/images/author-profile.jpg"
+        src="/images/author-portrait.jpg"
         alt={name}
         width={800}
         height={800}
