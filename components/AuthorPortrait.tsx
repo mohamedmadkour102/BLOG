@@ -1,21 +1,15 @@
 import Image from "next/image";
 
-interface AuthorPortraitProps {
-  name: string;
-  size?: "hero" | "compact";
-}
-
-export function AuthorPortrait({ name, size = "hero" }: AuthorPortraitProps) {
-  const frame = size === "hero" ? "w-52 sm:w-64" : "w-40 sm:w-48";
+export function AuthorPortrait({ name }: { name: string }) {
   return (
-    <div className={`portrait ${frame}`}>
+    <div className="portrait w-44 sm:w-56">
       <Image
-        src="/images/author.jpg"
+        src="/images/author-profile.jpg"
         alt={name}
-        width={880}
-        height={880}
+        width={800}
+        height={800}
         priority
-        sizes={size === "hero" ? "(max-width: 640px) 208px, 256px" : "(max-width: 640px) 160px, 192px"}
+        sizes="(max-width: 640px) 176px, 224px"
         className="aspect-square w-full rounded-full object-cover"
       />
     </div>

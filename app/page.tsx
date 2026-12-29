@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { AuthorPortrait } from "@/components/AuthorPortrait";
+import { AuthorBio } from "@/components/AuthorBio";
 import { BookCard } from "@/components/BookCard";
+import { ProfileHeader } from "@/components/ProfileHeader";
 import { getArabBook, getAuthorName, getBookChapters, getIbrahimiBook } from "@/lib/books";
 import { ui } from "@/lib/i18n";
 import { getLocale } from "@/lib/locale";
@@ -17,19 +18,19 @@ export default async function HomePage() {
   const ibrahimi = getIbrahimiBook(locale);
 
   return (
-    <div className="mx-auto max-w-5xl px-4 pb-16 pt-10 sm:px-6 sm:pt-14">
-      <section className="text-center">
-        <AuthorPortrait name={author} />
-        <p className="mt-9 text-sm font-medium tracking-[0.2em] text-[var(--gold-ink)]">{t.blogKicker}</p>
-        <h1 className="mt-2 font-[family-name:var(--font-display)] text-[2.6rem] font-bold leading-[1.35] text-[var(--ink)] sm:text-6xl sm:leading-[1.35]">
-          {author}
-        </h1>
-        <div aria-hidden className="ornament mt-3 text-xs">
+    <div className="pb-16">
+      <ProfileHeader name={author} kicker={t.blogKicker}>
+        <AuthorBio copy={t} collapsed />
+        <div aria-hidden className="ornament mt-4 text-xs">
           ◆
         </div>
-      </section>
+        <p className="mt-3 flex flex-col justify-center gap-x-12 font-[family-name:var(--font-display)] text-lg leading-[1.8] text-[var(--ink)] sm:text-xl md:flex-row lg:text-2xl">
+          <span>{t.verse[0]}</span>
+          <span>{t.verse[1]}</span>
+        </p>
+      </ProfileHeader>
 
-      <section className="mt-10 grid gap-5 md:grid-cols-2" aria-label={t.books}>
+      <section className="mx-auto mt-10 grid max-w-5xl gap-5 px-4 sm:px-6 md:grid-cols-2" aria-label={t.books}>
         <BookCard book={arab} chapterCount={getBookChapters("arab").length} locale={locale} priority />
         <BookCard book={ibrahimi} chapterCount={getBookChapters("ibrahimi").length} locale={locale} />
       </section>
