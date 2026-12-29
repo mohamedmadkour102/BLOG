@@ -123,23 +123,79 @@ html[lang="ar"] * {
   }
 }
 
+.reading-root {
+  max-width: 38rem;
+}
+
+html[data-read-width="narrow"] .reading-root {
+  max-width: 32rem;
+}
+
+html[data-read-width="wide"] .reading-root {
+  max-width: 44rem;
+}
+
+html[data-reading="true"] header {
+  min-height: 0;
+}
+
+html[data-reading="true"] header > div {
+  min-height: 3rem;
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
+}
+
 .prose-novel {
   font-family: var(--font-read);
-  font-size: 1.3rem;
-  line-height: 2.05;
+  font-size: 1.22rem;
+  line-height: 1.95;
   color: var(--ink);
+}
+
+html[data-read-scale="sm"] .prose-novel {
+  font-size: 1.08rem;
+}
+
+html[data-read-scale="lg"] .prose-novel {
+  font-size: 1.4rem;
+}
+
+html[data-read-leading="tight"] .prose-novel {
+  line-height: 1.7;
+}
+
+html[data-read-leading="loose"] .prose-novel {
+  line-height: 2.2;
 }
 
 html[lang="en"] .prose-novel,
 html[lang="fr"] .prose-novel {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.12rem;
-  line-height: 1.85;
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+html[lang="en"][data-read-scale="sm"] .prose-novel,
+html[lang="fr"][data-read-scale="sm"] .prose-novel {
+  font-size: 0.98rem;
+}
+
+html[lang="en"][data-read-scale="lg"] .prose-novel,
+html[lang="fr"][data-read-scale="lg"] .prose-novel {
+  font-size: 1.22rem;
 }
 
 .prose-novel p {
-  margin-bottom: 1.15em;
+  margin-bottom: 1.05em;
   text-align: start;
+}
+
+.prose-novel hr {
+  border: 0;
+  height: 1px;
+  margin: 1.8em auto;
+  width: 4.5rem;
+  background: color-mix(in srgb, var(--gold) 70%, transparent);
 }
 
 .prose-novel h2,
@@ -170,10 +226,14 @@ html[lang="fr"] .prose-novel {
 }
 
 .prose-novel blockquote {
-  margin: 1.3em 0;
-  padding: 0.4em 0.9em;
+  margin: 1.15em 0 1.2em;
+  padding: 0.15em 0 0.15em 0.9em;
   border-inline-start: 3px solid var(--gold);
-  color: var(--muted);
+  color: var(--ink);
+}
+
+.prose-novel blockquote p {
+  margin-bottom: 0;
 }
 
 .prose-novel strong {
@@ -182,11 +242,29 @@ html[lang="fr"] .prose-novel {
 
 @media (min-width: 640px) {
   .prose-novel {
-    font-size: 1.42rem;
+    font-size: 1.32rem;
+  }
+
+  html[data-read-scale="sm"] .prose-novel {
+    font-size: 1.16rem;
+  }
+
+  html[data-read-scale="lg"] .prose-novel {
+    font-size: 1.5rem;
   }
 
   html[lang="en"] .prose-novel,
   html[lang="fr"] .prose-novel {
-    font-size: 1.18rem;
+    font-size: 1.14rem;
+  }
+
+  html[lang="en"][data-read-scale="sm"] .prose-novel,
+  html[lang="fr"][data-read-scale="sm"] .prose-novel {
+    font-size: 1.02rem;
+  }
+
+  html[lang="en"][data-read-scale="lg"] .prose-novel,
+  html[lang="fr"][data-read-scale="lg"] .prose-novel {
+    font-size: 1.28rem;
   }
 }

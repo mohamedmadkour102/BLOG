@@ -53,6 +53,12 @@ try {
   var stored = localStorage.getItem('blog-theme');
   var dark = stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches);
   if (dark) document.documentElement.classList.add('dark');
+  var prefs = JSON.parse(localStorage.getItem('blog-read-prefs') || 'null');
+  if (prefs && prefs.scale && prefs.leading && prefs.width) {
+    document.documentElement.dataset.readScale = prefs.scale;
+    document.documentElement.dataset.readLeading = prefs.leading;
+    document.documentElement.dataset.readWidth = prefs.width;
+  }
 } catch (e) {}
 `;
 

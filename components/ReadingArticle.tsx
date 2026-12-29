@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { ChapterNavigation } from "@/components/ChapterNavigation";
-import { MarkdownContent } from "@/components/MarkdownContent";
+import { ReadingBody } from "@/components/ReadingBody";
+import { ReadingMode } from "@/components/ReadingMode";
 import { ReadingProgress } from "@/components/ReadingProgress";
+import { ReadingResume } from "@/components/ReadingResume";
+import { ReadingTools } from "@/components/ReadingTools";
 import { ui, type Locale } from "@/lib/i18n";
-import { toReadableParagraphs } from "@/lib/prose";
+import { toReadingBlocks } from "@/lib/prose";
 import { formatChapterLabel } from "@/lib/utils";
 import type { Chapter } from "@/types/chapter";
 
@@ -35,7 +38,9 @@ export function ReadingArticle({
   const t = ui[locale];
   const label = formatChapterLabel(current.chapterNumber, locale);
   return (
-    <article className="mx-auto max-w-[40rem] px-4 pb-28 pt-5 sm:px-6 sm:pt-8">
+    <article className="reading-root mx-auto px-4 pb-28 pt-4 sm:px-6 sm:pt-6">
+      <ReadingMode />
+      <ReadingResume />
       <ReadingProgress />
       <div className="mb-6 flex items-center justify-between gap-3">
         <Link href={bookHref} className="inline-flex min-h-11 items-center text-sm text-[var(--olive)]">
@@ -61,8 +66,10 @@ export function ReadingArticle({
         ) : null}
       </header>
 
+      <ReadingTools locale={locale} />
+
       <div {...(current.untranslated ? { lang: "ar", dir: "rtl" } : {})}>
-        <MarkdownContent content={toReadableParagraphs(current.body)} />
+        <ReadingBody blocks={toReadingBlocks(current.body)} />
       </div>
 
       <ChapterNavigation
@@ -77,7 +84,7 @@ export function ReadingArticle({
         aria-label={t.chapterList}
         className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--line)] bg-[var(--paper)]/95 px-3 pt-2 pb-[max(0.6rem,env(safe-area-inset-bottom))] backdrop-blur-md"
       >
-        <div className="mx-auto grid max-w-[40rem] grid-cols-3 gap-2">
+        <div className="reading-root mx-auto grid grid-cols-3 gap-2">
           {previous ? (
             <Link
               href={`${basePath}/${previous.slug}`}

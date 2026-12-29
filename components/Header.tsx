@@ -14,7 +14,7 @@ export async function Header() {
       <div className="mx-auto flex min-h-14 max-w-5xl items-center justify-between gap-2 px-3 py-2 sm:min-h-16 sm:px-6">
         <Link
           href="/"
-          className="min-w-0 truncate font-[family-name:var(--font-display)] text-[1.3rem] font-bold text-[var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--gold)] sm:text-[1.55rem]"
+          className="shrink-0 font-[family-name:var(--font-display)] text-[1.15rem] font-bold text-[var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--gold)] sm:text-[1.55rem]"
         >
           {author}
         </Link>
