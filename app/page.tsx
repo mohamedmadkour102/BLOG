@@ -20,7 +20,7 @@ export default async function HomePage() {
   return (
     <div className="pb-16">
       <ProfileHeader name={author} kicker={t.blogKicker}>
-        <AuthorBio copy={t} collapsed />
+        <AuthorBio copy={t} />
         <div aria-hidden className="ornament mt-4 text-xs">
           ◆
         </div>

@@ -145,16 +145,6 @@ html[lang="ar"] * {
   }
 }
 
-.bio-more summary {
-  list-style: none;
-}
-
-.bio-more summary::-webkit-details-marker,
-.bio-more[open] .when-closed,
-.bio-more:not([open]) .when-open {
-  display: none;
-}
-
 .ornament {
   display: flex;
   align-items: center;
